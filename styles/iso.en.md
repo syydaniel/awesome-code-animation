@@ -6,7 +6,7 @@
 
 > Isometric blocks, voxel terrain and little figures
 
-14 active projects · [Filter this style on the web version](https://syydaniel.github.io/awesome-code-animation/?lang=en&style=iso#table-sec) · Close to: [Pixel & Retro](pixel.en.md), [Motion Graphics](mg.en.md), [3D](3d.en.md)
+15 active projects · [Filter this style on the web version](https://syydaniel.github.io/awesome-code-animation/?lang=en&style=iso#table-sec) · Close to: [Pixel & Retro](pixel.en.md), [Motion Graphics](mg.en.md), [3D](3d.en.md)
 
 ## Core: start with these
 
@@ -17,7 +17,7 @@
 | **[Bonsai](https://github.com/scallyw4g/bonsai)** | Procedurally generated voxel engine. Terrain and buildings are grown from code.<br><sub>Good for: Procedural voxels · Also in: [Procedural Generation](../styles/procgen.en.md), [3D](../styles/3d.en.md)</sub> | C<br><sub>WTFPL</sub> | 1.5k | 2026‑12 |
 | **[isometric](https://github.com/elchininet/isometric)** | A lightweight library for isometric projections in SVG: rectangles, circles, paths and text on isometric planes, with SVG animation support.<br><sub>Good for: Isometric art · SVG animation</sub> | TypeScript<br><sub>Apache-2.0</sub> | 258 | 2026‑12 |
 
-## Other active tools · 4
+## Other active tools · 5
 
 | Project | What it does | Written in, license | Stars | Updated |
 | --- | --- | --- | ---: | --- |
@@ -25,6 +25,7 @@
 | **[ply2d](https://github.com/danielwh2/ply2d)** | Turns 3D models or stacked slices into pixel cars and houses you can spin, drawn on a plain web canvas.<br><sub>Good for: Pixel props · Web · Also in: [Pixel & Retro](../styles/pixel.en.md)</sub> | TypeScript<br><sub>MIT</sub> | 3k | 2026‑12 |
 | **[Pixel VFX Codex](https://github.com/888wing/pixel-vfx-codex)** | 138 pixel-art effects: fireballs, lightning, slashes, summons and ultimate moves. Switch between three cameras, tune the settings, export sprite sheets, or copy a prompt for your AI to rebuild one.<br><sub>Good for: Pixel effects · Also in: [Pixel & Retro](../styles/pixel.en.md), [Particles & Physics](../styles/particle.en.md)</sub><br><sub>⚠️ One of the prompt options targets image models and can be ignored; the effects themselves are all drawn in code.</sub> | JavaScript<br><sub>MIT</sub> | 216 | 2026‑11 |
 | **[Noxe Pixel Engine](https://github.com/danieljan-design/noxe-pixel-engine)** | Draws small 3D scenes as pixel art in real time, with day and night, rain and snow, synthesised sound and 60 fps video export.<br><sub>Good for: Shorts · Backgrounds · Also in: [Pixel & Retro](../styles/pixel.en.md)</sub> | JavaScript (three.js)<br><sub>MIT</sub> | 81 | 2026‑11 |
+| **[gitropolis](https://github.com/Fengzdadi/gitropolis)** | Turns a git repo into a pixel-art city. Each file is a building, and the skyline grows commit by commit into a different city for each kind of codebase.<br><sub>Good for: Data visualisation · Backgrounds · Also in: [Pixel & Retro](../styles/pixel.en.md), [Data Animation](../styles/data.en.md)</sub> | JavaScript<br><sub>MIT</sub> | 31 | 2026‑11 |
 
 ## Skills and films where AI writes the code · 6
 

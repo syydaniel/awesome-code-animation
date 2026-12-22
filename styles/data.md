@@ -6,7 +6,7 @@
 
 > 图表生长、条形图竞赛、Git 历史动画
 
-27 个在更新的项目 · [在网页版里筛选这种画风](https://syydaniel.github.io/awesome-code-animation/?lang=zh&style=data#table-sec) · 相近的画风：[扁平 MG 动效](mg.md)、[数学讲解风](math.md)、[代码演示风](code.md)
+29 个在更新的项目 · [在网页版里筛选这种画风](https://syydaniel.github.io/awesome-code-animation/?lang=zh&style=data#table-sec) · 相近的画风：[扁平 MG 动效](mg.md)、[数学讲解风](math.md)、[代码演示风](code.md)
 
 ## 核心：先用这几个
 
@@ -18,7 +18,7 @@
 | **[Vizzu](https://github.com/vizzuhq/vizzu-lib)** | 专门做数据动画的图表库，图表之间可以平滑变形过渡，适合讲数据故事。<br><sub>适合：数据故事动画</sub> | JavaScript<br><sub>Apache-2.0</sub> | 2.1k | 2026‑04 |
 | **[deck.gl](https://github.com/visgl/deck.gl)** | 大规模地理数据可视化：轨迹动画、3D 柱状地图等。<br><sub>适合：地图动画 · 也在：[3D 渲染](../styles/3d.md)、[地图 · 路线动画](../styles/map.md)</sub> | TypeScript<br><sub>MIT</sub> | 14.9k | 2026‑12 |
 
-## 其他在更新的工具 · 18
+## 其他在更新的工具 · 19
 
 | 项目 | 能做什么 | 写法和许可证 | 星数 | 更新 |
 | --- | --- | --- | ---: | --- |
@@ -40,14 +40,16 @@
 | **[manim-web](https://github.com/maloyan/manim-web)** | 3Blue1Brown Manim 的 TypeScript 移植，在浏览器 canvas 里渲染，另带分子、化学和地图模块。<br><sub>适合：数学动画 · 网页 · 也在：[数学讲解风](../styles/math.md)</sub> | TypeScript<br><sub>MIT</sub> | 538 | 2026‑11 |
 | **[诗云](https://github.com/Cohenjikan/shiyun)** | 把三千年的诗放进一片能飞进去的星系：三万多位诗人各是一颗星，点开就是诗，还能看谁给谁赠过诗。<br><sub>适合：数据可视化 · 互动场景 · 也在：[星空 · 宇宙](../styles/space.md)</sub><br><sub>⚠️ 许可证不允许商用。</sub> | TypeScript（three.js）<br><sub>见仓库</sub> | 304 | 2026‑12 |
 | **[sjvisualizer](https://github.com/SjoerdTilmans/sjvisualizer)** | 用表格数据做条形图赛跑、会动的折线、饼图和地图，边播边录成视频。<br><sub>适合：数据视频</sub><br><sub>⚠️ 录制靠截屏，录的时候窗口不能被挡住。</sub> | Python<br><sub>MIT</sub> | 241 | 2026‑09 |
+| **[gitropolis](https://github.com/Fengzdadi/gitropolis)** | 把代码仓库变成一座像素城市：一个文件一栋楼，看它跟着提交记录从空地长成天际线，结构不同，长出的城市也不同。<br><sub>适合：数据可视化 · 背景素材 · 也在：[等距 · 体素](../styles/iso.md)、[像素 · 复古](../styles/pixel.md)</sub> | JavaScript<br><sub>MIT</sub> | 31 | 2026‑11 |
 
-## 让 AI 写代码的技能和作品 · 4
+## 让 AI 写代码的技能和作品 · 5
 
 | 项目 | 能做什么 | 写法和许可证 | 星数 | 更新 |
 | --- | --- | --- | ---: | --- |
 | **[anything2explainer](https://github.com/Vincentwei1021/anything2explainer)** | 输入一个话题，生成黑底动态图形讲解视频（带配音和字幕），画面全部由代码渲染。<br><sub>适合：讲解视频 · 也在：[扁平 MG 动效](../styles/mg.md)</sub> | React / TS<br><sub>见仓库</sub> | 4.2k | 2026‑12 |
 | **[AI Animation Skills](https://github.com/Unclecheng-li/AI_Animation)** | 17 个让 AI 编程助手写单文件 HTML 动画的技能：PPT 式讲解、流程图、网络协议、动态架构图、分镜演示等。<br><sub>适合：讲解演示 · 原理动画 · 也在：[扁平 MG 动效](../styles/mg.md)</sub> | HTML / 技能<br><sub>MIT</sub> | 2k | 2026‑12 |
 | **[Content Studio（design-agent）](https://github.com/langchain-ai/design-agent)** | LangChain 开源的设计 agent：在聊天里提需求，产出符合品牌规范的静图、幻灯片、图表和动效短片；视频用 HyperFrames 搭，由代码渲染、检查和交付。<br><sub>适合：品牌物料 · 发布片 · 也在：[扁平 MG 动效](../styles/mg.md)</sub><br><sub>⚠️ 基于 Deep Agents，完整部署要接 Slack，本地可以不带 key 试用。图片生成是可选功能，需要自己的 OpenAI 或 Google key。</sub> | JavaScript / Python（HyperFrames）<br><sub>Apache-2.0</sub> | 841 | 2026‑12 |
+| **[Wrap Anything](https://github.com/Butter-Creatives/wrap-anything)** | 把一份数据做成年度回顾竖屏短片：大数字、排行榜、开卡包，整支片子就是一个 p5.js 程序，点一下就能导出。<br><sub>适合：年度回顾 · 数据短片 · 也在：[扁平 MG 动效](../styles/mg.md)、[短视频 · 字幕 · 快剪](../styles/short.md)</sub><br><sub>⚠️ 自带的模板照着 Spotify 年度回顾做的，商用最好换成自己的样式。</sub> | JavaScript（p5.js）<br><sub>MIT</sub> | 404 | 2026‑12 |
 | **[YouTube Motion Graphics](https://github.com/sirioberati/YouTube-AI-Motion-Graphics)** | 74 块 HTML 动画讲解板：图表、示意图、流程，给 YouTube 讲解视频用。<br><sub>适合：讲解视频素材 · 也在：[扁平 MG 动效](../styles/mg.md)</sub> | HTML<br><sub>MIT</sub> | 310 | 2026‑10 |
 
 <sub>许可证写「见仓库」的，是 GitHub 没能自动识别，商用前请到仓库里核对原文。</sub>

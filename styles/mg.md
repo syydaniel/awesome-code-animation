@@ -6,7 +6,7 @@
 
 > 扁平图形、弹性缓动、形状变换
 
-109 个在更新的项目 · [在网页版里筛选这种画风](https://syydaniel.github.io/awesome-code-animation/?lang=zh&style=mg#table-sec) · 相近的画风：[动态文字 · 歌词](type.md)、[短视频 · 字幕 · 快剪](short.md)、[3D 渲染](3d.md)
+110 个在更新的项目 · [在网页版里筛选这种画风](https://syydaniel.github.io/awesome-code-animation/?lang=zh&style=mg#table-sec) · 相近的画风：[动态文字 · 歌词](type.md)、[短视频 · 字幕 · 快剪](short.md)、[3D 渲染](3d.md)
 
 ## 核心：先用这几个
 
@@ -56,7 +56,7 @@
 | **[drawsvg](https://github.com/cduck/drawsvg)** | 用 Python 生成 SVG 图形和动画，可以在 Jupyter 里交互预览。<br><sub>适合：SVG 动画 · 也在：[数据可视化动画](../styles/data.md)</sub> | Python<br><sub>MIT</sub> | 704 | 2026‑11 |
 | **[Remotion Bits](https://github.com/av/remotion-bits)** | Remotion 的现成动画组件：文字特效、渐变转场、粒子、3D 场景、图表等，可以按需拷进项目。<br><sub>适合：MG 组件 · 短视频 · 也在：[动态文字 · 歌词](../styles/type.md)、[粒子 · 流体 · 物理](../styles/particle.md)</sub><br><sub>⚠️ 非 Remotion 官方项目。</sub> | TypeScript（Remotion）<br><sub>MIT</sub> | 531 | 2026‑09 |
 
-## 让 AI 写代码的技能和作品 · 71
+## 让 AI 写代码的技能和作品 · 72
 
 | 项目 | 能做什么 | 写法和许可证 | 星数 | 更新 |
 | --- | --- | --- | ---: | --- |
@@ -113,6 +113,7 @@
 | **[lemo-wake](https://github.com/lemomo-ai/lemo-wake)** | 给 Claude Code 一张图，它把文字、物体和人物拆开用代码重建，做成约 5 秒、首尾无缝的循环动图。<br><sub>适合：照片动图 · Logo 动效 · 也在：[短视频 · 字幕 · 快剪](../styles/short.md)</sub><br><sub>⚠️ 代码和文档用 CC BY-NC 4.0，不能商用。可选的本地小模型负责抠图、估深度和补背景（LaMa），下载前会先询问；不用图像生成。</sub> | Python / HTML<br><sub>见仓库</sub> | 473 | 2026‑10 |
 | **[animation-styles](https://github.com/deenukhan/animation-styles)** | 同一段倒茶动画用 39 种画风各画一遍：黑板、蓝图、水彩、浮世绘，可以换成自己的故事。<br><sub>适合：画风对照 · 短视频 · 也在：[手绘 · 白板 · 水彩](../styles/hand.md)、[像素 · 复古](../styles/pixel.md)</sub> | TypeScript（Remotion）<br><sub>MIT</sub> | 473 | 2026‑12 |
 | **[iso-figure](https://github.com/MrBongoC/ai-iso-skill)** | Claude 技能：说出一个物件，得到一个 HTML 文件，里面是细线等距图，按下零件会动、会出数字或声音。<br><sub>适合：等距插图 · 交互动画 · 也在：[等距 · 体素](../styles/iso.md)</sub> | SVG / 技能<br><sub>MIT</sub> | 409 | 2026‑10 |
+| **[Wrap Anything](https://github.com/Butter-Creatives/wrap-anything)** | 把一份数据做成年度回顾竖屏短片：大数字、排行榜、开卡包，整支片子就是一个 p5.js 程序，点一下就能导出。<br><sub>适合：年度回顾 · 数据短片 · 也在：[数据可视化动画](../styles/data.md)、[短视频 · 字幕 · 快剪](../styles/short.md)</sub><br><sub>⚠️ 自带的模板照着 Spotify 年度回顾做的，商用最好换成自己的样式。</sub> | JavaScript（p5.js）<br><sub>MIT</sub> | 404 | 2026‑12 |
 | **[shipvideo](https://github.com/diggerhq/shipvideo)** | 贴一个网址或一句话，Opus 写 HTML、云端渲染，得到 20–40 秒的发布视频，不用视频模型。<br><sub>适合：产品发布片</sub> | TypeScript<br><sub>见仓库</sub> | 388 | 2026‑10 |
 | **[motion2code](https://github.com/lovisdotio/motion2code)** | 把一段动效视频复刻成循环的 SVG + GSAP 代码，并逐帧比对。<br><sub>适合：复刻动效</sub><br><sub>⚠️ 示例里的参考视频由视频模型生成；本技能只负责用代码复刻。</sub> | HTML<br><sub>MIT</sub> | 384 | 2026‑10 |
 | **[HyperFrames Community Skills](https://github.com/heygen-com/hyperframes-community-skills)** | HyperFrames 的社区技能：人物身后的立体字幕、手绘墨线日记、拼贴讲解、随音符亮的代码。<br><sub>适合：短视频 · 字幕 · 也在：[动态文字 · 歌词](../styles/type.md)、[手绘 · 白板 · 水彩](../styles/hand.md)</sub> | HTML / 技能<br><sub>Apache-2.0</sub> | 356 | 2026‑11 |

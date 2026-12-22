@@ -6,7 +6,7 @@
 
 > 程序化光影、噪声、流体渐变、抽象造型
 
-93 个在更新的项目 · [在网页版里筛选这种画风](https://syydaniel.github.io/awesome-code-animation/?lang=zh&style=shader#table-sec) · 相近的画风：[3D 渲染](3d.md)、[液态玻璃 · 玻璃拟态](liquid.md)、[Live Coding · VJ](live.md)
+94 个在更新的项目 · [在网页版里筛选这种画风](https://syydaniel.github.io/awesome-code-animation/?lang=zh&style=shader#table-sec) · 相近的画风：[3D 渲染](3d.md)、[液态玻璃 · 玻璃拟态](liquid.md)、[Live Coding · VJ](live.md)
 
 ## 核心：先用这几个
 
@@ -19,7 +19,7 @@
 | **[TypeGPU](https://github.com/software-mansion/TypeGPU)** | 用 TypeScript 写 WebGPU 着色器的工具包，类型安全，网页和 React Native 都能用。<br><sub>适合：WebGPU 着色器</sub> | TypeScript / WebGPU<br><sub>MIT</sub> | 3.4k | 2026‑12 |
 | **[Shaders](https://github.com/shader-effects-inc/shaders)** | WebGPU 特效组件，支持 React、Vue、Svelte、Solid 等框架。<br><sub>适合：网页特效</sub> | TypeScript<br><sub>MIT</sub> | 6.2k | 2026‑12 |
 
-## 其他在更新的工具 · 83
+## 其他在更新的工具 · 84
 
 | 项目 | 能做什么 | 写法和许可证 | 星数 | 更新 |
 | --- | --- | --- | ---: | --- |
@@ -100,6 +100,7 @@
 | **[Geiss](https://github.com/geissomatik/geiss)** | Winamp 年代的经典迷幻可视化，颜色跟着音乐流动扭曲，现在能看源码自己编译。<br><sub>适合：音乐可视化 · 屏保 · 也在：[音乐可视化](../styles/audio.md)</sub><br><sub>⚠️ 只支持 Windows。</sub> | C++<br><sub>BSD-3-Clause</sub> | 284 | 2026‑10 |
 | **[Radiance](https://github.com/zbanks/radiance)** | 给 VJ 用的视频艺术软件：节拍检测、着色器效果链、GIF 和视频素材混合。<br><sub>适合：VJ · 也在：[Live Coding · VJ](../styles/live.md)、[音乐可视化](../styles/audio.md)</sub> | C++<br><sub>见仓库</sub> | 249 | 2026‑04 |
 | **[three-good-godrays](https://github.com/Ameobea/three-good-godrays)** | three.js 的屏幕空间光线步进体积光（丁达尔光）。<br><sub>适合：3D 后期 · 也在：[3D 渲染](../styles/3d.md)</sub> | TypeScript<br><sub>见仓库</sub> | 242 | 2026‑11 |
+| **[Cuneus](https://github.com/altunenes/cuneus)** | 写计算着色器出画面的工具：改完代码马上看到，黏菌、黑洞、流体都有现成例子，还能对着音乐逐帧导出。<br><sub>适合：着色器素材 · 音乐可视化 · 也在：[生成艺术 · 几何](../styles/gen.md)</sub> | Rust（WGSL）<br><sub>MIT</sub> | 215 | 2026‑11 |
 | **[retrace.gl](https://github.com/stasilo/retrace.gl)** | 用代码定义有向距离场 CSG 形体，光线追踪渲染后可以导出。<br><sub>适合：光追 3D · 也在：[写实光追](../styles/raytrace.md)、[3D 渲染](../styles/3d.md)</sub> | JavaScript<br><sub>GPL-3.0</sub> | 197 | 2026‑10 |
 | **[WebGL CRT Shader](https://github.com/gingerbeardman/webgl-crt-shader)** | 可调参数的网页 CRT 着色器：扫描线、屏幕弯曲、荧光残影。<br><sub>适合：CRT 后期 · 也在：[VHS · 模拟信号](../styles/vhs.md)</sub> | WebGL<br><sub>MIT</sub> | 186 | 2026‑01 |
 | **[Black Hole](https://github.com/ibra-kdbra/black-hole)** | three.js 和 GLSL 着色器做的黑洞和吸积盘。<br><sub>适合：宇宙特效 · 也在：[星空 · 宇宙](../styles/space.md)</sub> | three.js / GLSL<br><sub>MIT</sub> | 115 | 2026‑12 |

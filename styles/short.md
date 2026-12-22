@@ -6,7 +6,7 @@
 
 > 自动字幕、转场、用代码批量剪辑出片
 
-35 个在更新的项目 · [在网页版里筛选这种画风](https://syydaniel.github.io/awesome-code-animation/?lang=zh&style=short#table-sec) · 相近的画风：[扁平 MG 动效](mg.md)、[动态文字 · 歌词](type.md)、[3D 渲染](3d.md)
+36 个在更新的项目 · [在网页版里筛选这种画风](https://syydaniel.github.io/awesome-code-animation/?lang=zh&style=short#table-sec) · 相近的画风：[扁平 MG 动效](mg.md)、[动态文字 · 歌词](type.md)、[3D 渲染](3d.md)
 
 ## 核心：先用这几个
 
@@ -33,7 +33,7 @@
 | **[Remotion TikTok 模板](https://github.com/remotion-dev/template-tiktok)** | Remotion 官方模板：语音自动识别，生成逐字跳动的短视频字幕。<br><sub>适合：短视频 · 也在：[动态文字 · 歌词](../styles/type.md)</sub><br><sub>⚠️ 授权条款同 Remotion。</sub> | React / TS<br><sub>Remotion 许可</sub> | 319 | 2026‑11 |
 | **[Remotion 音频图模板](https://github.com/remotion-dev/template-audiogram)** | Remotion 官方模板：把播客音频做成带波形和字幕的短视频。<br><sub>适合：短视频 · 播客 · 也在：[音乐可视化](../styles/audio.md)</sub><br><sub>⚠️ 授权条款同 Remotion。</sub> | React / TS<br><sub>Remotion 许可</sub> | 283 | 2026‑11 |
 
-## 让 AI 写代码的技能和作品 · 20
+## 让 AI 写代码的技能和作品 · 21
 
 | 项目 | 能做什么 | 写法和许可证 | 星数 | 更新 |
 | --- | --- | --- | ---: | --- |
@@ -54,6 +54,7 @@
 | **[HyperFrames Motion Director](https://github.com/geekjourneyx/hyperframes-motion-director)** | 国人作品：把文章、产品、网站或 README 做成中文优先的竖屏 HyperFrames 动效视频，交付前带检查。<br><sub>适合：竖屏宣传片 · 也在：[动态文字 · 歌词](../styles/type.md)</sub> | 技能<br><sub>AGPL-3.0</sub> | 491 | 2026‑07 |
 | **[lemo-wake](https://github.com/lemomo-ai/lemo-wake)** | 给 Claude Code 一张图，它把文字、物体和人物拆开用代码重建，做成约 5 秒、首尾无缝的循环动图。<br><sub>适合：照片动图 · Logo 动效 · 也在：[扁平 MG 动效](../styles/mg.md)</sub><br><sub>⚠️ 代码和文档用 CC BY-NC 4.0，不能商用。可选的本地小模型负责抠图、估深度和补背景（LaMa），下载前会先询问；不用图像生成。</sub> | Python / HTML<br><sub>见仓库</sub> | 473 | 2026‑10 |
 | **[Agentic Product Demo](https://github.com/Alexwtlf/agentic-product-demo)** | 让 AI 编程助手用 Remotion 做产品演示视频，界面是用代码重建的，不是录屏。<br><sub>适合：产品演示视频</sub> | TypeScript<br><sub>见仓库</sub> | 412 | 2026‑08 |
+| **[Wrap Anything](https://github.com/Butter-Creatives/wrap-anything)** | 把一份数据做成年度回顾竖屏短片：大数字、排行榜、开卡包，整支片子就是一个 p5.js 程序，点一下就能导出。<br><sub>适合：年度回顾 · 数据短片 · 也在：[数据可视化动画](../styles/data.md)、[扁平 MG 动效](../styles/mg.md)</sub><br><sub>⚠️ 自带的模板照着 Spotify 年度回顾做的，商用最好换成自己的样式。</sub> | JavaScript（p5.js）<br><sub>MIT</sub> | 404 | 2026‑12 |
 | **[eian-riso-broll](https://github.com/YIAN6557/eian-riso-broll)** | 把口播稿交给 AI 编程助手，它挑出该配画面的句子，做成双色孔版印刷风格的竖屏动画。<br><sub>适合：口播配图动画 · 也在：[Riso · 剪纸拼贴](../styles/riso.md)</sub><br><sub>⚠️ 许可证只允许个人非商业使用。</sub> | JavaScript<br><sub>见仓库</sub> | 381 | 2026‑10 |
 | **[Papercut Explainer](https://github.com/0xS4N4TG/papercut-explainer)** | 剪纸风竖屏讲解短视频，9 个技能加 Remotion 模板，背景和音效都在仓库里。<br><sub>适合：竖屏讲解 · 也在：[Riso · 剪纸拼贴](../styles/riso.md)</sub> | TypeScript<br><sub>MIT</sub> | 321 | 2026‑12 |
 | **[Creator Style Kit](https://github.com/threeaus/creator-style-kit)** | 18 套竖屏 HyperFrames 视频风格（字体、配色、动效、音效、构图）。<br><sub>适合：竖屏短视频</sub> | Python<br><sub>MIT</sub> | 65 | 2026‑10 |

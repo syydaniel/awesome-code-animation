@@ -6,7 +6,7 @@
 
 > 低分辨率、有限色板、CRT 扫描线、PS1 质感
 
-36 个在更新的项目 · [在网页版里筛选这种画风](https://syydaniel.github.io/awesome-code-animation/?lang=zh&style=pixel#table-sec) · 相近的画风：[VHS · 模拟信号](vhs.md)、[着色器 · 迷幻光影](shader.md)、[3D 渲染](3d.md)
+37 个在更新的项目 · [在网页版里筛选这种画风](https://syydaniel.github.io/awesome-code-animation/?lang=zh&style=pixel#table-sec) · 相近的画风：[等距 · 体素](iso.md)、[VHS · 模拟信号](vhs.md)、[着色器 · 迷幻光影](shader.md)
 
 ## 核心：先用这几个
 
@@ -18,7 +18,7 @@
 | **[libretro GLSL Shaders](https://github.com/libretro/glsl-shaders)** | RetroArch 的着色器合集：CRT 扫描线、像素放大等复古显示效果。<br><sub>适合：复古后期 · 也在：[着色器 · 迷幻光影](../styles/shader.md)、[VHS · 模拟信号](../styles/vhs.md)</sub> | GLSL<br><sub>见仓库</sub> | 1.3k | 2026‑12 |
 | **[pixelfx](https://github.com/patch-gg/pixelfx)** | 244 个用代码写的像素特效动画：火焰、爆炸、魔法、天气等，可导出精灵图；附带 AI 编程助手技能。<br><sub>适合：像素特效素材</sub> | JavaScript<br><sub>MIT</sub> | 13.5k | 2026‑11 |
 
-## 其他在更新的工具 · 24
+## 其他在更新的工具 · 25
 
 | 项目 | 能做什么 | 写法和许可证 | 星数 | 更新 |
 | --- | --- | --- | ---: | --- |
@@ -46,6 +46,7 @@
 | **[Noxe Pixel Engine](https://github.com/danieljan-design/noxe-pixel-engine)** | 把三维小场景实时画成像素画，能调白天黑夜、下雨下雪，声音也是现场合成的，可导出 60 帧视频。<br><sub>适合：短片 · 背景素材 · 也在：[等距 · 体素](../styles/iso.md)</sub> | JavaScript（three.js）<br><sub>MIT</sub> | 81 | 2026‑11 |
 | **[FallingSandEngine](https://github.com/PieKing1215/FallingSandEngine)** | Rust 写的实验性 2D 落沙引擎，类似《Noita》那样每个像素都参与物理。<br><sub>适合：落沙引擎 · 也在：[落沙 · 像素物理](../styles/sand.md)</sub> | Rust<br><sub>BSD-3-Clause</sub> | 76 | 2026‑04 |
 | **[Second Reality（JavaScript 重写版）](https://github.com/covalichou/second-reality-js)** | 1993 年 DOS 经典 demo《Second Reality》的网页版，打开就能看，源码里讲了主要特效的做法。<br><sub>适合：经典重制 · 学特效 · 也在：[Demoscene 演示场景](../styles/demoscene.md)</sub><br><sub>⚠️ 仓库没写许可证，学做法可以，别直接搬代码。</sub> | JavaScript<br><sub>见仓库</sub> | 70 | 2026‑02 |
+| **[gitropolis](https://github.com/Fengzdadi/gitropolis)** | 把代码仓库变成一座像素城市：一个文件一栋楼，看它跟着提交记录从空地长成天际线，结构不同，长出的城市也不同。<br><sub>适合：数据可视化 · 背景素材 · 也在：[等距 · 体素](../styles/iso.md)、[数据可视化动画](../styles/data.md)</sub> | JavaScript<br><sub>MIT</sub> | 31 | 2026‑11 |
 
 ## 让 AI 写代码的技能和作品 · 7
 

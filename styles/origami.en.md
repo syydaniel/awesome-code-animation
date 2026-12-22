@@ -13,9 +13,10 @@
 | Project | What it does | Written in, license | Stars | Updated |
 | --- | --- | --- | ---: | --- |
 | **[Origami Simulator](https://github.com/amandaghassaei/OrigamiSimulator)** | Real-time WebGL origami simulator. Import a crease pattern and watch a sheet of paper fold itself into a crane.<br><sub>Good for: Origami animation · Also in: [3D](../styles/3d.en.md)</sub> | JavaScript / WebGL<br><sub>MIT</sub> | 1.4k | 2026‑10 |
+| **[Papercraft (xikhar)](https://github.com/xikhar/papercraft)** | Has your coding agent build pop-up-book scenes: paper pieces hinge up off the page, with cut edges, soft shadows and a macro lens. Exports landscape or vertical video.<br><sub>Good for: Shorts · Interactive scenes · Also in: [3D](../styles/3d.en.md)</sub><br><sub>⚠️ Can take assets from image or video generators, but that is optional; it works with code alone.</sub> | JavaScript (three.js)<br><sub>MIT</sub> | 5.1k | 2026‑12 |
 | **[Rabbit Ear](https://github.com/rabbit-ear/rabbit-ear)** | Computational origami library: crease patterns, fold simulation, and origami SVG generation.<br><sub>Good for: Origami geometry</sub> | JavaScript<br><sub>GPL-3.0</sub> | 656 | 2026‑11 |
 | **[ORIPA](https://github.com/oripa/oripa)** | Software for designing origami crease patterns, with a preview of the folded result.<br><sub>Good for: Origami design</sub><br><sub>⚠️ Mostly a graphical interface.</sub> | Java<br><sub>GPL-3.0</sub> | 343 | 2026‑12 |
-| **[Papercraft](https://github.com/rodrigorc/papercraft)** | Unfolds 3D models into paper models you can print, cut out, and glue together.<br><sub>Good for: Paper model unfolding · Also in: [3D](../styles/3d.en.md)</sub> | Rust<br><sub>GPL-3.0</sub> | 325 | 2026‑12 |
+| **[Papercraft (rodrigorc)](https://github.com/rodrigorc/papercraft)** | Unfolds 3D models into paper models you can print, cut out, and glue together.<br><sub>Good for: Paper model unfolding · Also in: [3D](../styles/3d.en.md)</sub> | Rust<br><sub>GPL-3.0</sub> | 325 | 2026‑12 |
 
 ## Other active tools · 4
 
@@ -26,11 +27,10 @@
 | **[Oriedita](https://github.com/oriedita/oriedita)** | Origami crease pattern editor and folding simulator (a fork of Orihime).<br><sub>Good for: Origami design</sub><br><sub>⚠️ Mostly GUI-based.</sub> | Java<br><sub>See repo</sub> | 139 | 2026‑12 |
 | **[kami](https://github.com/maxwase/kami)** | Origami simulator driven by physical hinges.<br><sub>Good for: Origami simulation</sub> | Rust<br><sub>MIT</sub> | 135 | 2026‑11 |
 
-## Skills and films where AI writes the code · 2
+## Skills and films where AI writes the code · 1
 
 | Project | What it does | Written in, license | Stars | Updated |
 | --- | --- | --- | ---: | --- |
-| **[Papercraft](https://github.com/xikhar/papercraft)** | Has your coding agent build pop-up-book scenes: paper pieces hinge up off the page, with cut edges, soft shadows and a macro lens. Exports landscape or vertical video.<br><sub>Good for: Shorts · Interactive scenes · Also in: [3D](../styles/3d.en.md)</sub><br><sub>⚠️ Can take assets from image or video generators, but that is optional; it works with code alone.</sub> | JavaScript (three.js)<br><sub>MIT</sub> | 5.1k | 2026‑12 |
 | **[Paper Vinyl](https://github.com/Rain-dust/paper-vinyl)** | When the needle drops, hills, houses and props fold up from a spinning record on the beat. Exports frame by frame.<br><sub>Good for: Music shorts · Also in: [3D](../styles/3d.en.md)</sub><br><sub>⚠️ The repo tagline mentions Blender, but the current version uses three.js only.</sub> | Python (three.js)<br><sub>MIT</sub> | 165 | 2026‑12 |
 
 <sub>"See repo" means GitHub couldn't detect the license, so check the repository before commercial use.</sub>

@@ -6,7 +6,7 @@
 
 > Auto captions, transitions, batch-editing videos with code
 
-35 active projects · [Filter this style on the web version](https://syydaniel.github.io/awesome-code-animation/?lang=en&style=short#table-sec) · Close to: [Motion Graphics](mg.en.md), [Kinetic Type & Lyrics](type.en.md), [3D](3d.en.md)
+36 active projects · [Filter this style on the web version](https://syydaniel.github.io/awesome-code-animation/?lang=en&style=short#table-sec) · Close to: [Motion Graphics](mg.en.md), [Kinetic Type & Lyrics](type.en.md), [3D](3d.en.md)
 
 ## Core: start with these
 
@@ -33,7 +33,7 @@
 | **[Remotion TikTok Template](https://github.com/remotion-dev/template-tiktok)** | Official Remotion template: automatic speech recognition generates short-video captions that bounce word by word.<br><sub>Good for: Short videos · Also in: [Kinetic Type & Lyrics](../styles/type.en.md)</sub><br><sub>⚠️ Same license terms as Remotion.</sub> | React / TS<br><sub>Remotion License</sub> | 319 | 2026‑11 |
 | **[Remotion Audiogram Template](https://github.com/remotion-dev/template-audiogram)** | Official Remotion template: turns podcast audio into short videos with a waveform and captions.<br><sub>Good for: Short videos · Podcasts · Also in: [Music Visualization](../styles/audio.en.md)</sub><br><sub>⚠️ Same license terms as Remotion.</sub> | React / TS<br><sub>Remotion License</sub> | 283 | 2026‑11 |
 
-## Skills and films where AI writes the code · 20
+## Skills and films where AI writes the code · 21
 
 | Project | What it does | Written in, license | Stars | Updated |
 | --- | --- | --- | ---: | --- |
@@ -54,6 +54,7 @@
 | **[HyperFrames Motion Director](https://github.com/geekjourneyx/hyperframes-motion-director)** | Turns articles, products, websites, or READMEs into Chinese-first vertical HyperFrames motion videos, with checks before delivery.<br><sub>Good for: Vertical promo videos · Also in: [Kinetic Type & Lyrics](../styles/type.en.md)</sub> | Skill<br><sub>AGPL-3.0</sub> | 491 | 2026‑07 |
 | **[lemo-wake](https://github.com/lemomo-ai/lemo-wake)** | Give Claude Code one picture and it takes the text, objects and people apart, rebuilds them in code and makes a seamless loop of about five seconds.<br><sub>Good for: Photo loops · Logo motion · Also in: [Motion Graphics](../styles/mg.en.md)</sub><br><sub>⚠️ Code and docs are CC BY-NC 4.0 (no commercial use). Optional small local models handle cut-outs, depth and background fill (LaMa) and are only downloaded after you agree; no image generation.</sub> | Python / HTML<br><sub>See repo</sub> | 473 | 2026‑10 |
 | **[Agentic Product Demo](https://github.com/Alexwtlf/agentic-product-demo)** | Has an AI coding agent make product demo videos with Remotion. The UI is rebuilt in code, not screen-recorded.<br><sub>Good for: Product demo videos</sub> | TypeScript<br><sub>See repo</sub> | 412 | 2026‑08 |
+| **[Wrap Anything](https://github.com/Butter-Creatives/wrap-anything)** | Turns your data into a vertical year-in-review video with big numbers, rankings and card packs. The whole film is one p5.js sketch with an export button.<br><sub>Good for: Year in review · Data shorts · Also in: [Data Animation](../styles/data.en.md), [Motion Graphics](../styles/mg.en.md)</sub><br><sub>⚠️ The bundled templates imitate Spotify Wrapped, so use your own look for commercial work.</sub> | JavaScript (p5.js)<br><sub>MIT</sub> | 404 | 2026‑12 |
 | **[eian-riso-broll](https://github.com/YIAN6557/eian-riso-broll)** | Give a coding agent your talking-head script and it turns the lines worth showing into vertical two-colour risograph animations.<br><sub>Good for: Talking-head inserts · Also in: [Riso & Paper Collage](../styles/riso.en.md)</sub><br><sub>⚠️ Personal, non-commercial use only.</sub> | JavaScript<br><sub>See repo</sub> | 381 | 2026‑10 |
 | **[Papercut Explainer](https://github.com/0xS4N4TG/papercut-explainer)** | Vertical cut-paper style explainer shorts: 9 skills plus Remotion templates, with backgrounds and sound effects included in the repo.<br><sub>Good for: Vertical explainers · Also in: [Riso & Paper Collage](../styles/riso.en.md)</sub> | TypeScript<br><sub>MIT</sub> | 321 | 2026‑12 |
 | **[Creator Style Kit](https://github.com/threeaus/creator-style-kit)** | 18 vertical HyperFrames video styles (fonts, colors, motion, sound effects, composition).<br><sub>Good for: Vertical shorts</sub> | Python<br><sub>MIT</sub> | 65 | 2026‑10 |

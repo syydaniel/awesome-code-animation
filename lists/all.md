@@ -1,6 +1,6 @@
 [← 回到图鉴首页](../README.md#index) · [English](all.en.md)
 
-# 在更新的全部项目 · 490
+# 在更新的全部项目 · 496
 
 近一年有更新的都在这里，按星数排序，**加粗**的是核心。想筛选、搜索，用[网页版的项目总表](https://syydaniel.github.io/awesome-code-animation/?lang=zh#table-sec)更方便。超过一年没更新的在[归档](archive.md)。
 
@@ -99,7 +99,7 @@
 | [Orillusion](https://github.com/Orillusion/orillusion) | 5.2k | 2026‑12 | [3D 渲染](../styles/3d.md)、[着色器 · 迷幻光影](../styles/shader.md) | TypeScript / WebGPU | MIT |
 | **[AndroidLiquidGlass](https://github.com/Kyant0/AndroidLiquidGlass)** | 5.2k | 2026‑12 | [液态玻璃 · 玻璃拟态](../styles/liquid.md) | Kotlin（Compose） | Apache-2.0 |
 | **[hairline](https://github.com/lucasmarkes/hairline)** | 5.2k | 2026‑11 | [等距 · 体素](../styles/iso.md)、[扁平 MG 动效](../styles/mg.md) | TypeScript | MIT |
-| [Papercraft](https://github.com/xikhar/papercraft) | 5.1k | 2026‑12 | [折纸 · 纸艺](../styles/origami.md)、[3D 渲染](../styles/3d.md) | JavaScript（three.js） | MIT |
+| **[Papercraft (xikhar)](https://github.com/xikhar/papercraft)** | 5.1k | 2026‑12 | [折纸 · 纸艺](../styles/origami.md)、[3D 渲染](../styles/3d.md) | JavaScript（three.js） | MIT |
 | **[Hanzi Writer](https://github.com/chanind/hanzi-writer)** | 5.1k | 2025‑12 | [汉字 · 手写笔画](../styles/hanzi.md)、[动态文字 · 歌词](../styles/type.md) | TypeScript | MIT |
 | [html-video](https://github.com/nexu-io/html-video) | 5k | 2026‑11 | [扁平 MG 动效](../styles/mg.md)、[动态文字 · 歌词](../styles/type.md) | HTML / CSS | Apache-2.0 |
 | [MG Styles 15](https://github.com/Vincentwei1021/mg-styles-15) | 5k | 2026‑12 | [扁平 MG 动效](../styles/mg.md)、[3D 渲染](../styles/3d.md)、[手绘 · 白板 · 水彩](../styles/hand.md) | Python / Web | MIT |
@@ -166,7 +166,7 @@
 | **[GL Transitions](https://github.com/gl-transitions/gl-transitions)** | 2.3k | 2026‑12 | [短视频 · 字幕 · 快剪](../styles/short.md)、[故障 · 后期特效](../styles/glitch.md) | GLSL | 见仓库 |
 | [GLSL Studies](https://github.com/gokayfem/glsl-studies) | 2.3k | 2026‑12 | [着色器 · 迷幻光影](../styles/shader.md)、[程序化生成 · 波函数坍缩](../styles/procgen.md) | GLSL | MIT |
 | [remocn](https://github.com/Remocn/remocn) | 2.3k | 2026‑12 | [扁平 MG 动效](../styles/mg.md)、[短视频 · 字幕 · 快剪](../styles/short.md) | React / TS | MIT |
-| [THREE.js PathTracing Renderer](https://github.com/erichlof/THREE.js-PathTracing-Renderer) | 2.3k | 2026‑11 | [写实光追](../styles/raytrace.md)、[3D 渲染](../styles/3d.md) | GLSL（three.js） | CC0-1.0 |
+| **[THREE.js PathTracing Renderer](https://github.com/erichlof/THREE.js-PathTracing-Renderer)** | 2.3k | 2026‑11 | [写实光追](../styles/raytrace.md)、[3D 渲染](../styles/3d.md) | GLSL（three.js） | CC0-1.0 |
 | [Kubai Icons](https://github.com/kubai087/kubai-icons) | 2.3k | 2026‑12 | [扁平 MG 动效](../styles/mg.md) | JavaScript / TypeScript（SVG） | 见仓库 |
 | **[AMLL](https://github.com/amll-dev/applemusic-like-lyrics)** | 2.3k | 2026‑12 | [动态文字 · 歌词](../styles/type.md)、[音乐可视化](../styles/audio.md) | React / Vue | AGPL-3.0 |
 | **[three-gpu-pathtracer](https://github.com/gkjohnson/three-gpu-pathtracer)** | 2.2k | 2026‑12 | [写实光追](../styles/raytrace.md)、[3D 渲染](../styles/3d.md) | JavaScript | MIT |
@@ -263,7 +263,7 @@
 | [motlab](https://github.com/staryone/motlab) | 822 | 2026‑12 | [扁平 MG 动效](../styles/mg.md)、[短视频 · 字幕 · 快剪](../styles/short.md) | JavaScript（Canvas） | Apache-2.0 |
 | [party-mode](https://github.com/preziotte/party-mode) | 811 | 2026‑08 | [音乐可视化](../styles/audio.md)、[数据可视化动画](../styles/data.md) | JavaScript | 见仓库 |
 | [snapcn](https://github.com/shadcn-labs/snapcn) | 807 | 2026‑12 | [短视频 · 字幕 · 快剪](../styles/short.md)、[扁平 MG 动效](../styles/mg.md)、[代码演示风](../styles/code.md) | TypeScript（Remotion） | MIT |
-| [Dwitter](https://github.com/lionleaf/dwitter) | 805 | 2026‑12 | [Demoscene 演示场景](../styles/demoscene.md)、[生成艺术 · 几何](../styles/gen.md) | JavaScript / Python | Apache-2.0 |
+| **[Dwitter](https://github.com/lionleaf/dwitter)** | 805 | 2026‑12 | [Demoscene 演示场景](../styles/demoscene.md)、[生成艺术 · 几何](../styles/gen.md) | JavaScript / Python | Apache-2.0 |
 | **[遨游太阳系](https://github.com/hyqzz/Solar-Wanderer)** | 799 | 2026‑11 | [星空 · 宇宙](../styles/space.md)、[3D 渲染](../styles/3d.md) | three.js | MIT |
 | [Procedural Terrains](https://github.com/ZyFou/ProceduralTerrains) | 782 | 2026‑11 | [程序化生成 · 波函数坍缩](../styles/procgen.md)、[3D 渲染](../styles/3d.md) | JavaScript（three.js） | MIT |
 | [demoit](https://github.com/dgageot/demoit) | 780 | 2026‑10 | [代码演示风](../styles/code.md) | JavaScript | Apache-2.0 |
@@ -336,17 +336,18 @@
 | [liquid_glass_renderer](https://github.com/whynotmake-it/flutter_liquid_glass) | 467 | 2026‑11 | [液态玻璃 · 玻璃拟态](../styles/liquid.md)、[着色器 · 迷幻光影](../styles/shader.md) | Dart（Flutter） | Apache-2.0 |
 | [Svader](https://github.com/sockmaster27/svader) | 467 | 2026‑12 | [着色器 · 迷幻光影](../styles/shader.md) | Svelte | MIT |
 | [DrawBot](https://github.com/typemytype/drawbot) | 458 | 2026‑12 | [动态文字 · 歌词](../styles/type.md)、[生成艺术 · 几何](../styles/gen.md) | Python | 见仓库 |
-| **[Open Cubic Player](https://github.com/mywave82/opencubicplayer)** | 458 | 2026‑08 | [音乐可视化](../styles/audio.md)、[Demoscene 演示场景](../styles/demoscene.md)、[ASCII · 终端](../styles/ascii.md) | C | GPL-2.0 |
+| [Open Cubic Player](https://github.com/mywave82/opencubicplayer) | 458 | 2026‑08 | [音乐可视化](../styles/audio.md)、[Demoscene 演示场景](../styles/demoscene.md)、[ASCII · 终端](../styles/ascii.md) | C | GPL-2.0 |
 | [The Golden Line](https://github.com/StarKnightt/golden-line) | 432 | 2026‑12 | [程序化生成 · 波函数坍缩](../styles/procgen.md)、[3D 渲染](../styles/3d.md) | HTML（three.js、WebGPU） | MIT |
 | **[algovivo](https://github.com/juniorrojas/algovivo)** | 423 | 2026‑12 | [人工生命 · 生长形态](../styles/alife.md) | JavaScript / WASM | MIT |
-| [Supermosh](https://github.com/supermosh/supermosh.github.io) | 420 | 2026‑12 | [故障 · 后期特效](../styles/glitch.md) | TypeScript | GPL-3.0 |
+| **[Supermosh](https://github.com/supermosh/supermosh.github.io)** | 420 | 2026‑12 | [故障 · 后期特效](../styles/glitch.md) | TypeScript | GPL-3.0 |
 | [manim-physics](https://github.com/Matheart/manim-physics) | 416 | 2026‑10 | [数学讲解风](../styles/math.md)、[粒子 · 流体 · 物理](../styles/particle.md) | Python | MIT |
 | [Agentic Product Demo](https://github.com/Alexwtlf/agentic-product-demo) | 412 | 2026‑08 | [短视频 · 字幕 · 快剪](../styles/short.md) | TypeScript | 见仓库 |
 | [iso-figure](https://github.com/MrBongoC/ai-iso-skill) | 409 | 2026‑10 | [等距 · 体素](../styles/iso.md)、[扁平 MG 动效](../styles/mg.md) | SVG / 技能 | MIT |
 | [Three.js Cinematic Skill](https://github.com/michaelheina/threejs-cinematic-skill-for-agents) | 406 | 2026‑12 | [3D 渲染](../styles/3d.md)、[着色器 · 迷幻光影](../styles/shader.md) | JavaScript（three.js） | MIT |
+| [Wrap Anything](https://github.com/Butter-Creatives/wrap-anything) | 404 | 2026‑12 | [数据可视化动画](../styles/data.md)、[扁平 MG 动效](../styles/mg.md)、[短视频 · 字幕 · 快剪](../styles/short.md) | JavaScript（p5.js） | MIT |
 | **[水墨 UI](https://github.com/shuimo-design/shuimo-ui)** | 403 | 2026‑07 | [水墨 · 水彩](../styles/ink.md) | Vue / TypeScript | MIT |
 | [react-native-effects](https://github.com/blazejkustra/react-native-effects) | 397 | 2026‑11 | [着色器 · 迷幻光影](../styles/shader.md) | TypeScript / WGSL | MIT |
-| [Rocket（音画同步工具）](https://github.com/rocket/rocket) | 395 | 2026‑11 | [Demoscene 演示场景](../styles/demoscene.md)、[Live Coding · VJ](../styles/live.md) | C++ / C / JavaScript | Zlib |
+| **[Rocket（音画同步工具）](https://github.com/rocket/rocket)** | 395 | 2026‑11 | [Demoscene 演示场景](../styles/demoscene.md)、[Live Coding · VJ](../styles/live.md) | C++ / C / JavaScript | Zlib |
 | [shipvideo](https://github.com/diggerhq/shipvideo) | 388 | 2026‑10 | [扁平 MG 动效](../styles/mg.md) | TypeScript | 见仓库 |
 | **[AquaInkGL](https://github.com/WishMelz/AquaInkGL)** | 387 | 2025‑12 | [水墨 · 水彩](../styles/ink.md)、[着色器 · 迷幻光影](../styles/shader.md) | WebGL | 见仓库 |
 | [motion2code](https://github.com/lovisdotio/motion2code) | 384 | 2026‑10 | [扁平 MG 动效](../styles/mg.md) | HTML | MIT |
@@ -374,7 +375,7 @@
 | **[Riso Window Seat](https://github.com/sevenevesai/riso-windowseat)** | 332 | 2026‑10 | [Riso · 剪纸拼贴](../styles/riso.md) | HTML | MIT |
 | [Poseidon](https://github.com/owenyuwono/poseidon) | 330 | 2026‑08 | [着色器 · 迷幻光影](../styles/shader.md)、[3D 渲染](../styles/3d.md) | three.js / TSL | MIT |
 | [weilanx Claude Videos](https://github.com/Azure12355/weilanx-claude-videos) | 329 | 2026‑11 | [手绘 · 白板 · 水彩](../styles/hand.md)、[像素 · 复古](../styles/pixel.md) | TypeScript | MIT |
-| **[Papercraft](https://github.com/rodrigorc/papercraft)** | 325 | 2026‑12 | [折纸 · 纸艺](../styles/origami.md)、[3D 渲染](../styles/3d.md) | Rust | GPL-3.0 |
+| **[Papercraft (rodrigorc)](https://github.com/rodrigorc/papercraft)** | 325 | 2026‑12 | [折纸 · 纸艺](../styles/origami.md)、[3D 渲染](../styles/3d.md) | Rust | GPL-3.0 |
 | **[Singularity](https://github.com/MisterPrada/singularity)** | 324 | 2026‑02 | [星空 · 宇宙](../styles/space.md)、[着色器 · 迷幻光影](../styles/shader.md) | three.js / TSL | 见仓库 |
 | **[termsand](https://github.com/cgsdev0/termsand)** | 322 | 2026‑11 | [落沙 · 像素物理](../styles/sand.md)、[ASCII · 终端](../styles/ascii.md) | Shell / tmux | MIT |
 | **[Papercut Explainer](https://github.com/0xS4N4TG/papercut-explainer)** | 321 | 2026‑12 | [Riso · 剪纸拼贴](../styles/riso.md)、[短视频 · 字幕 · 快剪](../styles/short.md) | TypeScript | MIT |
@@ -416,6 +417,7 @@
 | [VHS Productions](https://github.com/dmitrykurash/vhs-productions) | 221 | 2026‑12 | [VHS · 模拟信号](../styles/vhs.md)、[故障 · 后期特效](../styles/glitch.md) | TypeScript（WebGL 2） | MIT |
 | [Patchies](https://github.com/heypoom/patchies) | 218 | 2026‑11 | [Live Coding · VJ](../styles/live.md)、[生成艺术 · 几何](../styles/gen.md) | TypeScript / 网页 | AGPL-3.0 |
 | [Pixel VFX Codex](https://github.com/888wing/pixel-vfx-codex) | 216 | 2026‑11 | [像素 · 复古](../styles/pixel.md)、[粒子 · 流体 · 物理](../styles/particle.md)、[等距 · 体素](../styles/iso.md) | JavaScript | MIT |
+| [Cuneus](https://github.com/altunenes/cuneus) | 215 | 2026‑11 | [着色器 · 迷幻光影](../styles/shader.md)、[生成艺术 · 几何](../styles/gen.md) | Rust（WGSL） | MIT |
 | [Sandbox Science](https://github.com/DicSo92/SandboxScience) | 212 | 2026‑06 | [人工生命 · 生长形态](../styles/alife.md)、[粒子 · 流体 · 物理](../styles/particle.md) | TypeScript（Vue / WebGPU） | AGPL-3.0 |
 | [RuiC Motion Reel](https://github.com/HRuiCcc/RuiC-motion-reel) | 211 | 2026‑11 | [扁平 MG 动效](../styles/mg.md) | Python | 见仓库 |
 | [Pixel-art Gaussian Splats](https://github.com/cobanov/pixelart-gaussiansplat) | 208 | 2026‑11 | [像素 · 复古](../styles/pixel.md)、[3D 渲染](../styles/3d.md)、[抖动 · 1-bit](../styles/dither.md) | JavaScript（three.js） | MIT |
@@ -429,6 +431,7 @@
 | [I, Voyager Planetarium](https://github.com/ivoyager/planetarium) | 163 | 2026‑12 | [星空 · 宇宙](../styles/space.md)、[3D 渲染](../styles/3d.md) | Godot | Apache-2.0 |
 | [Galaxy Simulation](https://github.com/N0rvel/galaxy_sim) | 162 | 2026‑08 | [星空 · 宇宙](../styles/space.md)、[粒子 · 流体 · 物理](../styles/particle.md) | JavaScript（three.js） | MIT |
 | [Bytebeat Composer](https://github.com/SthephanShinkufag/bytebeat-composer) | 162 | 2026‑11 | [示波器 · 矢量光线](../styles/scope.md)、[Live Coding · VJ](../styles/live.md) | JavaScript | MIT |
+| [Drawing with Machines](https://github.com/golanlevin/DrawingWithMachines) | 162 | 2026‑11 | [绘图仪 · 单线画](../styles/plotter.md) | JavaScript（p5.js）、Processing | 见仓库 |
 | **[map-motion](https://github.com/SpaceZephyr/map-motion)** | 155 | 2026‑10 | [地图 · 路线动画](../styles/map.md) | Python | 见仓库 |
 | [persian-motion-director](https://github.com/atmirrr/persian-motion-director) | 154 | 2026‑10 | [动态文字 · 歌词](../styles/type.md)、[扁平 MG 动效](../styles/mg.md) | JavaScript（Remotion） | 见仓库 |
 | [NeonBlade UI](https://github.com/vprix21/neonblade-ui) | 148 | 2026‑12 | [科幻 HUD · 赛博界面](../styles/scifi.md) | TypeScript（React） | MIT |
@@ -449,6 +452,7 @@
 | [DeepSeek Opus Motion](https://github.com/8533502-dev/deepseek-opus-motion-skill) | 111 | 2026‑10 | [扁平 MG 动效](../styles/mg.md) | TypeScript | MIT |
 | [Drawn by Code](https://github.com/illodev/drawn-by-code) | 111 | 2026‑12 | [手绘 · 白板 · 水彩](../styles/hand.md)、[Riso · 剪纸拼贴](../styles/riso.md)、[扁平 MG 动效](../styles/mg.md) | JavaScript | MIT |
 | [NERV-UI](https://github.com/mdrbx/nerv-ui) | 111 | 2026‑12 | [科幻 HUD · 赛博界面](../styles/scifi.md) | TypeScript（React） | MIT |
+| [Galaxy Explorer](https://github.com/zjoooooo/galaxy-explorer) | 103 | 2026‑10 | [星空 · 宇宙](../styles/space.md)、[程序化生成 · 波函数坍缩](../styles/procgen.md) | HTML（three.js） | MIT |
 | [Ditherer](https://github.com/gyng/ditherer) | 102 | 2026‑10 | [抖动 · 1-bit](../styles/dither.md)、[故障 · 后期特效](../styles/glitch.md)、[VHS · 模拟信号](../styles/vhs.md) | TypeScript（WebGL2 / WASM） | MIT |
 | **[L-System Explorer](https://github.com/anvaka/lsystem)** | 101 | 2026‑11 | [人工生命 · 生长形态](../styles/alife.md)、[生成艺术 · 几何](../styles/gen.md) | JavaScript / WebGL | MIT |
 | **[triangler](https://github.com/tdh8316/triangler)** | 99 | 2026‑10 | [几何重构 · 低多边形](../styles/geo.md) | Python | MIT |
@@ -487,8 +491,10 @@
 | [墨韵](https://github.com/axtonliu/moyun) | 34 | 2026‑09 | [水墨 · 水彩](../styles/ink.md)、[流场 · 风场](../styles/flow.md) | HTML（WebGL2） | MIT |
 | [proof-engine](https://github.com/Mattbusel/proof-engine) | 33 | 2026‑12 | [分形 · 混沌 · 数学艺术](../styles/fractal.md)、[ASCII · 终端](../styles/ascii.md) | Rust | MIT |
 | [NASA-Punk: Observatory](https://github.com/flowersauce/NASA-Punk_Observatory) | 32 | 2026‑05 | [星空 · 宇宙](../styles/space.md)、[科幻 HUD · 赛博界面](../styles/scifi.md) | JavaScript（three.js） | MIT |
+| [ShadyTracer](https://github.com/lampmaker/ShadyTracer) | 32 | 2026‑12 | [写实光追](../styles/raytrace.md)、[3D 渲染](../styles/3d.md) | JavaScript（WebGPU） | MIT |
 | [VSand](https://github.com/Ealrann/VSand) | 31 | 2026‑07 | [落沙 · 像素物理](../styles/sand.md) | Vulkan / C++ | GPL-3.0 |
 | [Higgsfield Video Engineer](https://github.com/higgsfield-ai/higgsfield-video-engineer) | 31 | 2026‑12 | [写实光追](../styles/raytrace.md)、[3D 渲染](../styles/3d.md) | JavaScript（WebGPU） | MIT |
+| [gitropolis](https://github.com/Fengzdadi/gitropolis) | 31 | 2026‑11 | [等距 · 体素](../styles/iso.md)、[像素 · 复古](../styles/pixel.md)、[数据可视化动画](../styles/data.md) | JavaScript | MIT |
 | [Sakura Realm](https://github.com/Leonxlnx/sakura-realm) | 30 | 2026‑08 | [程序化生成 · 波函数坍缩](../styles/procgen.md)、[3D 渲染](../styles/3d.md) | JavaScript（three.js） | MIT |
 | [LSaO Visualizer](https://github.com/aaronfbianchi/LSaO-visualizer) | 29 | 2026‑11 | [示波器 · 矢量光线](../styles/scope.md)、[音乐可视化](../styles/audio.md) | Python | GPL-3.0 |
 | [Vector Space Adventure](https://github.com/anvaka/vector-space-adventure) | 29 | 2026‑11 | [流场 · 风场](../styles/flow.md)、[3D 渲染](../styles/3d.md) | JavaScript（WebGPU） | MIT |

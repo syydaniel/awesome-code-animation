@@ -6,7 +6,7 @@
 
 > Growing charts, bar chart races, Git history animations
 
-27 active projects · [Filter this style on the web version](https://syydaniel.github.io/awesome-code-animation/?lang=en&style=data#table-sec) · Close to: [Motion Graphics](mg.en.md), [Math Explainer](math.en.md), [Code & Terminal Demo](code.en.md)
+29 active projects · [Filter this style on the web version](https://syydaniel.github.io/awesome-code-animation/?lang=en&style=data#table-sec) · Close to: [Motion Graphics](mg.en.md), [Math Explainer](math.en.md), [Code & Terminal Demo](code.en.md)
 
 ## Core: start with these
 
@@ -18,7 +18,7 @@
 | **[Vizzu](https://github.com/vizzuhq/vizzu-lib)** | Chart library built for data animation. Charts morph smoothly into one another, good for data storytelling.<br><sub>Good for: Data story animation</sub> | JavaScript<br><sub>Apache-2.0</sub> | 2.1k | 2026‑04 |
 | **[deck.gl](https://github.com/visgl/deck.gl)** | Large-scale geospatial data visualization: animated trajectories, 3D column maps, and more.<br><sub>Good for: Map animation · Also in: [3D](../styles/3d.en.md), [Map & Route](../styles/map.en.md)</sub> | TypeScript<br><sub>MIT</sub> | 14.9k | 2026‑12 |
 
-## Other active tools · 18
+## Other active tools · 19
 
 | Project | What it does | Written in, license | Stars | Updated |
 | --- | --- | --- | ---: | --- |
@@ -40,14 +40,16 @@
 | **[manim-web](https://github.com/maloyan/manim-web)** | A TypeScript port of 3Blue1Brown's Manim that renders in a browser canvas, plus molecular, chemistry, biology and map modules.<br><sub>Good for: Math animation · Web · Also in: [Math Explainer](../styles/math.en.md)</sub> | TypeScript<br><sub>MIT</sub> | 538 | 2026‑11 |
 | **[Poetry Cloud](https://github.com/Cohenjikan/shiyun)** | Three thousand years of Chinese poetry as a galaxy you can fly through. Each of 33,000 poets is a star, linked by poems they wrote to each other.<br><sub>Good for: Data visualisation · Interactive scenes · Also in: [Space & Stars](../styles/space.en.md)</sub><br><sub>⚠️ The licence does not allow commercial use.</sub> | TypeScript (three.js)<br><sub>See repo</sub> | 304 | 2026‑12 |
 | **[sjvisualizer](https://github.com/SjoerdTilmans/sjvisualizer)** | Turns spreadsheet data into bar chart races and animated lines, pies and maps, and records them to video as they play.<br><sub>Good for: Data videos</sub><br><sub>⚠️ It records by screen capture, so keep the window visible while recording.</sub> | Python<br><sub>MIT</sub> | 241 | 2026‑09 |
+| **[gitropolis](https://github.com/Fengzdadi/gitropolis)** | Turns a git repo into a pixel-art city. Each file is a building, and the skyline grows commit by commit into a different city for each kind of codebase.<br><sub>Good for: Data visualisation · Backgrounds · Also in: [Isometric & Voxel](../styles/iso.en.md), [Pixel & Retro](../styles/pixel.en.md)</sub> | JavaScript<br><sub>MIT</sub> | 31 | 2026‑11 |
 
-## Skills and films where AI writes the code · 4
+## Skills and films where AI writes the code · 5
 
 | Project | What it does | Written in, license | Stars | Updated |
 | --- | --- | --- | ---: | --- |
 | **[anything2explainer](https://github.com/Vincentwei1021/anything2explainer)** | Give it a topic and it makes a black-background motion graphics explainer video, with voiceover and captions. Every frame is rendered in code.<br><sub>Good for: Explainer videos · Also in: [Motion Graphics](../styles/mg.en.md)</sub> | React / TS<br><sub>See repo</sub> | 4.2k | 2026‑12 |
 | **[AI Animation Skills](https://github.com/Unclecheng-li/AI_Animation)** | 17 skills that have an AI coding agent write single-file HTML animations: PPT-style explainers, flowcharts, network protocols, animated architecture diagrams, storyboards and more.<br><sub>Good for: Explainer decks · Concept animations · Also in: [Motion Graphics](../styles/mg.en.md)</sub> | HTML / skill<br><sub>MIT</sub> | 2k | 2026‑12 |
 | **[Content Studio (design-agent)](https://github.com/langchain-ai/design-agent)** | LangChain's open-source design agent: ask in a chat thread and get on-brand stills, decks, diagrams, charts and motion graphics back. Video is built in HyperFrames; code renders, checks and delivers.<br><sub>Good for: Brand assets · Launch films · Also in: [Motion Graphics](../styles/mg.en.md)</sub><br><sub>⚠️ Built on Deep Agents; full deployment runs in Slack, and it can be tried locally without keys. Image generation is optional and needs your own OpenAI or Google key.</sub> | JavaScript / Python (HyperFrames)<br><sub>Apache-2.0</sub> | 841 | 2026‑12 |
+| **[Wrap Anything](https://github.com/Butter-Creatives/wrap-anything)** | Turns your data into a vertical year-in-review video with big numbers, rankings and card packs. The whole film is one p5.js sketch with an export button.<br><sub>Good for: Year in review · Data shorts · Also in: [Motion Graphics](../styles/mg.en.md), [Shorts, Captions & Editing](../styles/short.en.md)</sub><br><sub>⚠️ The bundled templates imitate Spotify Wrapped, so use your own look for commercial work.</sub> | JavaScript (p5.js)<br><sub>MIT</sub> | 404 | 2026‑12 |
 | **[YouTube Motion Graphics](https://github.com/sirioberati/YouTube-AI-Motion-Graphics)** | 74 animated HTML explainer boards (charts, diagrams, flows) for YouTube explainer videos.<br><sub>Good for: Explainer video assets · Also in: [Motion Graphics](../styles/mg.en.md)</sub> | HTML<br><sub>MIT</sub> | 310 | 2026‑10 |
 
 <sub>"See repo" means GitHub couldn't detect the license, so check the repository before commercial use.</sub>

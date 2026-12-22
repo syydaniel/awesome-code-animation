@@ -6,13 +6,14 @@
 
 > 物理正确的光线反弹，柔和阴影、焦散和景深
 
-9 个在更新的项目 · [在网页版里筛选这种画风](https://syydaniel.github.io/awesome-code-animation/?lang=zh&style=raytrace#table-sec) · 相近的画风：[3D 渲染](3d.md)、[扁平 MG 动效](mg.md)、[着色器 · 迷幻光影](shader.md)
+10 个在更新的项目 · [在网页版里筛选这种画风](https://syydaniel.github.io/awesome-code-animation/?lang=zh&style=raytrace#table-sec) · 相近的画风：[3D 渲染](3d.md)、[扁平 MG 动效](mg.md)、[着色器 · 迷幻光影](shader.md)
 
 ## 核心：先用这几个
 
 | 项目 | 能做什么 | 写法和许可证 | 星数 | 更新 |
 | --- | --- | --- | ---: | --- |
 | **[three-gpu-pathtracer](https://github.com/gkjohnson/three-gpu-pathtracer)** | three.js 的 GPU 路径追踪渲染器，让网页 3D 场景有真实的光照、反射和景深。<br><sub>适合：写实渲染 · 也在：[3D 渲染](../styles/3d.md)</sub> | JavaScript<br><sub>MIT</sub> | 2.2k | 2026‑12 |
+| **[THREE.js PathTracing Renderer](https://github.com/erichlof/THREE.js-PathTracing-Renderer)** | 在网页里实时算光线追踪：光在屋里弹来弹去、玻璃折射、景深都有，附一长串能走进去看的演示。<br><sub>适合：互动场景 · 学习 · 也在：[3D 渲染](../styles/3d.md)</sub> | GLSL（three.js）<br><sub>CC0-1.0</sub> | 2.3k | 2026‑11 |
 | **[Mitsuba 3](https://github.com/mitsuba-renderer/mitsuba3)** | 研究级物理渲染器，用 Python 脚本搭场景、渲染逐帧动画。<br><sub>适合：写实渲染 · 也在：[3D 渲染](../styles/3d.md)</sub> | C++ / Python<br><sub>见仓库</sub> | 3.1k | 2026‑12 |
 | **[mutracer](https://github.com/pissang/mutracer)** | ECharts 作者之一写的 WebGPU 物理渲染路径追踪器。<br><sub>适合：写实渲染 · 也在：[3D 渲染](../styles/3d.md)</sub> | TypeScript / WebGPU<br><sub>MIT</sub> | 272 | 2026‑12 |
 | **[retrace.gl](https://github.com/stasilo/retrace.gl)** | 用代码定义有向距离场 CSG 形体，光线追踪渲染后可以导出。<br><sub>适合：光追 3D · 也在：[着色器 · 迷幻光影](../styles/shader.md)、[3D 渲染](../styles/3d.md)</sub> | JavaScript<br><sub>GPL-3.0</sub> | 197 | 2026‑10 |
@@ -21,8 +22,8 @@
 
 | 项目 | 能做什么 | 写法和许可证 | 星数 | 更新 |
 | --- | --- | --- | ---: | --- |
-| **[THREE.js PathTracing Renderer](https://github.com/erichlof/THREE.js-PathTracing-Renderer)** | 在网页里实时算光线追踪：光在屋里弹来弹去、玻璃折射、景深都有，附一长串能走进去看的演示。<br><sub>适合：互动场景 · 学习 · 也在：[3D 渲染](../styles/3d.md)</sub> | GLSL（three.js）<br><sub>CC0-1.0</sub> | 2.3k | 2026‑11 |
 | **[CPU 路径追踪公开课](https://github.com/HeaoYe/CPUPathTracing)** | B 站公开课的配套代码：从零写一个写实渲染器，一讲一讲做出金属、玻璃、环境光照和光谱渲染的画面。<br><sub>适合：中文教程</sub><br><sub>⚠️ 渲染的是单张静帧。</sub> | C++<br><sub>MIT</sub> | 68 | 2026‑08 |
+| **[ShadyTracer](https://github.com/lampmaker/ShadyTracer)** | 打开网页就能用的光线追踪器：形状用代码写，棱镜能分出彩虹，镜头和灯光都能打关键帧，导出视频或 GIF。<br><sub>适合：三维短片 · 产品画面 · 也在：[3D 渲染](../styles/3d.md)</sub><br><sub>⚠️ 主要为灯具设计做的，测光那部分可以不管；还在开发中。</sub> | JavaScript（WebGPU）<br><sub>MIT</sub> | 32 | 2026‑12 |
 
 ## 让 AI 写代码的技能和作品 · 3
 

@@ -1,6 +1,6 @@
 [← 回到图鉴首页](../README.md#index) · [English](ai.en.md)
 
-# 让 AI 写代码出片 · 132
+# 让 AI 写代码出片 · 133
 
 这里的项目都是让 Claude、Opus 等 AI 编程助手写代码来出画面的：有装上就能用的技能，也有公开了源码的作品。画面仍然由代码渲染，不用视频或图像生成模型。
 
@@ -14,6 +14,7 @@
 | **[pixelfx](https://github.com/patch-gg/pixelfx)** | 244 个用代码写的像素特效动画：火焰、爆炸、魔法、天气等，可导出精灵图；附带 AI 编程助手技能。<br><sub>适合：像素特效素材 · 画风：[像素 · 复古](../styles/pixel.md)</sub> | JavaScript<br><sub>MIT</sub> | 13.5k | 2026‑11 |
 | **[Remotion Skills](https://github.com/remotion-dev/skills)** | Remotion 官方的 AI 编程助手技能，让 Claude Code 等直接写 Remotion 视频。<br><sub>适合：MV · 短视频 · 画风：[扁平 MG 动效](../styles/mg.md)</sub> | Markdown 技能<br><sub>见仓库</sub> | 9.9k | 2026‑12 |
 | **[huashu-art-motion](https://github.com/alchaincyf/huashu-art-motion)** | 国人作品：35 种艺术画风、9 种解说语法，用代码让画动起来，配乐也是代码合成。<br><sub>适合：艺术动画 · 画风：[手绘 · 白板 · 水彩](../styles/hand.md)、[水墨 · 水彩](../styles/ink.md)</sub><br><sub>⚠️ 画面里需要真人时会交给生图模型出帧，其余画面由代码绘制。</sub> | JavaScript<br><sub>MIT</sub> | 9k | 2026‑12 |
+| **[Papercraft (xikhar)](https://github.com/xikhar/papercraft)** | 让 AI 编程助手搭立体书风格的场景：纸片从地面沿折痕立起来，有纸边、软阴影和微距景深，能导出横屏竖屏视频。<br><sub>适合：短片 · 互动场景 · 画风：[折纸 · 纸艺](../styles/origami.md)、[3D 渲染](../styles/3d.md)</sub><br><sub>⚠️ 可以接图像、视频生成服务做素材，默认不用，纯代码就能出片。</sub> | JavaScript（three.js）<br><sub>MIT</sub> | 5.1k | 2026‑12 |
 | **[Animate](https://github.com/cth9191/animate)** | Claude Code 技能：用单个 canvas 程序化绘制短动画，内置剪纸、排线墨水、Riso 印刷、速写本、数学、像素、等距 7 种画风。<br><sub>适合：讲解视频 · 短片 · 画风：[手绘 · 白板 · 水彩](../styles/hand.md)、[像素 · 复古](../styles/pixel.md)、[数学讲解风](../styles/math.md)、[Riso · 剪纸拼贴](../styles/riso.md)</sub> | JavaScript / Canvas<br><sub>MIT</sub> | 3.1k | 2026‑10 |
 | **[Code2Video](https://github.com/showlab/Code2Video)** | 学术项目：让大模型编写 Manim 代码，自动生成教学讲解视频，画面全部由代码渲染。<br><sub>适合：讲解视频 · 画风：[数学讲解风](../styles/math.md)</sub> | Python<br><sub>MIT</sub> | 2.6k | 2026‑11 |
 | **[代码动画画风提示词](https://github.com/XiaoyeCodes/code-animation-prompts)** | 341 种代码动画画风提示词和 196 张参考静帧，带离线挑选器，可装成 Claude Code / Codex 技能。<br><sub>适合：画风提示词 · 画风：[扁平 MG 动效](../styles/mg.md)</sub> | HTML / 技能<br><sub>见仓库</sub> | 2.1k | 2026‑11 |
@@ -36,7 +37,6 @@
 | **[Claude Animated Shorts](https://github.com/mromidev/claude-animated-shorts)** | Claude 技能：做一分钟的竖屏动画故事，2D 角色配彩色 3D 小镇、描边和运镜，three.js 加 Remotion 渲染。<br><sub>适合：竖屏故事短片 · 画风：[3D 渲染](../styles/3d.md)、[短视频 · 字幕 · 快剪](../styles/short.md)</sub> | TypeScript（Remotion + three.js）<br><sub>MIT</sub> | 7.4k | 2026‑11 |
 | **[Lottie Skill](https://github.com/diffusionstudio/lottie)** | 让 Claude Code / Codex 直接写出可上线的 Lottie 动画文件。<br><sub>适合：Lottie 动画 · 画风：[扁平 MG 动效](../styles/mg.md)</sub> | TypeScript<br><sub>MIT</sub> | 5.9k | 2026‑07 |
 | **[onetake](https://github.com/feitangyuan/onetake)** | 一镜到底的动效短片技能：每个画面都从上一个画面里长出来，不像 PPT 那样换页。<br><sub>适合：产品发布片 · 画风：[扁平 MG 动效](../styles/mg.md)</sub><br><sub>⚠️ 另有付费的 Pro 版。</sub> | Python / HTML<br><sub>见仓库</sub> | 5.3k | 2026‑12 |
-| **[Papercraft](https://github.com/xikhar/papercraft)** | 让 AI 编程助手搭立体书风格的场景：纸片从地面沿折痕立起来，有纸边、软阴影和微距景深，能导出横屏竖屏视频。<br><sub>适合：短片 · 互动场景 · 画风：[折纸 · 纸艺](../styles/origami.md)、[3D 渲染](../styles/3d.md)</sub><br><sub>⚠️ 可以接图像、视频生成服务做素材，默认不用，纯代码就能出片。</sub> | JavaScript（three.js）<br><sub>MIT</sub> | 5.1k | 2026‑12 |
 | **[html-video](https://github.com/nexu-io/html-video)** | 让本地 AI 编程助手把 HTML/CSS 写成视频，自带动态字体、瑞士网格、数据卡片等 21 个模板。<br><sub>适合：短视频 · 宣传片 · 画风：[扁平 MG 动效](../styles/mg.md)、[动态文字 · 歌词](../styles/type.md)</sub> | HTML / CSS<br><sub>Apache-2.0</sub> | 5k | 2026‑11 |
 | **[MG Styles 15](https://github.com/Vincentwei1021/mg-styles-15)** | 15 种动效画风样片，每支都由 Claude Opus 5.5 根据一句提示词写代码做出，附提示词和源码。<br><sub>适合：画风样片 · 画风：[扁平 MG 动效](../styles/mg.md)、[3D 渲染](../styles/3d.md)、[手绘 · 白板 · 水彩](../styles/hand.md)</sub><br><sub>⚠️ 15 支里只有 3D 那一支用到 Blender，其余都是纯代码。</sub> | Python / Web<br><sub>MIT</sub> | 5k | 2026‑12 |
 | **[Motion Design Skill](https://github.com/LottieFiles/motion-design-skill)** | 教 AI 助手动效设计原则：节奏、缓动、编排和迪士尼动画法则。<br><sub>适合：动效设计 · 画风：[扁平 MG 动效](../styles/mg.md)</sub> | Markdown 技能<br><sub>MIT</sub> | 4.8k | 2026‑11 |
@@ -110,6 +110,7 @@
 | **[Agentic Product Demo](https://github.com/Alexwtlf/agentic-product-demo)** | 让 AI 编程助手用 Remotion 做产品演示视频，界面是用代码重建的，不是录屏。<br><sub>适合：产品演示视频 · 画风：[短视频 · 字幕 · 快剪](../styles/short.md)</sub> | TypeScript<br><sub>见仓库</sub> | 412 | 2026‑08 |
 | **[iso-figure](https://github.com/MrBongoC/ai-iso-skill)** | Claude 技能：说出一个物件，得到一个 HTML 文件，里面是细线等距图，按下零件会动、会出数字或声音。<br><sub>适合：等距插图 · 交互动画 · 画风：[等距 · 体素](../styles/iso.md)、[扁平 MG 动效](../styles/mg.md)</sub> | SVG / 技能<br><sub>MIT</sub> | 409 | 2026‑10 |
 | **[Three.js Cinematic Skill](https://github.com/michaelheina/threejs-cinematic-skill-for-agents)** | 给 AI 编程助手一张图，搭出电影感的 three.js 场景：体积云、逆光、胶片镜头质感，再逐帧渲染成 4K 视频。<br><sub>适合：电影感短片 · 画风：[3D 渲染](../styles/3d.md)、[着色器 · 迷幻光影](../styles/shader.md)</sub><br><sub>⚠️ 可选：让生图模型重画关键帧当对照，成片画面仍由 three.js 渲染。示例用了少量 CC0 贴图，配乐由 ElevenLabs 生成。</sub> | JavaScript（three.js）<br><sub>MIT</sub> | 406 | 2026‑12 |
+| **[Wrap Anything](https://github.com/Butter-Creatives/wrap-anything)** | 把一份数据做成年度回顾竖屏短片：大数字、排行榜、开卡包，整支片子就是一个 p5.js 程序，点一下就能导出。<br><sub>适合：年度回顾 · 数据短片 · 画风：[数据可视化动画](../styles/data.md)、[扁平 MG 动效](../styles/mg.md)、[短视频 · 字幕 · 快剪](../styles/short.md)</sub><br><sub>⚠️ 自带的模板照着 Spotify 年度回顾做的，商用最好换成自己的样式。</sub> | JavaScript（p5.js）<br><sub>MIT</sub> | 404 | 2026‑12 |
 | **[shipvideo](https://github.com/diggerhq/shipvideo)** | 贴一个网址或一句话，Opus 写 HTML、云端渲染，得到 20–40 秒的发布视频，不用视频模型。<br><sub>适合：产品发布片 · 画风：[扁平 MG 动效](../styles/mg.md)</sub> | TypeScript<br><sub>见仓库</sub> | 388 | 2026‑10 |
 | **[motion2code](https://github.com/lovisdotio/motion2code)** | 把一段动效视频复刻成循环的 SVG + GSAP 代码，并逐帧比对。<br><sub>适合：复刻动效 · 画风：[扁平 MG 动效](../styles/mg.md)</sub><br><sub>⚠️ 示例里的参考视频由视频模型生成；本技能只负责用代码复刻。</sub> | HTML<br><sub>MIT</sub> | 384 | 2026‑10 |
 | **[eian-riso-broll](https://github.com/YIAN6557/eian-riso-broll)** | 把口播稿交给 AI 编程助手，它挑出该配画面的句子，做成双色孔版印刷风格的竖屏动画。<br><sub>适合：口播配图动画 · 画风：[Riso · 剪纸拼贴](../styles/riso.md)、[短视频 · 字幕 · 快剪](../styles/short.md)</sub><br><sub>⚠️ 许可证只允许个人非商业使用。</sub> | JavaScript<br><sub>见仓库</sub> | 381 | 2026‑10 |

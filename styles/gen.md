@@ -6,7 +6,7 @@
 
 > 算法图案、流场、无缝循环
 
-41 个在更新的项目 · [在网页版里筛选这种画风](https://syydaniel.github.io/awesome-code-animation/?lang=zh&style=gen#table-sec) · 相近的画风：[扁平 MG 动效](mg.md)、[着色器 · 迷幻光影](shader.md)、[3D 渲染](3d.md)
+42 个在更新的项目 · [在网页版里筛选这种画风](https://syydaniel.github.io/awesome-code-animation/?lang=zh&style=gen#table-sec) · 相近的画风：[扁平 MG 动效](mg.md)、[着色器 · 迷幻光影](shader.md)、[3D 渲染](3d.md)
 
 ## 核心：先用这几个
 
@@ -19,7 +19,7 @@
 | **[css-doodle](https://github.com/css-doodle/css-doodle)** | 用 CSS 规则批量生成图案和动画的网页组件。<br><sub>适合：生成艺术</sub> | CSS<br><sub>MPL-2.0</sub> | 6.1k | 2026‑12 |
 | **[Two.js](https://github.com/jonobr1/two.js)** | 2D 矢量绘图 API，同一套代码可输出 SVG、Canvas 或 WebGL，适合几何扁平动画。<br><sub>适合：网页动画 · 也在：[扁平 MG 动效](../styles/mg.md)</sub> | JavaScript<br><sub>MIT</sub> | 9.1k | 2026‑12 |
 
-## 其他在更新的工具 · 30
+## 其他在更新的工具 · 31
 
 | 项目 | 能做什么 | 写法和许可证 | 星数 | 更新 |
 | --- | --- | --- | ---: | --- |
@@ -51,6 +51,7 @@
 | **[Coldtype](https://github.com/coldtype/coldtype)** | Python 写的展示型排版与动画工具，可以跟着音频节奏做字形变化，适合歌词 MV 和动态字体。<br><sub>适合：歌词 MV · 动态字体 · 也在：[动态文字 · 歌词](../styles/type.md)</sub> | Python<br><sub>Apache-2.0</sub> | 346 | 2026‑08 |
 | **[flow-fields](https://github.com/romellogoodman/flow-fields)** | 创建流场的 JavaScript 库，画出顺着噪声流动的线条。<br><sub>适合：流场生成艺术 · 也在：[流场 · 风场](../styles/flow.md)</sub> | JavaScript<br><sub>MIT</sub> | 310 | 2026‑09 |
 | **[Patchies](https://github.com/heypoom/patchies)** | 网页里的创意编程连线工具：把 p5.js、Hydra、GLSL、three.js 等小程序像模块一样连起来，做声画联动。<br><sub>适合：现场编程 · 创意编程 · 也在：[Live Coding · VJ](../styles/live.md)</sub><br><sub>⚠️ AGPL-3.0 许可。</sub> | TypeScript / 网页<br><sub>AGPL-3.0</sub> | 218 | 2026‑11 |
+| **[Cuneus](https://github.com/altunenes/cuneus)** | 写计算着色器出画面的工具：改完代码马上看到，黏菌、黑洞、流体都有现成例子，还能对着音乐逐帧导出。<br><sub>适合：着色器素材 · 音乐可视化 · 也在：[着色器 · 迷幻光影](../styles/shader.md)</sub> | Rust（WGSL）<br><sub>MIT</sub> | 215 | 2026‑11 |
 | **[L-System Explorer](https://github.com/anvaka/lsystem)** | WebGL 的 L 系统浏览器，几行规则长出植物、雪花和分形曲线。<br><sub>适合：生长图案 · 也在：[人工生命 · 生长形态](../styles/alife.md)</sub> | JavaScript / WebGL<br><sub>MIT</sub> | 101 | 2026‑11 |
 | **[neon](https://github.com/Stanko/neon)** | 用二维向量场生成的霓虹线条生成艺术。<br><sub>适合：生成艺术 · 也在：[流场 · 风场](../styles/flow.md)</sub> | JavaScript<br><sub>见仓库</sub> | 44 | 2026‑01 |
 

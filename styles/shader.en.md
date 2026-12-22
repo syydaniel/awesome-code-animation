@@ -6,7 +6,7 @@
 
 > Procedural light, noise, fluid gradients and abstract forms
 
-93 active projects · [Filter this style on the web version](https://syydaniel.github.io/awesome-code-animation/?lang=en&style=shader#table-sec) · Close to: [3D](3d.en.md), [Liquid Glass](liquid.en.md), [Live Coding & VJ](live.en.md)
+94 active projects · [Filter this style on the web version](https://syydaniel.github.io/awesome-code-animation/?lang=en&style=shader#table-sec) · Close to: [3D](3d.en.md), [Liquid Glass](liquid.en.md), [Live Coding & VJ](live.en.md)
 
 ## Core: start with these
 
@@ -19,7 +19,7 @@
 | **[TypeGPU](https://github.com/software-mansion/TypeGPU)** | Toolkit for writing WebGPU shaders in TypeScript. Type-safe, works on the web and in React Native.<br><sub>Good for: WebGPU shaders</sub> | TypeScript / WebGPU<br><sub>MIT</sub> | 3.4k | 2026‑12 |
 | **[Shaders](https://github.com/shader-effects-inc/shaders)** | WebGPU effect components for React, Vue, Svelte, Solid, and other frameworks.<br><sub>Good for: Web effects</sub> | TypeScript<br><sub>MIT</sub> | 6.2k | 2026‑12 |
 
-## Other active tools · 83
+## Other active tools · 84
 
 | Project | What it does | Written in, license | Stars | Updated |
 | --- | --- | --- | ---: | --- |
@@ -100,6 +100,7 @@
 | **[Geiss](https://github.com/geissomatik/geiss)** | The classic trippy visualizer from the Winamp days, with colours that flow and warp to the music. The source is open to read and build.<br><sub>Good for: Music visuals · Screensaver · Also in: [Music Visualization](../styles/audio.en.md)</sub><br><sub>⚠️ Windows only.</sub> | C++<br><sub>BSD-3-Clause</sub> | 284 | 2026‑10 |
 | **[Radiance](https://github.com/zbanks/radiance)** | Video art software for VJs: beat detection, shader effect chains, and mixing of GIF and video clips.<br><sub>Good for: VJ · Also in: [Live Coding & VJ](../styles/live.en.md), [Music Visualization](../styles/audio.en.md)</sub> | C++<br><sub>See repo</sub> | 249 | 2026‑04 |
 | **[three-good-godrays](https://github.com/Ameobea/three-good-godrays)** | Screen-space ray-marched volumetric light (god rays) for three.js.<br><sub>Good for: 3D post-processing · Also in: [3D](../styles/3d.en.md)</sub> | TypeScript<br><sub>See repo</sub> | 242 | 2026‑11 |
+| **[Cuneus](https://github.com/altunenes/cuneus)** | A tool for making visuals with compute shaders. It reloads as you edit, ships with slime mould, black hole and fluid examples, and exports in sync with music.<br><sub>Good for: Shader footage · Music visuals · Also in: [Generative Art](../styles/gen.en.md)</sub> | Rust (WGSL)<br><sub>MIT</sub> | 215 | 2026‑11 |
 | **[retrace.gl](https://github.com/stasilo/retrace.gl)** | Define signed distance field CSG shapes in code, ray trace them, and export the result.<br><sub>Good for: Ray-traced 3D · Also in: [Path Tracing](../styles/raytrace.en.md), [3D](../styles/3d.en.md)</sub> | JavaScript<br><sub>GPL-3.0</sub> | 197 | 2026‑10 |
 | **[WebGL CRT Shader](https://github.com/gingerbeardman/webgl-crt-shader)** | Adjustable CRT shader for web canvas: scanlines, screen curvature, phosphor ghosting.<br><sub>Good for: CRT post-processing · Also in: [VHS & Analog](../styles/vhs.en.md)</sub> | WebGL<br><sub>MIT</sub> | 186 | 2026‑01 |
 | **[Black Hole](https://github.com/ibra-kdbra/black-hole)** | Black hole and accretion disk made with three.js and GLSL shaders.<br><sub>Good for: Space effects · Also in: [Space & Stars](../styles/space.en.md)</sub> | three.js / GLSL<br><sub>MIT</sub> | 115 | 2026‑12 |

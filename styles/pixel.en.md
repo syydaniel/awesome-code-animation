@@ -6,7 +6,7 @@
 
 > Low resolution, limited palettes, CRT scanlines, PS1 texture
 
-36 active projects · [Filter this style on the web version](https://syydaniel.github.io/awesome-code-animation/?lang=en&style=pixel#table-sec) · Close to: [VHS & Analog](vhs.en.md), [Shaders & Psychedelic](shader.en.md), [3D](3d.en.md)
+37 active projects · [Filter this style on the web version](https://syydaniel.github.io/awesome-code-animation/?lang=en&style=pixel#table-sec) · Close to: [Isometric & Voxel](iso.en.md), [VHS & Analog](vhs.en.md), [Shaders & Psychedelic](shader.en.md)
 
 ## Core: start with these
 
@@ -18,7 +18,7 @@
 | **[libretro GLSL Shaders](https://github.com/libretro/glsl-shaders)** | RetroArch shader collection: CRT scanlines, pixel upscaling, and other retro display effects.<br><sub>Good for: Retro post-processing · Also in: [Shaders & Psychedelic](../styles/shader.en.md), [VHS & Analog](../styles/vhs.en.md)</sub> | GLSL<br><sub>See repo</sub> | 1.3k | 2026‑12 |
 | **[pixelfx](https://github.com/patch-gg/pixelfx)** | 244 pixel effect animations written in code: fire, explosions, magic, weather, and more. Exports sprite sheets. Includes an AI coding agent skill.<br><sub>Good for: Pixel effect assets</sub> | JavaScript<br><sub>MIT</sub> | 13.5k | 2026‑11 |
 
-## Other active tools · 24
+## Other active tools · 25
 
 | Project | What it does | Written in, license | Stars | Updated |
 | --- | --- | --- | ---: | --- |
@@ -46,6 +46,7 @@
 | **[Noxe Pixel Engine](https://github.com/danieljan-design/noxe-pixel-engine)** | Draws small 3D scenes as pixel art in real time, with day and night, rain and snow, synthesised sound and 60 fps video export.<br><sub>Good for: Shorts · Backgrounds · Also in: [Isometric & Voxel](../styles/iso.en.md)</sub> | JavaScript (three.js)<br><sub>MIT</sub> | 81 | 2026‑11 |
 | **[FallingSandEngine](https://github.com/PieKing1215/FallingSandEngine)** | Experimental 2D falling sand engine in Rust, where every pixel takes part in physics like in Noita.<br><sub>Good for: Falling sand engines · Also in: [Falling Sand](../styles/sand.en.md)</sub> | Rust<br><sub>BSD-3-Clause</sub> | 76 | 2026‑04 |
 | **[Second Reality (JavaScript port)](https://github.com/covalichou/second-reality-js)** | A browser rewrite of the 1993 DOS demo Second Reality. Open it and watch; comments in the source explain the main effects.<br><sub>Good for: Classic remake · Learning effects · Also in: [Demoscene](../styles/demoscene.en.md)</sub><br><sub>⚠️ No license in the repo: fine to learn from, but don't copy the code.</sub> | JavaScript<br><sub>See repo</sub> | 70 | 2026‑02 |
+| **[gitropolis](https://github.com/Fengzdadi/gitropolis)** | Turns a git repo into a pixel-art city. Each file is a building, and the skyline grows commit by commit into a different city for each kind of codebase.<br><sub>Good for: Data visualisation · Backgrounds · Also in: [Isometric & Voxel](../styles/iso.en.md), [Data Animation](../styles/data.en.md)</sub> | JavaScript<br><sub>MIT</sub> | 31 | 2026‑11 |
 
 ## Skills and films where AI writes the code · 7
 

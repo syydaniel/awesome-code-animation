@@ -6,7 +6,7 @@
 
 > Flat shapes, springy easing and shape morphs
 
-109 active projects · [Filter this style on the web version](https://syydaniel.github.io/awesome-code-animation/?lang=en&style=mg#table-sec) · Close to: [Kinetic Type & Lyrics](type.en.md), [Shorts, Captions & Editing](short.en.md), [3D](3d.en.md)
+110 active projects · [Filter this style on the web version](https://syydaniel.github.io/awesome-code-animation/?lang=en&style=mg#table-sec) · Close to: [Kinetic Type & Lyrics](type.en.md), [Shorts, Captions & Editing](short.en.md), [3D](3d.en.md)
 
 ## Core: start with these
 
@@ -56,7 +56,7 @@
 | **[drawsvg](https://github.com/cduck/drawsvg)** | Generate SVG graphics and animations from Python, with interactive preview in Jupyter.<br><sub>Good for: SVG animation · Also in: [Data Animation](../styles/data.en.md)</sub> | Python<br><sub>MIT</sub> | 704 | 2026‑11 |
 | **[Remotion Bits](https://github.com/av/remotion-bits)** | Ready-made animation components for Remotion: text effects, gradient transitions, particles, 3D scenes, charts and more; pull in only what you need.<br><sub>Good for: MG components · Short videos · Also in: [Kinetic Type & Lyrics](../styles/type.en.md), [Particles & Physics](../styles/particle.en.md)</sub><br><sub>⚠️ Not affiliated with the Remotion team.</sub> | TypeScript (Remotion)<br><sub>MIT</sub> | 531 | 2026‑09 |
 
-## Skills and films where AI writes the code · 71
+## Skills and films where AI writes the code · 72
 
 | Project | What it does | Written in, license | Stars | Updated |
 | --- | --- | --- | ---: | --- |
@@ -113,6 +113,7 @@
 | **[lemo-wake](https://github.com/lemomo-ai/lemo-wake)** | Give Claude Code one picture and it takes the text, objects and people apart, rebuilds them in code and makes a seamless loop of about five seconds.<br><sub>Good for: Photo loops · Logo motion · Also in: [Shorts, Captions & Editing](../styles/short.en.md)</sub><br><sub>⚠️ Code and docs are CC BY-NC 4.0 (no commercial use). Optional small local models handle cut-outs, depth and background fill (LaMa) and are only downloaded after you agree; no image generation.</sub> | Python / HTML<br><sub>See repo</sub> | 473 | 2026‑10 |
 | **[animation-styles](https://github.com/deenukhan/animation-styles)** | One tea-pouring clip redrawn in 39 styles, including chalkboard, blueprint, watercolour and ukiyo-e. Swap in your own story.<br><sub>Good for: Style comparison · Short videos · Also in: [Hand-drawn & Whiteboard](../styles/hand.en.md), [Pixel & Retro](../styles/pixel.en.md)</sub> | TypeScript (Remotion)<br><sub>MIT</sub> | 473 | 2026‑12 |
 | **[iso-figure](https://github.com/MrBongoC/ai-iso-skill)** | A Claude skill: name an object and get one HTML file with a hairline isometric drawing whose parts move, count or play notes when pressed.<br><sub>Good for: Isometric figures · Interactive animation · Also in: [Isometric & Voxel](../styles/iso.en.md)</sub> | SVG / skill<br><sub>MIT</sub> | 409 | 2026‑10 |
+| **[Wrap Anything](https://github.com/Butter-Creatives/wrap-anything)** | Turns your data into a vertical year-in-review video with big numbers, rankings and card packs. The whole film is one p5.js sketch with an export button.<br><sub>Good for: Year in review · Data shorts · Also in: [Data Animation](../styles/data.en.md), [Shorts, Captions & Editing](../styles/short.en.md)</sub><br><sub>⚠️ The bundled templates imitate Spotify Wrapped, so use your own look for commercial work.</sub> | JavaScript (p5.js)<br><sub>MIT</sub> | 404 | 2026‑12 |
 | **[shipvideo](https://github.com/diggerhq/shipvideo)** | Paste a URL or a one-line prompt: Opus writes HTML and renders it in the cloud, giving a 20 to 40 second launch video with no video model.<br><sub>Good for: Product launch videos</sub> | TypeScript<br><sub>See repo</sub> | 388 | 2026‑10 |
 | **[motion2code](https://github.com/lovisdotio/motion2code)** | Rebuilds a motion video as looping SVG + GSAP code, checked frame by frame against the source.<br><sub>Good for: Motion recreation</sub><br><sub>⚠️ The reference videos in the examples were made by a video model; this skill only handles recreating them in code.</sub> | HTML<br><sub>MIT</sub> | 384 | 2026‑10 |
 | **[HyperFrames Community Skills](https://github.com/heygen-com/hyperframes-community-skills)** | Community skills for HyperFrames: 3D captions behind a speaker, hand-drawn ink diaries, collage explainers, and code that lights up with each note.<br><sub>Good for: Short videos · Captions · Also in: [Kinetic Type & Lyrics](../styles/type.en.md), [Hand-drawn & Whiteboard](../styles/hand.en.md)</sub> | HTML / skill<br><sub>Apache-2.0</sub> | 356 | 2026‑11 |

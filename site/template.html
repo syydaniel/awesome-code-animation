@@ -1,12 +1,13 @@
 <title>代码画风图鉴</title>
 <meta name="claude:viewport-fit-sides" content="cover">
-<meta name="description" content="按画风索引的代码动画、代码做 MV 开源项目合集。">
+<meta name="description" content="能用代码做动画和 MV 的开源项目，按画风分好了。">
 <meta property="og:type" content="website">
 <meta property="og:title" content="代码画风图鉴 · Awesome Code Animation">
-<meta property="og:description" content="用代码画动画、做 MV 的开源项目合集，按画风索引。Open-source projects for animation and music videos made with code, by visual style.">
+<meta property="og:description" content="能用代码做动画和 MV 的开源项目，按画风分好了。Open-source projects for making animations and music videos with code, sorted by visual style.">
 <meta property="og:url" content="__PAGES_URL__">
 <meta property="og:image" content="__PAGES_URL__og.jpg">
 <meta name="twitter:card" content="summary_large_image">
+<link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 32 32'%3E%3Crect width='32' height='32' rx='7' fill='%230B0D13'/%3E%3Ccircle cx='11' cy='12' r='5' fill='%23E5C067'/%3E%3Cpath d='M21 6l6 10H15z' fill='%23D98A4B'/%3E%3Cpath d='M5 24c4-7 7 3 11-2s6-2 11 1' fill='none' stroke='%2362C6E8' stroke-width='3' stroke-linecap='round'/%3E%3C/svg%3E">
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
 <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=IBM+Plex+Mono:wght@400;500&family=Noto+Serif+SC:wght@700;900&display=swap">
@@ -277,10 +278,12 @@ button, input, select { font: inherit; color: inherit; }
   .wrap > section { scroll-margin-top: 132px; }
 }
 
-.picks { display: grid; grid-template-columns: repeat(auto-fit, minmax(240px, 1fr)); gap: 1px; background: var(--line); border: 1px solid var(--line); border-radius: 10px; overflow: hidden; }
+.picks { display: grid; grid-template-columns: repeat(4, minmax(0, 1fr)); gap: 1px; background: var(--line); border: 1px solid var(--line); border-radius: 10px; overflow: hidden; }
 .pick { background: var(--surface); padding: 12px 16px; display: flex; flex-direction: column; gap: 4px; min-width: 0; }
 .pick .k { font-size: 13px; color: var(--muted); }
 .pick .v { display: flex; flex-wrap: wrap; gap: 4px 12px; }
+@media (max-width: 1000px) { .picks { grid-template-columns: repeat(2, minmax(0, 1fr)); } }
+@media (max-width: 520px) { .picks { grid-template-columns: minmax(0, 1fr); } }
 .linkbtn { background: none; border: 0; padding: 0; color: var(--accent); cursor: pointer; font-weight: 600; }
 .linkbtn:hover { text-decoration: underline; }
 
@@ -542,9 +545,9 @@ footer p { margin: 0; }
   <div class="gw-ui">
     <div class="gw-top">
       <div class="gw-brand">
-        <div class="gw-eyebrow" data-en="Animation and music videos made with code">Awesome Code Animation · 用代码做动画和 MV</div>
+        <div class="gw-eyebrow" data-en="代码画风图鉴">Awesome Code Animation</div>
         <h1 id="gw-title" data-en="Awesome Code Animation">代码画风图鉴</h1>
-        <p class="gw-lede" data-en="Open-source tools for making animation and music videos with code, indexed by visual style. Every frame is drawn or rendered by code. Spin the carousel and open a style to see its best projects.">按画风整理的代码动画、代码做 MV 的开源项目，画面都由代码绘制或渲染。转动画风转盘，点一种画风，进它的展厅看精品项目。</p>
+        <p class="gw-lede" data-en="Open-source projects for making animations and music videos with code, sorted by visual style. Spin the wheel and pick one.">能用代码做动画和 MV 的开源项目，我收集了一份，按画风分好了。转一转，点开一种看看。</p>
         <div class="stats" id="stats"></div>
       </div>
       <div class="gw-corner">
@@ -557,7 +560,7 @@ footer p { margin: 0; }
     <div class="gw-tip" id="gw-tip" hidden></div>
     <aside class="gw-hall" id="gw-hall" hidden aria-label="画风展厅" data-en-aria="Style gallery"></aside>
     <div class="gw-bottom">
-      <p class="gw-hint" data-en="Drag to spin · Click a style to open its gallery">拖动转盘 · 点一种画风进入展厅</p>
+      <p class="gw-hint" data-en="Drag to spin, click a style to open it">拖动转盘，点一种画风看看</p>
       <div class="gw-rail" id="gw-rail" role="group" aria-label="选择画风" data-en-aria="Pick a style"></div>
       <a class="gw-enter" href="#content" data-en="Browse the full list ↓">进入图鉴 ↓</a>
     </div>
@@ -577,7 +580,7 @@ footer p { margin: 0; }
 <div class="wrap" id="content">
 
   <section aria-labelledby="picks-h" id="picks-sec">
-    <div class="sec-head"><h2 id="picks-h" data-en="Start from your goal">按目的先挑</h2><span class="hint" data-en="Click a name to find it in the table">点名字直接在表里定位</span></div>
+    <div class="sec-head"><h2 id="picks-h" data-en="Start from your goal">按目的挑</h2><span class="hint" data-en="Click a name to find it in the table">点名字直接在表里定位</span></div>
     <div class="picks" id="picks"></div>
   </section>
 
@@ -587,8 +590,8 @@ footer p { margin: 0; }
   </section>
 
   <section aria-labelledby="niche-h" id="niche-sec">
-    <div class="sec-head"><h2 id="niche-h" data-en="Niche styles">小众画风区</h2><span class="hint" id="niche-count"></span></div>
-    <p class="zone-note" data-en="Less common styles. The bar is lower here, 20+ stars with a push in the last year.">用的人比较少的画风。门槛放宽到近一年内有更新、星数 20 以上。</p>
+    <div class="sec-head"><h2 id="niche-h" data-en="Niche styles">小众画风</h2><span class="hint" id="niche-count"></span></div>
+    <p class="zone-note" data-en="Fewer people work in these styles, so 20 stars is enough here.">做的人少一些，所以门槛低，有 20 颗星就收。</p>
     <div class="styles" id="niche"></div>
   </section>
 
@@ -605,7 +608,7 @@ footer p { margin: 0; }
       <select id="zone" aria-label="分区" data-en-aria="Zone">
         <option value="all" data-en="All zones">全部分区</option>
         <option value="main" data-en="Main styles">主流画风</option>
-        <option value="niche" data-en="Niche styles">小众画风区</option>
+        <option value="niche" data-en="Niche styles">小众画风</option>
       </select>
       <select id="kind" aria-label="类型" data-en-aria="Kind">
         <option value="all" data-en="Tools and AI skills">工具和 AI 技能</option>
@@ -676,7 +679,7 @@ footer p { margin: 0; }
   </section>
 
   <footer>
-    <p class="foot-star"><a href="__REPO_URL__" target="_blank" rel="noopener">★ <span data-en="Find this list useful? Star it on GitHub so you can find it again and more people can discover it.">觉得这份合集有用，就去 GitHub 点个 Star：收藏起来方便回来看新收录的项目，也能让更多人找到它。</span></a></p>
+    <p class="foot-star"><a href="__REPO_URL__" target="_blank" rel="noopener">★ <span data-en="If this list helped, a star on GitHub helps other people find it.">觉得有用的话，去 GitHub 点个 Star，别人也更容易找到它。</span></a></p>
     <p data-en="What gets listed: frames drawn or rendered by code, without video or image generation models, and not through 3D apps like Blender. Every listed project was updated within the last year. Main styles need 200+ stars, projects where AI coding agents like Claude or Opus write the code need 50+, and niche styles need 20+.">收录标准：画面由代码绘制或渲染，不用视频或图像生成模型，也不靠 Blender 等 3D 软件出画面，并且近一年有更新。主流画风要 200 星以上，让 Claude、Opus 等 AI 编程助手写代码出片的要 50 星以上，小众画风要 20 星以上。</p>
     <p data-en="Stars, latest push and license come from GitHub, last updated __DATE__. Projects with no update in over a year move to the archive automatically, and come back when updates resume.">星数、最近提交时间和许可证来自 GitHub，更新于 __DATE__。超过一年没更新的会自动移进归档，恢复更新后自动回来。</p>
     <p data-en="&quot;See repo&quot; means GitHub couldn't detect the license. Check the license text in the repository before commercial use.">许可证写「见仓库」的，是 GitHub 没能自动识别的情况。打算商用前，请到仓库里核对许可证原文。</p>
@@ -795,8 +798,8 @@ function relHtml(r) {
 
 document.getElementById('stats').innerHTML =
   `<div><b>${DATA.filter(p => p.tier === 'core').length}</b><span>${L('个核心项目', 'core projects')}</span></div>` +
-  `<div><b>${MAIN.length}+${NICHE.length}</b><span>${L('种画风（主流 + 小众）', 'styles (main + niche)')}</span></div>` +
-  `<div><b>${LIVE.length}</b><span>${L('个近一年有更新', 'updated within a year')}</span></div>` +
+  `<div><b>${MAIN.length + NICHE.length}</b><span>${L('种画风', 'styles')}</span></div>` +
+  `<div><b>${LIVE.length}</b><span>${L('个近一年有更新', 'active')}</span></div>` +
   `<div><b>${RELS.length}</b><span>${L('条项目关系', 'relationships')}</span></div>`;
 
 if (SHOWCASE.length) {

@@ -6,7 +6,7 @@
 
 > Algorithmic patterns, flow fields, seamless loops
 
-41 active projects · [Filter this style on the web version](https://syydaniel.github.io/awesome-code-animation/?lang=en&style=gen#table-sec) · Close to: [Motion Graphics](mg.en.md), [Shaders & Psychedelic](shader.en.md), [3D](3d.en.md)
+42 active projects · [Filter this style on the web version](https://syydaniel.github.io/awesome-code-animation/?lang=en&style=gen#table-sec) · Close to: [Motion Graphics](mg.en.md), [Shaders & Psychedelic](shader.en.md), [3D](3d.en.md)
 
 ## Core: start with these
 
@@ -19,7 +19,7 @@
 | **[css-doodle](https://github.com/css-doodle/css-doodle)** | Web component that generates patterns and animations in bulk from CSS rules.<br><sub>Good for: Generative art</sub> | CSS<br><sub>MPL-2.0</sub> | 6.1k | 2026‑12 |
 | **[Two.js](https://github.com/jonobr1/two.js)** | 2D vector drawing API. The same code outputs SVG, Canvas, or WebGL, good for flat geometric animation.<br><sub>Good for: Web animation · Also in: [Motion Graphics](../styles/mg.en.md)</sub> | JavaScript<br><sub>MIT</sub> | 9.1k | 2026‑12 |
 
-## Other active tools · 30
+## Other active tools · 31
 
 | Project | What it does | Written in, license | Stars | Updated |
 | --- | --- | --- | ---: | --- |
@@ -51,6 +51,7 @@
 | **[Coldtype](https://github.com/coldtype/coldtype)** | Python display typography and animation tool. Letterforms can follow the audio rhythm, good for lyric videos and kinetic type.<br><sub>Good for: Lyric MV · Kinetic type · Also in: [Kinetic Type & Lyrics](../styles/type.en.md)</sub> | Python<br><sub>Apache-2.0</sub> | 346 | 2026‑08 |
 | **[flow-fields](https://github.com/romellogoodman/flow-fields)** | JavaScript library for creating flow fields: lines that flow along noise.<br><sub>Good for: Flow field art · Also in: [Flow & Wind Fields](../styles/flow.en.md)</sub> | JavaScript<br><sub>MIT</sub> | 310 | 2026‑09 |
 | **[Patchies](https://github.com/heypoom/patchies)** | A creative coding patcher in the browser: wire small p5.js, Hydra, GLSL and three.js programs together like modules for audio-reactive visuals.<br><sub>Good for: Live coding · Creative coding · Also in: [Live Coding & VJ](../styles/live.en.md)</sub><br><sub>⚠️ AGPL-3.0 licensed.</sub> | TypeScript / Web<br><sub>AGPL-3.0</sub> | 218 | 2026‑11 |
+| **[Cuneus](https://github.com/altunenes/cuneus)** | A tool for making visuals with compute shaders. It reloads as you edit, ships with slime mould, black hole and fluid examples, and exports in sync with music.<br><sub>Good for: Shader footage · Music visuals · Also in: [Shaders & Psychedelic](../styles/shader.en.md)</sub> | Rust (WGSL)<br><sub>MIT</sub> | 215 | 2026‑11 |
 | **[L-System Explorer](https://github.com/anvaka/lsystem)** | L-system explorer in WebGL. A few rules grow plants, snowflakes and fractal curves.<br><sub>Good for: Growth patterns · Also in: [Artificial Life & Growth](../styles/alife.en.md)</sub> | JavaScript / WebGL<br><sub>MIT</sub> | 101 | 2026‑11 |
 | **[neon](https://github.com/Stanko/neon)** | Generative art of neon lines made with a 2D vector field.<br><sub>Good for: Generative art · Also in: [Flow & Wind Fields](../styles/flow.en.md)</sub> | JavaScript<br><sub>See repo</sub> | 44 | 2026‑01 |
 

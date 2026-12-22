@@ -2260,7 +2260,7 @@
   },
   {
     "repo": "xikhar/papercraft",
-    "name": "Papercraft",
+    "name": "Papercraft (xikhar)",
     "tags": [
       "origami",
       "3d"
@@ -2279,7 +2279,8 @@
     "pushed_at": "2026-12-20",
     "archived": false,
     "gh_desc": "Agent skill to build games, interactive scenes, web pages and animations in a handcrafted pop-up papercraft style",
-    "added": "2026-12-22"
+    "added": "2026-12-22",
+    "name_en": "Papercraft (xikhar)"
   },
   {
     "repo": "chanind/hanzi-writer",
@@ -8064,6 +8065,31 @@
     "added": "2026-12-22"
   },
   {
+    "repo": "Butter-Creatives/wrap-anything",
+    "name": "Wrap Anything",
+    "name_en": "Wrap Anything",
+    "tags": [
+      "data",
+      "mg",
+      "short"
+    ],
+    "agent": true,
+    "lang": "JavaScript（p5.js）",
+    "lang_en": "JavaScript (p5.js)",
+    "use": "年度回顾 · 数据短片",
+    "use_en": "Year in review · Data shorts",
+    "desc": "把一份数据做成年度回顾竖屏短片：大数字、排行榜、开卡包，整支片子就是一个 p5.js 程序，点一下就能导出。",
+    "desc_en": "Turns your data into a vertical year-in-review video with big numbers, rankings and card packs. The whole film is one p5.js sketch with an export button.",
+    "note": "自带的模板照着 Spotify 年度回顾做的，商用最好换成自己的样式。",
+    "note_en": "The bundled templates imitate Spotify Wrapped, so use your own look for commercial work.",
+    "license": "MIT",
+    "stars": 404,
+    "pushed_at": "2026-12-09",
+    "archived": false,
+    "gh_desc": "",
+    "added": "2026-12-22"
+  },
+  {
     "repo": "shuimo-design/shuimo-ui",
     "name": "水墨 UI",
     "name_en": "Shuimo UI",
@@ -8672,7 +8698,7 @@
   },
   {
     "repo": "rodrigorc/papercraft",
-    "name": "Papercraft",
+    "name": "Papercraft (rodrigorc)",
     "tags": [
       "origami",
       "3d"
@@ -8687,7 +8713,8 @@
     "pushed_at": "2026-12-16",
     "archived": false,
     "gh_desc": "Papercraft is a tool to unwrap 3D models.",
-    "added": "2026-11-04"
+    "added": "2026-11-04",
+    "name_en": "Papercraft (rodrigorc)"
   },
   {
     "repo": "MisterPrada/singularity",
@@ -9541,6 +9568,27 @@
     "added": "2026-12-22"
   },
   {
+    "repo": "altunenes/cuneus",
+    "name": "Cuneus",
+    "name_en": "Cuneus",
+    "tags": [
+      "shader",
+      "gen"
+    ],
+    "lang": "Rust（WGSL）",
+    "lang_en": "Rust (WGSL)",
+    "use": "着色器素材 · 音乐可视化",
+    "use_en": "Shader footage · Music visuals",
+    "desc": "写计算着色器出画面的工具：改完代码马上看到，黏菌、黑洞、流体都有现成例子，还能对着音乐逐帧导出。",
+    "desc_en": "A tool for making visuals with compute shaders. It reloads as you edit, ships with slime mould, black hole and fluid examples, and exports in sync with music.",
+    "license": "MIT",
+    "stars": 215,
+    "pushed_at": "2026-11-14",
+    "archived": false,
+    "gh_desc": "",
+    "added": "2026-12-22"
+  },
+  {
     "repo": "DicSo92/SandboxScience",
     "name": "Sandbox Science",
     "tags": [
@@ -9824,6 +9872,28 @@
     "license": "MIT",
     "stars": 162,
     "pushed_at": "2026-11-20",
+    "archived": false,
+    "gh_desc": "",
+    "added": "2026-12-22"
+  },
+  {
+    "repo": "golanlevin/DrawingWithMachines",
+    "name": "Drawing with Machines",
+    "name_en": "Drawing with Machines",
+    "tags": [
+      "plotter"
+    ],
+    "lang": "JavaScript（p5.js）、Processing",
+    "lang_en": "JavaScript (p5.js), Processing",
+    "use": "教程 · 学习",
+    "use_en": "Course · Learning",
+    "desc": "卡内基梅隆大学的绘图仪课：怎么用代码生成线稿、怎么排线出明暗、怎么让机器一边算一边画，作业和例子都在。",
+    "desc_en": "Carnegie Mellon's pen-plotter course: generating line work in code, shading with hatching and driving plotters live, with assignments and examples.",
+    "note": "仓库没写许可证，学做法可以，别直接搬代码。",
+    "note_en": "The repo has no licence, so learn from it rather than copying the code.",
+    "license": null,
+    "stars": 162,
+    "pushed_at": "2026-11-29",
     "archived": false,
     "gh_desc": "",
     "added": "2026-12-22"
@@ -10230,6 +10300,29 @@
     "license": "MIT",
     "stars": 111,
     "pushed_at": "2026-12-21",
+    "archived": false,
+    "gh_desc": "",
+    "added": "2026-12-22"
+  },
+  {
+    "repo": "zjoooooo/galaxy-explorer",
+    "name": "Galaxy Explorer",
+    "name_en": "Galaxy Explorer",
+    "tags": [
+      "space",
+      "procgen"
+    ],
+    "lang": "HTML（three.js）",
+    "lang_en": "HTML (three.js)",
+    "use": "互动场景 · 背景素材",
+    "use_en": "Interactive scenes · Backgrounds",
+    "desc": "像油画一样的银河系，笔触由显卡现画。能从旋臂一路飞进太阳系，路上有流星、彗星和超新星。",
+    "desc_en": "A Milky Way painted like an oil painting by your GPU. Fly from the spiral arms into the Solar System, past meteors, a comet and supernovae.",
+    "note": "行星表面用了 NASA 的贴图，几个邻近星系参考了真实照片。",
+    "note_en": "Planets use NASA-based textures, and a few nearby galaxies sample real photographs.",
+    "license": "MIT",
+    "stars": 103,
+    "pushed_at": "2026-10-25",
     "archived": false,
     "gh_desc": "",
     "added": "2026-12-22"
@@ -11022,6 +11115,29 @@
     "added": "2026-12-22"
   },
   {
+    "repo": "lampmaker/ShadyTracer",
+    "name": "ShadyTracer",
+    "name_en": "ShadyTracer",
+    "tags": [
+      "raytrace",
+      "3d"
+    ],
+    "lang": "JavaScript（WebGPU）",
+    "lang_en": "JavaScript (WebGPU)",
+    "use": "三维短片 · 产品画面",
+    "use_en": "3D shorts · Product shots",
+    "desc": "打开网页就能用的光线追踪器：形状用代码写，棱镜能分出彩虹，镜头和灯光都能打关键帧，导出视频或 GIF。",
+    "desc_en": "A path tracer that runs in a web page. Shapes are written as code, prisms split light, and you can keyframe camera and lights to export MP4 or GIF.",
+    "note": "主要为灯具设计做的，测光那部分可以不管；还在开发中。",
+    "note_en": "Built mainly for lighting design, so you can ignore the measuring tools. Still in development.",
+    "license": "MIT",
+    "stars": 32,
+    "pushed_at": "2026-12-22",
+    "archived": false,
+    "gh_desc": "",
+    "added": "2026-12-22"
+  },
+  {
     "repo": "Ealrann/VSand",
     "name": "VSand",
     "tags": [
@@ -11059,6 +11175,28 @@
     "license": "MIT",
     "stars": 31,
     "pushed_at": "2026-12-22",
+    "archived": false,
+    "gh_desc": "",
+    "added": "2026-12-22"
+  },
+  {
+    "repo": "Fengzdadi/gitropolis",
+    "name": "gitropolis",
+    "name_en": "gitropolis",
+    "tags": [
+      "iso",
+      "pixel",
+      "data"
+    ],
+    "lang": "JavaScript",
+    "lang_en": "JavaScript",
+    "use": "数据可视化 · 背景素材",
+    "use_en": "Data visualisation · Backgrounds",
+    "desc": "把代码仓库变成一座像素城市：一个文件一栋楼，看它跟着提交记录从空地长成天际线，结构不同，长出的城市也不同。",
+    "desc_en": "Turns a git repo into a pixel-art city. Each file is a building, and the skyline grows commit by commit into a different city for each kind of codebase.",
+    "license": "MIT",
+    "stars": 31,
+    "pushed_at": "2026-11-29",
     "archived": false,
     "gh_desc": "",
     "added": "2026-12-22"

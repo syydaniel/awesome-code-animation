@@ -2724,6 +2724,214 @@
     {
       "repo": "youraipulse/Form",
       "reason": "没许可证，和已收的重复"
+    },
+    {
+      "repo": "qualixar/brief2mp4",
+      "reason": "和已收的动效技能重复"
+    },
+    {
+      "repo": "vargHQ/skills",
+      "reason": "主要靠视频和生图模型"
+    },
+    {
+      "repo": "codepawl/creator-generalist",
+      "reason": "三维部分主要靠 Blender"
+    },
+    {
+      "repo": "polygonjs/polygonjs",
+      "reason": "作者说已停止开发，改做新版"
+    },
+    {
+      "repo": "Correr-Zhou/code2image-master",
+      "reason": "做的是静态图，不是动画"
+    },
+    {
+      "repo": "Timo8848/gesture-Christmas_tree-3d_with_photo",
+      "reason": "只有一棵圣诞树，别处用不上"
+    },
+    {
+      "repo": "MengTo/sylva",
+      "reason": "网页首屏样例，没有许可证"
+    },
+    {
+      "repo": "Gaurav2693/ai-office",
+      "reason": "只提交三次，只有一间办公室"
+    },
+    {
+      "repo": "matthewhamilton3141/lumen",
+      "reason": "抖动滤镜，同类已收更全的"
+    },
+    {
+      "repo": "geeklee/srt-whiteboard-animation",
+      "reason": "线稿要先用生图模型画"
+    },
+    {
+      "repo": "dmotz/oriDomi",
+      "reason": "源码停在 2015 年，近期没改"
+    },
+    {
+      "repo": "Lanqiao-Luca/ai-video-marker",
+      "reason": "流程里用生图和 Blender"
+    },
+    {
+      "repo": "DnV1eX/LiquidGlassKit",
+      "reason": "没许可证，快一年没更新"
+    },
+    {
+      "repo": "Akascape/Datamosher-Pro",
+      "reason": "开源的是基础版，功能有重复"
+    },
+    {
+      "repo": "omacom/ttfx",
+      "reason": "移植版，原版已收"
+    },
+    {
+      "repo": "brendanzab/language-garden",
+      "reason": "编程语言实现，和动画无关"
+    },
+    {
+      "repo": "eugene-khyst/artistassistapp",
+      "reason": "给真人画画配颜料用的"
+    },
+    {
+      "repo": "Gargaj/wuhu",
+      "reason": "派对活动管理系统"
+    },
+    {
+      "repo": "Steve245270533/typed-crt",
+      "reason": "只有一种打字效果，同类更全"
+    },
+    {
+      "repo": "AsadiAhmad/Personal-Website",
+      "reason": "个人网站"
+    },
+    {
+      "repo": "deftio/WebAudioSpectrum",
+      "reason": "音频测量工具，画面没特点"
+    },
+    {
+      "repo": "innoq/innoq-styleguide",
+      "reason": "公司网页样式库"
+    },
+    {
+      "repo": "soyenriquerocha/editor-pro-max",
+      "reason": "和已收的 Remotion 技能重复"
+    },
+    {
+      "repo": "unclejobs-ai/motion-video-skill",
+      "reason": "和已收的动效技能重复"
+    },
+    {
+      "repo": "talsiach/take-one",
+      "reason": "推荐配生图和视频模型，同类多"
+    },
+    {
+      "repo": "krychu/wfc",
+      "reason": "只出静态图，原版算法已收"
+    },
+    {
+      "repo": "yukiny0811/swifty-creatives",
+      "reason": "代码停在 2025 年 10 月"
+    },
+    {
+      "repo": "zeokku/glsl.app",
+      "reason": "和已收的在线着色器编辑器重复"
+    },
+    {
+      "repo": "SahilK-027/Elemental-Serenity",
+      "reason": "场景靠现成模型，没讲做法"
+    },
+    {
+      "repo": "rishabhbhartiya/GitCity",
+      "reason": "贡献图变高楼，特点不多"
+    },
+    {
+      "repo": "yakshcore/Solar-System-Explorer",
+      "reason": "没许可证，太阳系同类已多"
+    },
+    {
+      "repo": "chr15m/DoodleCSS",
+      "reason": "静态网页样式，不是动画"
+    },
+    {
+      "repo": "Kuronons/FZ_graphics",
+      "reason": "手画的点阵图，不是代码画的"
+    },
+    {
+      "repo": "QWEA0/Liquid-Glass-Android",
+      "reason": "安卓液态玻璃已收更成熟的"
+    },
+    {
+      "repo": "jinleili/simuverse",
+      "reason": "教程配套小例子，同类已收"
+    },
+    {
+      "repo": "sinailurus/snail-mail",
+      "reason": "信封打印模板，和动画无关"
+    },
+    {
+      "repo": "eugenehp/threers",
+      "reason": "通用三维引擎，刚起步"
+    },
+    {
+      "repo": "pchalamet/Dreamdealers",
+      "reason": "代码停在 2015 年"
+    },
+    {
+      "repo": "evil-mad/plotink",
+      "reason": "绘图仪驱动库，不出画面"
+    },
+    {
+      "repo": "curegit/halftone-converter",
+      "reason": "只处理静态图"
+    },
+    {
+      "repo": "mdombrov-33/vault66-crt-effect",
+      "reason": "和已收的 CRT 效果重复"
+    },
+    {
+      "repo": "lumen-prism/journal-page",
+      "reason": "画的是静态手帐页"
+    },
+    {
+      "repo": "vitvinv/plantstudio-blender",
+      "reason": "是 Blender 插件"
+    },
+    {
+      "repo": "hooosberg/TrekReel",
+      "reason": "软件闭源，仓库里没有代码"
+    },
+    {
+      "repo": "semuadmin/PyMandel",
+      "reason": "分形缩放已收更好的"
+    },
+    {
+      "repo": "sharbelxyz/motion-director",
+      "reason": "和已收的动效技能重复"
+    },
+    {
+      "repo": "ronkenx9/motion-library-skill",
+      "reason": "和已收的动效技能重复"
+    },
+    {
+      "repo": "kimgoetzke/procedural-generation-2",
+      "reason": "作者练手项目，偏游戏地图"
+    },
+    {
+      "repo": "gkjohnson/threejs-sandbox",
+      "reason": "零散实验，作者说未必能直接用"
+    },
+    {
+      "repo": "Bowen7/react-rough-fiber",
+      "reason": "画静态手绘图，rough 已收"
+    },
+    {
+      "repo": "huozhi/vaso",
+      "reason": "没许可证，同类已有很多"
+    },
+    {
+      "repo": "matsuoka-601/Particles4All",
+      "reason": "流体类已收好几个，这个提交还少"
     }
   ]
 }

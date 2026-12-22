@@ -6,7 +6,7 @@
 
 > 等距视角的积木、体素地形和小人
 
-14 个在更新的项目 · [在网页版里筛选这种画风](https://syydaniel.github.io/awesome-code-animation/?lang=zh&style=iso#table-sec) · 相近的画风：[像素 · 复古](pixel.md)、[扁平 MG 动效](mg.md)、[3D 渲染](3d.md)
+15 个在更新的项目 · [在网页版里筛选这种画风](https://syydaniel.github.io/awesome-code-animation/?lang=zh&style=iso#table-sec) · 相近的画风：[像素 · 复古](pixel.md)、[扁平 MG 动效](mg.md)、[3D 渲染](3d.md)
 
 ## 核心：先用这几个
 
@@ -17,7 +17,7 @@
 | **[Bonsai](https://github.com/scallyw4g/bonsai)** | 程序化生成的体素引擎，地形和建筑都由代码长出来。<br><sub>适合：程序化体素 · 也在：[程序化生成 · 波函数坍缩](../styles/procgen.md)、[3D 渲染](../styles/3d.md)</sub> | C<br><sub>WTFPL</sub> | 1.5k | 2026‑12 |
 | **[isometric](https://github.com/elchininet/isometric)** | 用 SVG 画等距投影的轻量库，矩形、圆、路径和文字都能放到等距平面上，还能加 SVG 动画。<br><sub>适合：等距插图 · SVG 动画</sub> | TypeScript<br><sub>Apache-2.0</sub> | 258 | 2026‑12 |
 
-## 其他在更新的工具 · 4
+## 其他在更新的工具 · 5
 
 | 项目 | 能做什么 | 写法和许可证 | 星数 | 更新 |
 | --- | --- | --- | ---: | --- |
@@ -25,6 +25,7 @@
 | **[ply2d](https://github.com/danielwh2/ply2d)** | 把 3D 模型或一叠切片变成能转的像素小车、小房子，普通网页画布就能画。<br><sub>适合：像素小物件 · 网页 · 也在：[像素 · 复古](../styles/pixel.md)</sub> | TypeScript<br><sub>MIT</sub> | 3k | 2026‑12 |
 | **[Pixel VFX Codex](https://github.com/888wing/pixel-vfx-codex)** | 138 个像素风特效：火球、闪电、斩击、召唤、必杀技，能切三种镜头、调参数、导出序列图，也能复制提示词让 AI 重做。<br><sub>适合：像素特效 · 也在：[像素 · 复古](../styles/pixel.md)、[粒子 · 流体 · 物理](../styles/particle.md)</sub><br><sub>⚠️ 复制的提示词里有一种是给生图模型用的，可以不管；特效本身全是代码画的。</sub> | JavaScript<br><sub>MIT</sub> | 216 | 2026‑11 |
 | **[Noxe Pixel Engine](https://github.com/danieljan-design/noxe-pixel-engine)** | 把三维小场景实时画成像素画，能调白天黑夜、下雨下雪，声音也是现场合成的，可导出 60 帧视频。<br><sub>适合：短片 · 背景素材 · 也在：[像素 · 复古](../styles/pixel.md)</sub> | JavaScript（three.js）<br><sub>MIT</sub> | 81 | 2026‑11 |
+| **[gitropolis](https://github.com/Fengzdadi/gitropolis)** | 把代码仓库变成一座像素城市：一个文件一栋楼，看它跟着提交记录从空地长成天际线，结构不同，长出的城市也不同。<br><sub>适合：数据可视化 · 背景素材 · 也在：[像素 · 复古](../styles/pixel.md)、[数据可视化动画](../styles/data.md)</sub> | JavaScript<br><sub>MIT</sub> | 31 | 2026‑11 |
 
 ## 让 AI 写代码的技能和作品 · 6
 

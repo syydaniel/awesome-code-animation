@@ -6,7 +6,7 @@
 
 > The solar system, starfields, galaxy arms and black holes
 
-12 active projects · [Filter this style on the web version](https://syydaniel.github.io/awesome-code-animation/?lang=en&style=space#table-sec) · Close to: [Shaders & Psychedelic](shader.en.md), [3D](3d.en.md), [Particles & Physics](particle.en.md)
+13 active projects · [Filter this style on the web version](https://syydaniel.github.io/awesome-code-animation/?lang=en&style=space#table-sec) · Close to: [Shaders & Psychedelic](shader.en.md), [3D](3d.en.md), [Particles & Physics](particle.en.md)
 
 ## Core: start with these
 
@@ -17,7 +17,7 @@
 | **[Singularity](https://github.com/MisterPrada/singularity)** | Black hole written in TSL, the three.js shading language. Runs on WebGPU and WebGL.<br><sub>Good for: Space effects · Also in: [Shaders & Psychedelic](../styles/shader.en.md)</sub> | three.js / TSL<br><sub>See repo</sub> | 324 | 2026‑02 |
 | **[Solar Wanderer](https://github.com/hyqzz/Solar-Wanderer)** | A 1:1 real-time solar system in the browser using NASA JPL ephemeris data. Fly to any planet.<br><sub>Good for: Solar system animation · Also in: [3D](../styles/3d.en.md)</sub> | three.js<br><sub>MIT</sub> | 799 | 2026‑11 |
 
-## Other active tools · 8
+## Other active tools · 9
 
 | Project | What it does | Written in, license | Stars | Updated |
 | --- | --- | --- | ---: | --- |
@@ -27,6 +27,7 @@
 | **[I, Voyager Planetarium](https://github.com/ivoyager/planetarium)** | Open-source solar system simulation built on Godot.<br><sub>Good for: Solar system · Also in: [3D](../styles/3d.en.md)</sub> | Godot<br><sub>Apache-2.0</sub> | 163 | 2026‑12 |
 | **[Galaxy Simulation](https://github.com/N0rvel/galaxy_sim)** | Simulates gravity between thousands of particles with three.js and shaders: a single galaxy, two colliding galaxies or an expanding universe.<br><sub>Good for: Galaxies · Particles · Also in: [Particles & Physics](../styles/particle.en.md)</sub> | JavaScript (three.js)<br><sub>MIT</sub> | 162 | 2026‑08 |
 | **[Black Hole](https://github.com/ibra-kdbra/black-hole)** | Black hole and accretion disk made with three.js and GLSL shaders.<br><sub>Good for: Space effects · Also in: [Shaders & Psychedelic](../styles/shader.en.md)</sub> | three.js / GLSL<br><sub>MIT</sub> | 115 | 2026‑12 |
+| **[Galaxy Explorer](https://github.com/zjoooooo/galaxy-explorer)** | A Milky Way painted like an oil painting by your GPU. Fly from the spiral arms into the Solar System, past meteors, a comet and supernovae.<br><sub>Good for: Interactive scenes · Backgrounds · Also in: [Procedural Generation](../styles/procgen.en.md)</sub><br><sub>⚠️ Planets use NASA-based textures, and a few nearby galaxies sample real photographs.</sub> | HTML (three.js)<br><sub>MIT</sub> | 103 | 2026‑10 |
 | **[Galaxy Shader](https://github.com/AmitDigga/threejs-galaxy-shader)** | High-performance three.js galaxy shader with adjustable colors, spiral arms, and black hole effects.<br><sub>Good for: Galaxy effects · Also in: [Shaders & Psychedelic](../styles/shader.en.md), [Particles & Physics](../styles/particle.en.md)</sub> | three.js<br><sub>MIT</sub> | 73 | 2026‑03 |
 | **[NASA-Punk: Observatory](https://github.com/flowersauce/NASA-Punk_Observatory)** | A solar system observatory with planets made from point clouds and noise, framed by retro space-agency instruments. Works as a live wallpaper.<br><sub>Good for: Backgrounds · Interactive scenes · Also in: [Sci-fi HUD](../styles/scifi.en.md)</sub> | JavaScript (three.js)<br><sub>MIT</sub> | 32 | 2026‑05 |
 
