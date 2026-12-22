@@ -401,7 +401,7 @@ def relations_page(g):
     url = page_url("graph-sec", g.en)
     out = crumbs(g, "relations") + [
         f"# {g.T('关系图谱', 'Relationships')} · {len(relations)}", "",
-        g.T("谁从谁演化而来，谁能替换谁，谁给谁加功能。", "What grew out of what, what can replace what, and what extends what."), "",
+        g.T("项目之间的演化、替代和扩展关系。", "How the projects relate: which grew out of which, and which are alternatives or extensions."), "",
         f"[![{g.T('关系图谱', 'Relationship graph')}](../{graph})]({url})", "",
         f"<sub>{g.T('标着「归档」的超过一年没更新，留在图里是因为后来的项目从它们长出来。点图打开可以拖动、缩放的图谱：箭头从源头指向从它演化出来的项目，点线是同类、常搭配和同一作者。', 'Projects marked archived have had no update in over a year; they stay because later ones grew out of them. Click for the interactive graph. Arrows point from a source to what grew out of it, and dotted lines mean similar, often paired, or same author.')}</sub>", "",
         g.T("| 我想…… | 看这一节 |", "| I want to… | Go to |"), "| --- | --- |"]
@@ -506,9 +506,9 @@ def readme_md(g):
         '<div align="center">', "",
         f'<a href="{page_url(en=g.en)}"><img src="{banner}" alt="{title}" width="100%"></a>', "",
         f"# {title}", "",
-        T("**想要什么画风，就找得到用什么代码做。**", "**Pick the look you want. Find the code that makes it.**"), "",
-        T(f"用代码做动画、做 MV 的开源工具，按 {len(styles)} 种画风整理。只把还在更新的好项目放在前面，停更的放进归档。",
-          f"Open-source tools for making animation and music videos with code, sorted into {len(styles)} visual styles. Good projects that are still being updated come first, and the rest go to the archive."), "",
+        T("**用代码画动画、做 MV 的开源项目合集，按画风索引。**", "**Open-source tools for making animations and music videos with code, indexed by visual style.**"), "",
+        T(f"一共 {len(styles)} 种画风。还在更新的好项目排在前面，停更的放进归档。",
+          f"{len(styles)} styles in total. Good projects that are still being updated come first. Projects that have stopped go to the archive."), "",
         " ".join([
             "[![Awesome](https://awesome.re/badge.svg)](https://awesome.re)",
             f"[![GitHub Stars](https://img.shields.io/github/stars/{REPO}?style=social)]({REPO_URL})",
@@ -526,7 +526,7 @@ def readme_md(g):
           "Can't name it? Go by the picture. Each page opens with that style's core projects, then the other active ones. The number counts active projects, and every thumbnail is drawn with code."), "",
         T(f"### 主流画风 · {len(MAIN)} 种", f"### Main styles · {len(MAIN)}"), "", index_cells(MAIN, g), "",
         '<a name="niche"></a>', "", T(f"### 小众画风 · {len(NICHE)} 种", f"### Niche styles · {len(NICHE)}"), "",
-        T("用的人不多，但很有辨识度。", "Fewer people use these, but you'd recognize them anywhere."), "",
+        T("用的人比较少的画风，收录门槛是 20 星。", "Less common styles. The bar here is 20 stars."), "",
         index_cells(NICHE, g, 4, 2), "",
         '<a name="relations"></a><a name="all"></a><a name="archive"></a>', "", T("## 专题清单", "## Lists by topic"), "",
         T("| 清单 | 里面是什么 |", "| List | What's inside |"), "| --- | --- |",
@@ -534,8 +534,8 @@ def readme_md(g):
           f"| [AI writes the code](lists/ai.en.md) · {agent} | Skills and films where coding agents such as Claude or Opus write the code |"),
         T(f"| [three.js 出片通道](lists/threejs.md) · {channel_n} | 把 three.js 场景变成视频：出片管线、AI 技能、镜头特效 |",
           f"| [three.js films](lists/threejs.en.md) · {channel_n} | Turning three.js scenes into video: pipelines, AI skills, effects |"),
-        T(f"| [关系图谱](lists/relations.md) · {len(relations)} | 谁能替换谁，谁是谁的插件，谁从谁演化而来 |",
-          f"| [Relationships](lists/relations.en.md) · {len(relations)} | What can replace what, what extends what, what grew out of what |"),
+        T(f"| [关系图谱](lists/relations.md) · {len(relations)} | 项目之间的关系：替代、插件、演化 |",
+          f"| [Relationships](lists/relations.en.md) · {len(relations)} | How the projects relate: alternatives, plugins and successors |"),
         T(f"| [在更新的全部项目](lists/all.md) · {len(LIVE)} | 一张表，按星数排序，核心加粗 |", f"| [All active projects](lists/all.en.md) · {len(LIVE)} | One table sorted by stars, core in bold |"),
         T(f"| [归档](lists/archive.md) · {len(ARCHIVE)} | 超过一年没更新的经典和老项目，附还在更新的同类 |", f"| [Archive](lists/archive.en.md) · {len(ARCHIVE)} | Classics and older projects with no update in over a year, with active alternatives |"), "",
         *newest_md(g),

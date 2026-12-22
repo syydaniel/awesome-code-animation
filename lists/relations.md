@@ -2,7 +2,7 @@
 
 # 关系图谱 · 264
 
-谁从谁演化而来，谁能替换谁，谁给谁加功能。
+项目之间的演化、替代和扩展关系。
 
 [![关系图谱](../assets/graph.png)](https://syydaniel.github.io/awesome-code-animation/?lang=zh#graph-sec)
 

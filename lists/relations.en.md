@@ -2,7 +2,7 @@
 
 # Relationships · 264
 
-What grew out of what, what can replace what, and what extends what.
+How the projects relate: which grew out of which, and which are alternatives or extensions.
 
 [![Relationship graph](../assets/graph.en.png)](https://syydaniel.github.io/awesome-code-animation/?lang=en#graph-sec)
 

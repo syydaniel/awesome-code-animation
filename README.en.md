@@ -4,9 +4,9 @@
 
 # Awesome Code Animation
 
-**Pick the look you want. Find the code that makes it.**
+**Open-source tools for making animations and music videos with code, indexed by visual style.**
 
-Open-source tools for making animation and music videos with code, sorted into 38 visual styles. Good projects that are still being updated come first, and the rest go to the archive.
+38 styles in total. Good projects that are still being updated come first. Projects that have stopped go to the archive.
 
 [![Awesome](https://awesome.re/badge.svg)](https://awesome.re) [![GitHub Stars](https://img.shields.io/github/stars/syydaniel/awesome-code-animation?style=social)](https://github.com/syydaniel/awesome-code-animation) ![core](https://img.shields.io/badge/core-170-BD3620) ![active](https://img.shields.io/badge/active-413-1E8A4B) ![archive](https://img.shields.io/badge/archive-72-8A8F98) ![updated](https://img.shields.io/badge/updated-2026--12--21-5B6273)
 
@@ -52,7 +52,7 @@ Can't name it? Go by the picture. Each page opens with that style's core project
 
 ### Niche styles · 21
 
-Fewer people use these, but you'd recognize them anywhere.
+Less common styles. The bar here is 20 stars.
 
 <table>
 <tr><td align="center" valign="top" width="25%"><a name="ink"></a><a href="styles/ink.en.md"><img src="assets/styles/ink.png" alt="Ink &amp; Watercolor" width="202"></a><br><b><a href="styles/ink.en.md">Ink &amp; Watercolor</a></b> · 7<br><sub><a href="https://github.com/alchaincyf/huashu-art-motion">huashu-art-motion</a> · <a href="https://github.com/shuimo-design/shuimo-ui">Shuimo UI</a></sub></td><td align="center" valign="top" width="25%"><a name="hanzi"></a><a href="styles/hanzi.en.md"><img src="assets/styles/hanzi.en.png" alt="Handwriting &amp; Strokes" width="202"></a><br><b><a href="styles/hanzi.en.md">Handwriting &amp; Strokes</a></b> · 5<br><sub><a href="https://github.com/chanind/hanzi-writer">Hanzi Writer</a> · <a href="https://github.com/parsimonhi/animCJK">animCJK</a></sub></td><td align="center" valign="top" width="25%"><a name="scope"></a><a href="styles/scope.en.md"><img src="assets/styles/scope.png" alt="Oscilloscope &amp; Vector" width="202"></a><br><b><a href="styles/scope.en.md">Oscilloscope &amp; Vector</a></b> · 3<br><sub><a href="https://github.com/jameshball/osci-render">osci-render</a> · <a href="https://github.com/alemidev/scope-tui">scope-tui</a></sub></td><td align="center" valign="top" width="25%"><a name="plotter"></a><a href="styles/plotter.en.md"><img src="assets/styles/plotter.png" alt="Plotter &amp; Line Art" width="202"></a><br><b><a href="styles/plotter.en.md">Plotter &amp; Line Art</a></b> · 7<br><sub><a href="https://github.com/abey79/vpype">vpype</a> · <a href="https://github.com/abey79/vsketch">vsketch</a></sub></td></tr>
@@ -71,7 +71,7 @@ Fewer people use these, but you'd recognize them anywhere.
 | --- | --- |
 | [AI writes the code](lists/ai.en.md) · 108 | Skills and films where coding agents such as Claude or Opus write the code |
 | [three.js films](lists/threejs.en.md) · 16 | Turning three.js scenes into video: pipelines, AI skills, effects |
-| [Relationships](lists/relations.en.md) · 264 | What can replace what, what extends what, what grew out of what |
+| [Relationships](lists/relations.en.md) · 264 | How the projects relate: alternatives, plugins and successors |
 | [All active projects](lists/all.en.md) · 413 | One table sorted by stars, core in bold |
 | [Archive](lists/archive.en.md) · 72 | Classics and older projects with no update in over a year, with active alternatives |
 

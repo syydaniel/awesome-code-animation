@@ -4,9 +4,9 @@
 
 # 代码画风图鉴 · Awesome Code Animation
 
-**想要什么画风，就找得到用什么代码做。**
+**用代码画动画、做 MV 的开源项目合集，按画风索引。**
 
-用代码做动画、做 MV 的开源工具，按 38 种画风整理。只把还在更新的好项目放在前面，停更的放进归档。
+一共 38 种画风。还在更新的好项目排在前面，停更的放进归档。
 
 [![Awesome](https://awesome.re/badge.svg)](https://awesome.re) [![GitHub Stars](https://img.shields.io/github/stars/syydaniel/awesome-code-animation?style=social)](https://github.com/syydaniel/awesome-code-animation) ![核心](https://img.shields.io/badge/%E6%A0%B8%E5%BF%83-170-BD3620) ![近一年有更新](https://img.shields.io/badge/%E8%BF%91%E4%B8%80%E5%B9%B4%E6%9C%89%E6%9B%B4%E6%96%B0-413-1E8A4B) ![归档](https://img.shields.io/badge/%E5%BD%92%E6%A1%A3-72-8A8F98) ![数据更新](https://img.shields.io/badge/%E6%95%B0%E6%8D%AE%E6%9B%B4%E6%96%B0-2026--12--21-5B6273)
 
@@ -52,7 +52,7 @@
 
 ### 小众画风 · 21 种
 
-用的人不多，但很有辨识度。
+用的人比较少的画风，收录门槛是 20 星。
 
 <table>
 <tr><td align="center" valign="top" width="25%"><a name="ink"></a><a href="styles/ink.md"><img src="assets/styles/ink.png" alt="水墨 · 水彩" width="202"></a><br><b><a href="styles/ink.md">水墨 · 水彩</a></b> · 7<br><sub><a href="https://github.com/alchaincyf/huashu-art-motion">huashu-art-motion</a> · <a href="https://github.com/shuimo-design/shuimo-ui">水墨 UI</a></sub></td><td align="center" valign="top" width="25%"><a name="hanzi"></a><a href="styles/hanzi.md"><img src="assets/styles/hanzi.png" alt="汉字 · 手写笔画" width="202"></a><br><b><a href="styles/hanzi.md">汉字 · 手写笔画</a></b> · 5<br><sub><a href="https://github.com/chanind/hanzi-writer">Hanzi Writer</a> · <a href="https://github.com/parsimonhi/animCJK">animCJK</a></sub></td><td align="center" valign="top" width="25%"><a name="scope"></a><a href="styles/scope.md"><img src="assets/styles/scope.png" alt="示波器 · 矢量光线" width="202"></a><br><b><a href="styles/scope.md">示波器 · 矢量光线</a></b> · 3<br><sub><a href="https://github.com/jameshball/osci-render">osci-render</a> · <a href="https://github.com/alemidev/scope-tui">scope-tui</a></sub></td><td align="center" valign="top" width="25%"><a name="plotter"></a><a href="styles/plotter.md"><img src="assets/styles/plotter.png" alt="绘图仪 · 单线画" width="202"></a><br><b><a href="styles/plotter.md">绘图仪 · 单线画</a></b> · 7<br><sub><a href="https://github.com/abey79/vpype">vpype</a> · <a href="https://github.com/abey79/vsketch">vsketch</a></sub></td></tr>
@@ -71,7 +71,7 @@
 | --- | --- |
 | [让 AI 写代码出片](lists/ai.md) · 108 | 让 Claude、Opus 等 AI 编程助手写代码来出画面的技能和作品 |
 | [three.js 出片通道](lists/threejs.md) · 16 | 把 three.js 场景变成视频：出片管线、AI 技能、镜头特效 |
-| [关系图谱](lists/relations.md) · 264 | 谁能替换谁，谁是谁的插件，谁从谁演化而来 |
+| [关系图谱](lists/relations.md) · 264 | 项目之间的关系：替代、插件、演化 |
 | [在更新的全部项目](lists/all.md) · 413 | 一张表，按星数排序，核心加粗 |
 | [归档](lists/archive.md) · 72 | 超过一年没更新的经典和老项目，附还在更新的同类 |
 

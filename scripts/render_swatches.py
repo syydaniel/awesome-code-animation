@@ -32,7 +32,7 @@ BANNER_JS = r"""
   c.fillStyle = '#9AA1B0'; c.font = '400 18px "PingFang SC", "Noto Sans SC", "Microsoft YaHei", sans-serif';
   const nNiche = STYLES.filter(s => s.zone === 'niche').length;
   // 横幅是图片，不会跟着每周的数据更新，所以这里不写项目数
-  c.fillText(EN ? `Pick the look you want, find the code that makes it · ${STYLES.length - nNiche} main styles + ${nNiche} niche styles` : `想要什么画风，就找得到用什么代码做 · ${STYLES.length - nNiche} 种主流画风 + ${nNiche} 种小众画风`, 56, 176);
+  c.fillText(EN ? `Open-source tools for animation with code · ${STYLES.length - nNiche} main styles + ${nNiche} niche styles` : `用代码画动画、做 MV 的开源项目 · ${STYLES.length - nNiche} 种主流画风 + ${nNiche} 种小众画风`, 56, 176);
   STYLES.forEach((s, i) => {
     const src = document.querySelector(`canvas[data-swatch="${s.key}"]`);
     const x = x0 + (i % cols) * (cw + gap), y = y0 + Math.floor(i / cols) * (ch + gap);
