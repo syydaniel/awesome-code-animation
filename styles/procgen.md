@@ -6,7 +6,7 @@
 
 > 从小样图长出地图、城市和迷宫，生成过程本身就是动画
 
-10 个在更新的项目 · [在网页版里筛选这种画风](https://syydaniel.github.io/awesome-code-animation/?lang=zh&style=procgen#table-sec) · 相近的画风：[3D 渲染](3d.md)、[像素 · 复古](pixel.md)、[等距 · 体素](iso.md)
+12 个在更新的项目 · [在网页版里筛选这种画风](https://syydaniel.github.io/awesome-code-animation/?lang=zh&style=procgen#table-sec) · 相近的画风：[3D 渲染](3d.md)、[着色器 · 迷幻光影](shader.md)、[像素 · 复古](pixel.md)
 
 ## 核心：先用这几个
 
@@ -17,15 +17,17 @@
 | **[Fantasy Map Generator](https://github.com/Azgaar/Fantasy-Map-Generator)** | 程序化生成可交互的奇幻世界地图：大陆、河流、国家、城镇都能调。<br><sub>适合：奇幻地图 · 也在：[地图 · 路线动画](../styles/map.md)</sub> | JavaScript<br><sub>见仓库</sub> | 6.3k | 2026‑12 |
 | **[mapgen4](https://github.com/redblobgames/mapgen4)** | Red Blob Games 的程序化荒野地图生成器，手绘风等高线和河流。<br><sub>适合：程序化地图 · 也在：[地图 · 路线动画](../styles/map.md)</sub> | TypeScript<br><sub>Apache-2.0</sub> | 993 | 2026‑12 |
 
-## 其他在更新的工具 · 6
+## 其他在更新的工具 · 8
 
 | 项目 | 能做什么 | 写法和许可证 | 星数 | 更新 |
 | --- | --- | --- | ---: | --- |
 | **[FastNoiseLite](https://github.com/Auburn/FastNoiseLite)** | 跨语言的噪声函数库（C#、C++、GLSL、JS、Rust 等），流场、地形、纹理的基础材料。<br><sub>适合：噪声函数 · 也在：[生成艺术 · 几何](../styles/gen.md)</sub> | 多语言<br><sub>MIT</sub> | 3.7k | 2026‑10 |
+| **[GLSL Studies](https://github.com/gokayfem/glsl-studies)** | 一千段会动的着色器小品：地形、织物、毛发、齿轮都有，点开就能播，代码随便翻。<br><sub>适合：着色器素材 · 学习 · 也在：[着色器 · 迷幻光影](../styles/shader.md)</sub> | GLSL<br><sub>MIT</sub> | 2.3k | 2026‑12 |
 | **[Bonsai](https://github.com/scallyw4g/bonsai)** | 程序化生成的体素引擎，地形和建筑都由代码长出来。<br><sub>适合：程序化体素 · 也在：[等距 · 体素](../styles/iso.md)、[3D 渲染](../styles/3d.md)</sub> | C<br><sub>WTFPL</sub> | 1.5k | 2026‑12 |
 | **[TerraForge3D](https://github.com/Jaysmito101/TerraForge3D)** | 程序化地形生成和贴图工具，节点式编辑。<br><sub>适合：程序化地形 · 也在：[3D 渲染](../styles/3d.md)</sub><br><sub>⚠️ 以图形界面为主。</sub> | C++<br><sub>MIT</sub> | 1.3k | 2026‑10 |
 | **[THREE.Terrain](https://github.com/IceCreamYou/THREE.Terrain)** | 给 three.js 用的程序化地形生成引擎。<br><sub>适合：程序化地形 · 也在：[3D 渲染](../styles/3d.md)</sub> | JavaScript<br><sub>MIT</sub> | 940 | 2026‑12 |
 | **[Procedural Terrains](https://github.com/ZyFou/ProceduralTerrains)** | three.js 程序化地形工作室：高度和地貌在 GPU 上计算，能做地块、无限地形、星球和微缩场景，带水面和体积云。<br><sub>适合：地形 · 微缩场景 · 也在：[3D 渲染](../styles/3d.md)</sub><br><sub>⚠️ 附带可选的 Unity 和 Blender 导出插件，画面本身由 three.js 渲染。</sub> | JavaScript（three.js）<br><sub>MIT</sub> | 782 | 2026‑11 |
+| **[mote](https://github.com/3merillon/mote)** | 一整颗星球在浏览器里现算出来，从太空一路飞到脚边的石子，还能拖动太阳看日落。<br><sub>适合：星球航拍 · 背景 · 也在：[3D 渲染](../styles/3d.md)、[星空 · 宇宙](../styles/space.md)</sub><br><sub>⚠️ 只支持电脑版 Chrome / Edge 157 以上，1080p 约占 5 GB 显存。</sub> | TypeScript / WebGPU<br><sub>MIT</sub> | 351 | 2026‑12 |
 | **[TSL Textures](https://github.com/boytchev/tsl-textures)** | three.js 着色语言 TSL 的程序化纹理合集：大理石、木纹、云、星空。<br><sub>适合：程序化纹理 · 也在：[着色器 · 迷幻光影](../styles/shader.md)</sub> | three.js / TSL<br><sub>MIT</sub> | 299 | 2026‑12 |
 
 <sub>许可证写「见仓库」的，是 GitHub 没能自动识别，商用前请到仓库里核对原文。</sub>

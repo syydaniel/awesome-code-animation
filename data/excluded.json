@@ -360,6 +360,2334 @@
     {
       "repo": "ileivoivm/inkField",
       "reason": "渲染引擎尚未开源"
+    },
+    {
+      "repo": "louis-e/arnis",
+      "reason": "给 Minecraft 生成地图存档"
+    },
+    {
+      "repo": "OpenTTD/OpenTTD",
+      "reason": "完整的游戏"
+    },
+    {
+      "repo": "agmmnn/awesome-blender",
+      "reason": "Blender 资源清单，不是工具"
+    },
+    {
+      "repo": "veloren/veloren",
+      "reason": "完整的游戏"
+    },
+    {
+      "repo": "PixelGuys/Cubyz",
+      "reason": "完整的游戏"
+    },
+    {
+      "repo": "jasonlong/isometric-contributions",
+      "reason": "只把贡献图换成静态等距图"
+    },
+    {
+      "repo": "Syomus/ProceduralToolkit",
+      "reason": "Unity 游戏用的程序化生成库"
+    },
+    {
+      "repo": "4thfever/cultivation-world-simulator",
+      "reason": "AI 修仙模拟游戏"
+    },
+    {
+      "repo": "gdquest-demos/godot-4-procedural-generation",
+      "reason": "Godot 游戏关卡生成教程"
+    },
+    {
+      "repo": "pioneerspacesim/pioneer",
+      "reason": "完整的游戏"
+    },
+    {
+      "repo": "spatie/laravel-fractal",
+      "reason": "PHP 接口数据库，和分形无关"
+    },
+    {
+      "repo": "TriAxis-Games/RealtimeMeshComponent",
+      "reason": "虚幻引擎网格插件，给游戏用"
+    },
+    {
+      "repo": "Auburn/FastNoise2",
+      "reason": "噪声库，已有同作者的轻量版"
+    },
+    {
+      "repo": "gaea-godot/gaea",
+      "reason": "Godot 游戏地图生成插件"
+    },
+    {
+      "repo": "gantFDT/icraft",
+      "reason": "等距架构图编辑器，没放源码"
+    },
+    {
+      "repo": "fegennari/3DWorld",
+      "reason": "游戏引擎"
+    },
+    {
+      "repo": "alelievr/Mixture",
+      "reason": "Unity 静态贴图工具，不做动画"
+    },
+    {
+      "repo": "yushu-ing/MacOverseas",
+      "reason": "系统解锁工具，和动画无关"
+    },
+    {
+      "repo": "cataclysmbn/Cataclysm-BN",
+      "reason": "完整的游戏（复古重制）"
+    },
+    {
+      "repo": "TheDuckCow/godot-road-generator",
+      "reason": "Godot 游戏道路插件"
+    },
+    {
+      "repo": "gemrb/gemrb",
+      "reason": "完整的游戏（复古重制）"
+    },
+    {
+      "repo": "gdquest-demos/godot-2d-space-game",
+      "reason": "Godot 太空游戏示例"
+    },
+    {
+      "repo": "OpenHV/OpenHV",
+      "reason": "完整的游戏"
+    },
+    {
+      "repo": "mauriciopoppe/function-plot",
+      "reason": "静态函数图像库，已有 Mafs"
+    },
+    {
+      "repo": "ajsahni/agents-office",
+      "reason": "AI 办公应用，只是界面用了等距"
+    },
+    {
+      "repo": "JuliaDynamics/Agents.jl",
+      "reason": "科研用的多主体建模框架"
+    },
+    {
+      "repo": "flowith-ai/awesome-gpt-6.3-astra",
+      "reason": "作品清单，不是工具"
+    },
+    {
+      "repo": "svenhb/GRBL-Plotter",
+      "reason": "绘图仪、雕刻机控制软件"
+    },
+    {
+      "repo": "flugg/laravel-responder",
+      "reason": "PHP 接口数据库，和分形无关"
+    },
+    {
+      "repo": "archisvaze/liquid-glass",
+      "reason": "交互演示，和已收的液态玻璃库重复"
+    },
+    {
+      "repo": "TheRealMJP/DXRPathTracer",
+      "reason": "学 DirectX 光追 API 的示例"
+    },
+    {
+      "repo": "nikivanov/mural",
+      "reason": "绘图仪硬件和固件"
+    },
+    {
+      "repo": "OpenMPT/openmpt",
+      "reason": "音乐播放库或播放器，不出画面"
+    },
+    {
+      "repo": "polpo/picogus",
+      "reason": "声卡硬件模拟，不出画面"
+    },
+    {
+      "repo": "PIE-xu/WCDuoGlass",
+      "reason": "微信界面改版插件"
+    },
+    {
+      "repo": "techgenius1/tvOS-Launcher",
+      "reason": "电视桌面启动器，只是界面风格"
+    },
+    {
+      "repo": "yashoncode/meetube",
+      "reason": "视频播放应用，只是界面用了液态玻璃"
+    },
+    {
+      "repo": "nanxstats/ggsci",
+      "reason": "静态图表配色"
+    },
+    {
+      "repo": "samasante/liquid-glass",
+      "reason": "液态玻璃库，和已收的重复"
+    },
+    {
+      "repo": "Liansheng-Wang/Super-LIO",
+      "reason": "机器人激光定位算法，搜索误命中"
+    },
+    {
+      "repo": "Sunghwan0112/spritecast",
+      "reason": "精灵图由图像模型绘制"
+    },
+    {
+      "repo": "MasterKPG/rust-glass",
+      "reason": "Rust 界面框架，只是控件外观"
+    },
+    {
+      "repo": "lengsukq/OpalDesk",
+      "reason": "安卓投屏桌面工具，只是界面风格"
+    },
+    {
+      "repo": "aristoteleo/dynamo-release",
+      "reason": "单细胞数据分析，和画面无关"
+    },
+    {
+      "repo": "craftcms/element-api",
+      "reason": "PHP 接口数据库，和分形无关"
+    },
+    {
+      "repo": "nvpro-samples/vk_gltf_renderer",
+      "reason": "glTF 材质参考和编辑器，面向开发者"
+    },
+    {
+      "repo": "SandroMaglione/inkline-town",
+      "reason": "完整的城建游戏"
+    },
+    {
+      "repo": "Zydak/Vulkan-Path-Tracer",
+      "reason": "写实渲染器，和已收的重复"
+    },
+    {
+      "repo": "sameer/svg2gcode",
+      "reason": "绘图仪、雕刻机控制软件"
+    },
+    {
+      "repo": "sbiermanlytle/iioengine",
+      "reason": "游戏引擎"
+    },
+    {
+      "repo": "MarginallyClever/Makelangelo-software",
+      "reason": "绘图仪、雕刻机控制软件"
+    },
+    {
+      "repo": "themartiano/luz",
+      "reason": "写实渲染器，和已收的重复"
+    },
+    {
+      "repo": "GouvernementFR/dsfr",
+      "reason": "网站设计系统，搜索误命中"
+    },
+    {
+      "repo": "BoyBaykiller/IDKEngine",
+      "reason": "个人学习用引擎，没有许可证"
+    },
+    {
+      "repo": "intellicia-public/parastore",
+      "reason": "零售仿真实验，只有一次提交"
+    },
+    {
+      "repo": "sourcentis/deming",
+      "reason": "企业管理软件，搜索误命中"
+    },
+    {
+      "repo": "trungru1z8/otoy-octanerender-for-unity",
+      "reason": "疑似冒用商业软件名的下载仓库"
+    },
+    {
+      "repo": "Faraiwoods96/otoy-octanerender-studio",
+      "reason": "疑似冒用商业软件名的下载仓库"
+    },
+    {
+      "repo": "ZikangYuan/sr_livo",
+      "reason": "机器人激光定位算法，搜索误命中"
+    },
+    {
+      "repo": "spatie/fractalistic",
+      "reason": "PHP 接口数据库，和分形无关"
+    },
+    {
+      "repo": "jiannei/lumen-api-starter",
+      "reason": "PHP 接口数据库，和分形无关"
+    },
+    {
+      "repo": "cvet/fonline",
+      "reason": "游戏引擎"
+    },
+    {
+      "repo": "ninjadev/nin",
+      "reason": "2021 年后没有实质更新"
+    },
+    {
+      "repo": "AlexanderVeselov/RayTracing",
+      "reason": "个人渲染引擎，和已收的重复"
+    },
+    {
+      "repo": "SebReyWriter/TheBLUEForum",
+      "reason": "讨论区，不是工具"
+    },
+    {
+      "repo": "ViciousSquid/Dosidicus",
+      "reason": "电子宠物，重点是神经网络教学"
+    },
+    {
+      "repo": "kesiev/rewtro",
+      "reason": "打印纸卡带的游戏机，不是动画"
+    },
+    {
+      "repo": "axaq/traviso.js",
+      "reason": "偏游戏引擎，只支持旧版 PixiJS"
+    },
+    {
+      "repo": "pablode/gatling",
+      "reason": "渲染插件，要配合 Blender"
+    },
+    {
+      "repo": "avaneev/prvhash",
+      "reason": "哈希和随机数库"
+    },
+    {
+      "repo": "ggnkua/Atari_ST_Sources",
+      "reason": "老电脑源码归档，不是画面工具"
+    },
+    {
+      "repo": "NexusFox88/iso-topology",
+      "reason": "画静态架构图"
+    },
+    {
+      "repo": "dtrajko/MoravaEngine",
+      "reason": "游戏引擎"
+    },
+    {
+      "repo": "AntonioND/gbt-player",
+      "reason": "音乐播放库或播放器，不出画面"
+    },
+    {
+      "repo": "KDE/kstars",
+      "reason": "桌面天文软件，同类已收"
+    },
+    {
+      "repo": "princeton-vl/WAFT",
+      "reason": "论文代码，和画面无关"
+    },
+    {
+      "repo": "AstusRush/AMaDiA",
+      "reason": "数学计算软件，不做动画"
+    },
+    {
+      "repo": "IridiumIO/PolyCut",
+      "reason": "绘图仪、雕刻机控制软件"
+    },
+    {
+      "repo": "fr0st-xyz/wallz",
+      "reason": "静态壁纸合集"
+    },
+    {
+      "repo": "cayden970207/nb3-pixel-scene-craft",
+      "reason": "画面由生图模型绘制"
+    },
+    {
+      "repo": "mich-w/QtSerialMonitor",
+      "reason": "串口数据曲线工具"
+    },
+    {
+      "repo": "Tremeschin/nvibrant",
+      "reason": "显卡显示设置工具"
+    },
+    {
+      "repo": "paperlesspaper/epdoptimize",
+      "reason": "墨水屏图片转换，只出静态图"
+    },
+    {
+      "repo": "pencil-code/pencil-code",
+      "reason": "科研流体计算程序"
+    },
+    {
+      "repo": "amiantos/lifesaver",
+      "reason": "只能当苹果屏保放，玩法已有"
+    },
+    {
+      "repo": "xyproto/tinyhat",
+      "reason": "Linux 发行版"
+    },
+    {
+      "repo": "small-cactus/M.I.L.E.S",
+      "reason": "语音助手，和画面无关"
+    },
+    {
+      "repo": "jnavila/plotkicadsch",
+      "reason": "电路图导出工具"
+    },
+    {
+      "repo": "avaxman/Directional",
+      "reason": "几何处理的数学库"
+    },
+    {
+      "repo": "1homsi/thehumanbox",
+      "reason": "文明模拟游戏"
+    },
+    {
+      "repo": "alexbatalov/arcanum-ce",
+      "reason": "完整的游戏"
+    },
+    {
+      "repo": "datavorous/sameshi",
+      "reason": "极小体积的象棋程序，没有画面"
+    },
+    {
+      "repo": "excess-demogroup/vlee",
+      "reason": "没有 README，看不出怎么用"
+    },
+    {
+      "repo": "ssteinberg/wave_tracer",
+      "reason": "电磁波仿真研究用"
+    },
+    {
+      "repo": "ljvmiranda921/seagull",
+      "reason": "Python 生命游戏库，画面太简单"
+    },
+    {
+      "repo": "OCA/mis-builder",
+      "reason": "企业管理软件，搜索误命中"
+    },
+    {
+      "repo": "Artefact2/libxm",
+      "reason": "音乐播放库或播放器，不出画面"
+    },
+    {
+      "repo": "msurguy/rad-lines",
+      "reason": "工具已搬走，仓库只剩跳转页"
+    },
+    {
+      "repo": "Rustam-Z/senior-python-engineer",
+      "reason": "编程教材代码，和动画无关"
+    },
+    {
+      "repo": "discordia-space/CEV-Eris",
+      "reason": "完整的游戏"
+    },
+    {
+      "repo": "jamescherti/outline-indent.el",
+      "reason": "Emacs 代码折叠插件"
+    },
+    {
+      "repo": "tfuxu/Halftone",
+      "reason": "静态图片抖动应用"
+    },
+    {
+      "repo": "WebOrigami/origami",
+      "reason": "网站内容框架，只是名字叫 Origami"
+    },
+    {
+      "repo": "ashpil/moonshine",
+      "reason": "写实渲染器，和已收的重复"
+    },
+    {
+      "repo": "moonbench/catode32",
+      "reason": "电子宠物，重点是神经网络教学"
+    },
+    {
+      "repo": "williamgilpin/fnn",
+      "reason": "机器学习代码，和画面无关"
+    },
+    {
+      "repo": "demozoo/demozoo",
+      "reason": "demo 作品资料网站的后台代码"
+    },
+    {
+      "repo": "dpt/The-Great-Escape-in-C",
+      "reason": "完整的游戏"
+    },
+    {
+      "repo": "MomentsInGraphics/path_tracer",
+      "reason": "路径追踪课程作业框架，只渲染静帧"
+    },
+    {
+      "repo": "next-l/enju_leaf",
+      "reason": "图书管理系统，搜索误命中"
+    },
+    {
+      "repo": "mpigsley/sectors-without-number",
+      "reason": "桌游辅助工具"
+    },
+    {
+      "repo": "riebel/pixi-tiledmap",
+      "reason": "给游戏用的地图运行库"
+    },
+    {
+      "repo": "pixelartistry/PixelArtistry-Watertight-Meshes",
+      "reason": "素材由图像、3D 模型生成"
+    },
+    {
+      "repo": "mcychan/nQuantCpp",
+      "reason": "颜色量化库，只处理静态图"
+    },
+    {
+      "repo": "xcontcom/fractogenesis",
+      "reason": "实验页面，快一年没更新"
+    },
+    {
+      "repo": "xms0g/cubicLife",
+      "reason": "只有一种规则的 3D 生命游戏"
+    },
+    {
+      "repo": "XargonWan/Synthetic_Heart",
+      "reason": "AI 伴侣程序，和画面无关"
+    },
+    {
+      "repo": "davecom/ComputerScienceFromScratch",
+      "reason": "编程教材代码，和动画无关"
+    },
+    {
+      "repo": "piebro/plotting-maps",
+      "reason": "只出静态地图线稿"
+    },
+    {
+      "repo": "wheresryan22/anatomy-community",
+      "reason": "用户作品合集，不是工具"
+    },
+    {
+      "repo": "stijnherfst/BrickMap",
+      "reason": "体素光追的性能实验"
+    },
+    {
+      "repo": "alecguth768/abyss-nexus",
+      "reason": "Discord 管理机器人，搜索误命中"
+    },
+    {
+      "repo": "kerlenton/bootgpt",
+      "reason": "引导扇区语言模型，不出画面"
+    },
+    {
+      "repo": "deanthecoder/GLSLShaderShrinker",
+      "reason": "着色器压缩已有，近年只改说明"
+    },
+    {
+      "repo": "llnl/ExaCA",
+      "reason": "材料科学计算程序"
+    },
+    {
+      "repo": "CBOC-Vita-Lab/galaxy-vita",
+      "reason": "游戏移植"
+    },
+    {
+      "repo": "xcontcom/t-fractal",
+      "reason": "只出静态图案，快一年没更新"
+    },
+    {
+      "repo": "arnaud-neny/rePlayer",
+      "reason": "音乐播放库或播放器，不出画面"
+    },
+    {
+      "repo": "taunoe/tauno-serial-plotter",
+      "reason": "串口数据曲线工具"
+    },
+    {
+      "repo": "jdirr/morphoGen",
+      "reason": "材料科学计算程序"
+    },
+    {
+      "repo": "yusufakdemir/origami-master",
+      "reason": "只给一条脚本安装命令，可疑"
+    },
+    {
+      "repo": "bp-studio/box-pleating-studio",
+      "reason": "折痕设计工具，同类已收"
+    },
+    {
+      "repo": "JuliaImages/DitherPunk.jl",
+      "reason": "静态图抖动库，同类已收"
+    },
+    {
+      "repo": "yajra/laravel-datatables-fractal",
+      "reason": "PHP 接口数据库，和分形无关"
+    },
+    {
+      "repo": "adam-pa/FPT",
+      "reason": "3D 分形只出静帧，同类已收"
+    },
+    {
+      "repo": "in4k/in4k.github.io",
+      "reason": "资料站，和已收的入门指南重复"
+    },
+    {
+      "repo": "Kevin-Liu-01/Jarhead",
+      "reason": "语音助手，和画面无关"
+    },
+    {
+      "repo": "JB63134/bash_ct",
+      "reason": "命令行调试工具，搜索误命中"
+    },
+    {
+      "repo": "xyproto/battlestar",
+      "reason": "编程语言，不出画面"
+    },
+    {
+      "repo": "xms0g/3Dos",
+      "reason": "DOS 上的 3D 小练习，内容太少"
+    },
+    {
+      "repo": "tanjimin/C.Origami",
+      "reason": "生物信息或 DNA 折纸研究"
+    },
+    {
+      "repo": "TeamMoegMC/TheWinterRescue",
+      "reason": "Minecraft 整合包"
+    },
+    {
+      "repo": "GenieFramework/StippleUI.jl",
+      "reason": "Julia 网页控件库，搜索误命中"
+    },
+    {
+      "repo": "williamgilpin/convoca",
+      "reason": "论文代码，和画面无关"
+    },
+    {
+      "repo": "pulgamecanica/42Course",
+      "reason": "编程学校作业"
+    },
+    {
+      "repo": "dgreenheck/webgpu-galaxy",
+      "reason": "和已收的银河着色器重复，快一年没更新"
+    },
+    {
+      "repo": "musadosmeme/Project-Genesis",
+      "reason": "刚建不久，没有许可证，看不准"
+    },
+    {
+      "repo": "bewerner/miniRT",
+      "reason": "编程学校作业，只渲染静帧"
+    },
+    {
+      "repo": "eridur-de/mightyscape-1.2",
+      "reason": "Inkscape 插件合集，面向切割加工"
+    },
+    {
+      "repo": "Oslonline/dithering-studio",
+      "reason": "抖动工具，和已收的重复"
+    },
+    {
+      "repo": "ManevilleF/bevy_life",
+      "reason": "给 Bevy 游戏引擎用的插件"
+    },
+    {
+      "repo": "PHUMWIWAT/3d-inflate",
+      "reason": "依赖 Blender"
+    },
+    {
+      "repo": "wisnc/stellar-map",
+      "reason": "开发板固件，不方便出片"
+    },
+    {
+      "repo": "akustikrausch/airplay2-sender-cpp",
+      "reason": "AirPlay 发送程序，不出画面"
+    },
+    {
+      "repo": "akustikrausch/yamaha-smaf-player",
+      "reason": "音乐播放库或播放器，不出画面"
+    },
+    {
+      "repo": "zijiechenrobotics/lm_calibr",
+      "reason": "机器人激光定位算法，搜索误命中"
+    },
+    {
+      "repo": "AntonFlorey/PolyZamboni",
+      "reason": "依赖 Blender"
+    },
+    {
+      "repo": "Algomancer/Minimal-Drifting-Models",
+      "reason": "论文代码，和画面无关"
+    },
+    {
+      "repo": "emorydunn/SwiftGraphics",
+      "reason": "只出静态线稿，快一年没更新"
+    },
+    {
+      "repo": "LDAP/merian-quake",
+      "reason": "给老游戏《Quake》换渲染"
+    },
+    {
+      "repo": "koszeggy/KGySoft.Drawing",
+      "reason": "图片和图标处理库"
+    },
+    {
+      "repo": "Gargaj/Foxotron",
+      "reason": "3D 模型查看器"
+    },
+    {
+      "repo": "YukinoshitaLove/ScaleResfusion",
+      "reason": "论文代码，和画面无关"
+    },
+    {
+      "repo": "johangardhage/dos-bcdemos",
+      "reason": "DOS 上的 3D 小练习，内容太少"
+    },
+    {
+      "repo": "8wmakosKmx2/mrz-test-data-generator",
+      "reason": "证件测试数据，搜索误命中"
+    },
+    {
+      "repo": "PaddlePaddle/PaddleCFD",
+      "reason": "论文代码，和画面无关"
+    },
+    {
+      "repo": "4Lexsss/passport-mrz-test-generator-js",
+      "reason": "证件测试数据，搜索误命中"
+    },
+    {
+      "repo": "Animesh-Varma/BambuScribe",
+      "reason": "绘图仪、雕刻机控制软件"
+    },
+    {
+      "repo": "felko/ton-lang",
+      "reason": "编程语言，不出画面"
+    },
+    {
+      "repo": "chubrik/LogicArrows",
+      "reason": "逻辑电路地图合集"
+    },
+    {
+      "repo": "Evolutionary-Intelligence/EvolutionaryComputation-A-Modern-Perspective-ECAMP",
+      "reason": "在线书，不是工具"
+    },
+    {
+      "repo": "vc64web/virtualc64web",
+      "reason": "C64 模拟器"
+    },
+    {
+      "repo": "php-any/origami",
+      "reason": "编程语言，不出画面"
+    },
+    {
+      "repo": "cascodigital/skippy-tv",
+      "reason": "电视桌面启动器，只是界面风格"
+    },
+    {
+      "repo": "2606360985/PixelAlchemy",
+      "reason": "完整的游戏"
+    },
+    {
+      "repo": "kornelski/undither",
+      "reason": "去抖动，方向相反"
+    },
+    {
+      "repo": "macmade/GameOfLife",
+      "reason": "普通的生命游戏应用"
+    },
+    {
+      "repo": "kookie12/FlowDrag",
+      "reason": "论文代码，和画面无关"
+    },
+    {
+      "repo": "BEI11HAI/Flare",
+      "reason": "论文代码，和画面无关"
+    },
+    {
+      "repo": "becheran/fast-hilbert",
+      "reason": "空间填充曲线的索引计算库"
+    },
+    {
+      "repo": "pbkx/dithr",
+      "reason": "静态图抖动库，同类已收"
+    },
+    {
+      "repo": "simonholliday/subsequence",
+      "reason": "音乐序列生成，不出画面"
+    },
+    {
+      "repo": "davidhoo/relive",
+      "reason": "墨水屏相框应用"
+    },
+    {
+      "repo": "williamfiset/FractalExplorer",
+      "reason": "分形练手程序，同类已收"
+    },
+    {
+      "repo": "lilkraftwerk/lineboi3000",
+      "reason": "个人手绘工具，更新多是依赖升级"
+    },
+    {
+      "repo": "WorldFamousElectronics/PulseSensorStarterProject",
+      "reason": "心率传感器入门示例"
+    },
+    {
+      "repo": "LegalizeAdulthood/iterated-dynamics",
+      "reason": "老分形软件移植，同类已收"
+    },
+    {
+      "repo": "mitchelloharawild/ggquiver",
+      "reason": "静态矢量箭头图"
+    },
+    {
+      "repo": "autoselff/sandbox",
+      "reason": "和已收的落沙项目重复"
+    },
+    {
+      "repo": "georgiee/origami",
+      "reason": "2018 年后没写新功能，编辑器没做完"
+    },
+    {
+      "repo": "dalpil/structure-aware-dithering",
+      "reason": "静态图抖动库，同类已收"
+    },
+    {
+      "repo": "Aswellle/Pindou-Studio",
+      "reason": "静态拼豆图纸工具"
+    },
+    {
+      "repo": "K240/hdUE",
+      "reason": "虚幻引擎和 Houdini 的渲染插件"
+    },
+    {
+      "repo": "marcelfarres/lamina",
+      "reason": "激光切割切片软件"
+    },
+    {
+      "repo": "a2flo/floor_examples",
+      "reason": "编程框架的示例集"
+    },
+    {
+      "repo": "caleberi/hercules-dfs",
+      "reason": "分布式文件系统，搜索误命中"
+    },
+    {
+      "repo": "jturcotte/beskope",
+      "reason": "桌面波形条，快一年没更新"
+    },
+    {
+      "repo": "neurofuzzy/three-plotter-renderer",
+      "reason": "快一年没更新，只出静态 SVG"
+    },
+    {
+      "repo": "MicheleFiladelfia/fractals-cli",
+      "reason": "终端分形浏览，画面粗，和同类重复"
+    },
+    {
+      "repo": "emacs-lsp/lsp-origami",
+      "reason": "Emacs 代码折叠插件"
+    },
+    {
+      "repo": "Raymondbuilt/papercraft-scrollytelling",
+      "reason": "依赖现成插画素材，只有一次提交"
+    },
+    {
+      "repo": "GenieFramework/StippleDemos",
+      "reason": "Julia 网页控件库，搜索误命中"
+    },
+    {
+      "repo": "FormerLab/fortransky",
+      "reason": "社交客户端，搜索误命中"
+    },
+    {
+      "repo": "rgm3/fractty",
+      "reason": "终端分形浏览，画面粗，和同类重复"
+    },
+    {
+      "repo": "dojoengine/origami",
+      "reason": "区块链合约框架，搜索误命中"
+    },
+    {
+      "repo": "cormullion/Lindenmayer.jl",
+      "reason": "只出静态图，已有 L 系统浏览器"
+    },
+    {
+      "repo": "hexxone/audiorbits",
+      "reason": "动态壁纸，新版还没做完"
+    },
+    {
+      "repo": "Ali-Stanford/PointNetCFD",
+      "reason": "论文代码，和画面无关"
+    },
+    {
+      "repo": "xcontcom/initial-state-evolution",
+      "reason": "进化搜索实验，画面单一"
+    },
+    {
+      "repo": "nhartland/forma",
+      "reason": "地牢形状生成库，给游戏用"
+    },
+    {
+      "repo": "zacharyfmarion/ori-studio",
+      "reason": "折痕设计工具，同类已收"
+    },
+    {
+      "repo": "delucis/sweetcorn",
+      "reason": "网站静态图片抖动"
+    },
+    {
+      "repo": "GISWLH/plot-function",
+      "reason": "论文静态地图绘制"
+    },
+    {
+      "repo": "bitshifter/pathtrace-rs",
+      "reason": "照教程写的光追练习"
+    },
+    {
+      "repo": "ingewortel/artistoo",
+      "reason": "细胞组织科研模拟"
+    },
+    {
+      "repo": "gregorik/InstantOrganicCaves",
+      "reason": "虚幻引擎洞穴生成插件"
+    },
+    {
+      "repo": "stealth-factory/opscope",
+      "reason": "AI 编程监控面板"
+    },
+    {
+      "repo": "glidiandev/home-deck",
+      "reason": "电视桌面启动器，只是界面风格"
+    },
+    {
+      "repo": "NVIDIA/barney",
+      "reason": "科学计算渲染后端"
+    },
+    {
+      "repo": "NivMiz0/GPU-Sand-Sim-Unity",
+      "reason": "说明只有两行，快一年没更新"
+    },
+    {
+      "repo": "msurguy/cnc-text-tool",
+      "reason": "工具已搬走，仓库只剩跳转页"
+    },
+    {
+      "repo": "cedricbonhomme/iterated-function-systems",
+      "reason": "只出静态分形图"
+    },
+    {
+      "repo": "pysrc/fractal",
+      "reason": "只出静态分形图"
+    },
+    {
+      "repo": "evochora/evochora",
+      "reason": "数字进化研究平台"
+    },
+    {
+      "repo": "pixelartistry/PixelArtistry-Animated-Characters",
+      "reason": "素材由图像、3D 模型生成"
+    },
+    {
+      "repo": "Astrarium/Astrarium",
+      "reason": "桌面天文软件，同类已收"
+    },
+    {
+      "repo": "pywkt/plottter",
+      "reason": "只出静态线稿，没有许可证"
+    },
+    {
+      "repo": "IanManske/quantette",
+      "reason": "颜色量化库，只处理静态图"
+    },
+    {
+      "repo": "UC-Davis-molecular-computing/scadnano",
+      "reason": "生物信息或 DNA 折纸研究"
+    },
+    {
+      "repo": "vercel-labs/nextjs-nights-shader",
+      "reason": "银河着色器已有，只提交过三次"
+    },
+    {
+      "repo": "tobi/recorder",
+      "reason": "录音转写工具，搜索误命中"
+    },
+    {
+      "repo": "Hansolox80/a1-mini-pen-plotter",
+      "reason": "绘图仪、雕刻机控制软件"
+    },
+    {
+      "repo": "ghjansen/cas",
+      "reason": "科研用元胞自动机或仿真"
+    },
+    {
+      "repo": "clomax/evosim-prototype",
+      "reason": "进化模拟，和已收的重复"
+    },
+    {
+      "repo": "GouvernementFR/dsfr-chart",
+      "reason": "网站设计系统，搜索误命中"
+    },
+    {
+      "repo": "setube/idle-negentropy-war",
+      "reason": "完整的游戏"
+    },
+    {
+      "repo": "panguojun/Coordinate-System",
+      "reason": "坐标变换数学库"
+    },
+    {
+      "repo": "0xdeadf1sh/rayterm",
+      "reason": "终端光追，只支持球和平面"
+    },
+    {
+      "repo": "joshuavanderpoll/DitherMe",
+      "reason": "抖动桌面应用，同类已收"
+    },
+    {
+      "repo": "ootake0914-dotcom/esp32-ecosystem-sim",
+      "reason": "开发板固件，不方便出片"
+    },
+    {
+      "repo": "kaist-ami/HDR-NSFF",
+      "reason": "论文代码，和画面无关"
+    },
+    {
+      "repo": "vishvish/treemaker",
+      "reason": "折痕设计工具，同类已收"
+    },
+    {
+      "repo": "fiedoruk/emini-home",
+      "reason": "墨水屏相框应用"
+    },
+    {
+      "repo": "LearnPrompt/carl-motion",
+      "reason": "部分风格靠 Blender 渲染"
+    },
+    {
+      "repo": "raunit-x/Generative-Art-Sketches",
+      "reason": "个人作品集，快一年没更新"
+    },
+    {
+      "repo": "Biomedical-Imaging-Group/OrientationJ",
+      "reason": "生物图像分析插件"
+    },
+    {
+      "repo": "Liatach/papercraft-pro",
+      "reason": "依赖 Blender"
+    },
+    {
+      "repo": "pixelartistry/PixelArtistry-Split-Character",
+      "reason": "素材由图像、3D 模型生成"
+    },
+    {
+      "repo": "flowersteam/vivarium",
+      "reason": "科研用元胞自动机或仿真"
+    },
+    {
+      "repo": "hrkalona/Fractal-Zoomer",
+      "reason": "分形浏览软件，同类已收"
+    },
+    {
+      "repo": "glidiandev/kido",
+      "reason": "电视桌面启动器，只是界面风格"
+    },
+    {
+      "repo": "mutoo/axidraw-web",
+      "reason": "绘图仪、雕刻机控制软件"
+    },
+    {
+      "repo": "mmore500/dishtiny",
+      "reason": "数字进化研究平台"
+    },
+    {
+      "repo": "carldea/worldclock",
+      "reason": "普通的世界时钟教程"
+    },
+    {
+      "repo": "meWho3000/TitanDS-DesktopApp-Releases",
+      "reason": "应用下载页，没有源码"
+    },
+    {
+      "repo": "thenumbernine/sand-attack",
+      "reason": "落沙玩法的消除游戏"
+    },
+    {
+      "repo": "TheNumbat/Diopter",
+      "reason": "写实渲染器，和已收的重复"
+    },
+    {
+      "repo": "wrannaman/wrannaman-the-book",
+      "reason": "个人电子书，搜索误命中"
+    },
+    {
+      "repo": "weihan1/growflow",
+      "reason": "论文代码，和画面无关"
+    },
+    {
+      "repo": "bestape/alchemy",
+      "reason": "数学演示，说明难懂，用途窄"
+    },
+    {
+      "repo": "MartinuzziFrancesco/CellularAutomata.jl",
+      "reason": "科研用元胞自动机或仿真"
+    },
+    {
+      "repo": "scottpdo/flocc",
+      "reason": "科研用的多主体建模框架"
+    },
+    {
+      "repo": "doesburg11/PredPreyGrass",
+      "reason": "机器学习代码，和画面无关"
+    },
+    {
+      "repo": "CrypticSignal/bitrate-plotter",
+      "reason": "画音视频码率曲线"
+    },
+    {
+      "repo": "OscarCunningham/logic-life-search",
+      "reason": "科研用元胞自动机或仿真"
+    },
+    {
+      "repo": "JMaio/mandelbrot-maps",
+      "reason": "网页分形浏览，同类已收"
+    },
+    {
+      "repo": "kpetrovicc/curly-flow-matching",
+      "reason": "论文代码，和画面无关"
+    },
+    {
+      "repo": "ClementTsang/polify",
+      "reason": "低多边形库，同类已收，没做完"
+    },
+    {
+      "repo": "msurguy/svg-cropper-tool",
+      "reason": "工具已搬走，仓库只剩跳转页"
+    },
+    {
+      "repo": "LeoTheAIDev/Altiverse",
+      "reason": "AI 人群推演，不是画面工具"
+    },
+    {
+      "repo": "CityOfBoston/patterns",
+      "reason": "网站设计系统，搜索误命中"
+    },
+    {
+      "repo": "YangYunjia/floGen",
+      "reason": "论文代码，和画面无关"
+    },
+    {
+      "repo": "GenieFramework/StipplePlotly.jl",
+      "reason": "Julia 网页控件库，搜索误命中"
+    },
+    {
+      "repo": "Brody-Lab/findr",
+      "reason": "论文代码，和画面无关"
+    },
+    {
+      "repo": "spyrales/shinygouv",
+      "reason": "网站设计系统，搜索误命中"
+    },
+    {
+      "repo": "TLausZ/plotter-links",
+      "reason": "链接清单，不是工具"
+    },
+    {
+      "repo": "henrytriplette/penplotter-webserver",
+      "reason": "绘图仪、雕刻机控制软件"
+    },
+    {
+      "repo": "iclubu/Plotter-Studio",
+      "reason": "只出静态线稿，没有许可证"
+    },
+    {
+      "repo": "kylberg/ScribbleTrace",
+      "reason": "没有说明文件"
+    },
+    {
+      "repo": "tarpetos/fractique",
+      "reason": "主要出静态图，禁止商用"
+    },
+    {
+      "repo": "ungaaaabungaaa/fractal-fpv",
+      "reason": "虚幻引擎部分没验证，还是实验"
+    },
+    {
+      "repo": "psweens/V-System",
+      "reason": "血管网络科研模型"
+    },
+    {
+      "repo": "corbamico/get-livecaptions-cpp",
+      "reason": "字幕抓取工具，搜索误命中"
+    },
+    {
+      "repo": "opisaac9001/eidos",
+      "reason": "AI 伴侣程序，和画面无关"
+    },
+    {
+      "repo": "Blackwellboy/little-chits",
+      "reason": "文明模拟游戏"
+    },
+    {
+      "repo": "valera-rozuvan/mandelbulb-4d",
+      "reason": "只出静态分形图"
+    },
+    {
+      "repo": "xms0g/psymandl",
+      "reason": "DOS 上的单个分形程序，内容太少"
+    },
+    {
+      "repo": "KlasterK/moonsbox",
+      "reason": "和已收的落沙项目重复"
+    },
+    {
+      "repo": "lxw763660599-a11y/grbl-phone-automation",
+      "reason": "用绘图仪点手机屏幕的自动化工具"
+    },
+    {
+      "repo": "mkazimoto/ESP32_CNC",
+      "reason": "绘图仪硬件和固件"
+    },
+    {
+      "repo": "richmit/mraster",
+      "reason": "只有基础绘图函数的 C++ 库"
+    },
+    {
+      "repo": "Fasust/mothership-console",
+      "reason": "桌游辅助工具"
+    },
+    {
+      "repo": "IMRL/FreeIni",
+      "reason": "机器人激光定位算法，搜索误命中"
+    },
+    {
+      "repo": "Stardust-Sandbox/stardust-sandbox-legacy",
+      "reason": "和已收的落沙项目重复"
+    },
+    {
+      "repo": "tum-pbs/sparse-reconstruction",
+      "reason": "论文代码，和画面无关"
+    },
+    {
+      "repo": "Pixedar/MindVisualizer",
+      "reason": "脑科学可视化，要接大模型解释"
+    },
+    {
+      "repo": "erkan612/GMNav",
+      "reason": "给游戏用的地图运行库"
+    },
+    {
+      "repo": "dawsonjon/Pico-Planetarium",
+      "reason": "开发板固件，不方便出片"
+    },
+    {
+      "repo": "Kyles-World/Eurostile-Font",
+      "reason": "字体文件，不是动画"
+    },
+    {
+      "repo": "nanxstats/ggsci-rs",
+      "reason": "静态图表配色"
+    },
+    {
+      "repo": "workato-devs/recipe-skills",
+      "reason": "办公自动化流程技能，搜索误命中"
+    },
+    {
+      "repo": "lcbb/pyDAEDALUS",
+      "reason": "生物信息或 DNA 折纸研究"
+    },
+    {
+      "repo": "kylebmeredith/L-System-Plus",
+      "reason": "TouchDesigner 组件"
+    },
+    {
+      "repo": "lstrgar/eldir",
+      "reason": "论文代码，和画面无关"
+    },
+    {
+      "repo": "dominikvytisk/life-simulation",
+      "reason": "进化模拟，和已收的重复"
+    },
+    {
+      "repo": "ootake0914-dotcom/Baiyosou",
+      "reason": "开发板固件，不方便出片"
+    },
+    {
+      "repo": "noprobelm/bevy_falling_sand",
+      "reason": "给 Bevy 游戏引擎用的插件"
+    },
+    {
+      "repo": "JavierIslas/hex-strategy-map-free",
+      "reason": "给游戏用的地图运行库"
+    },
+    {
+      "repo": "SKBv0/ComfyUI_RetroTape",
+      "reason": "ComfyUI 节点，同类已收"
+    },
+    {
+      "repo": "feedreader/planets",
+      "reason": "博客聚合配置，搜索误命中"
+    },
+    {
+      "repo": "WEEE-Open/tarallo",
+      "reason": "企业管理软件，搜索误命中"
+    },
+    {
+      "repo": "juangamella/causal-chamber-paper",
+      "reason": "论文代码，和画面无关"
+    },
+    {
+      "repo": "chunky-dev/chunky",
+      "reason": "只出静帧，还要先有 Minecraft 存档"
+    },
+    {
+      "repo": "0kzh/glisse",
+      "reason": "液态玻璃控件，同类已收很多"
+    },
+    {
+      "repo": "eaviles/Ollin",
+      "reason": "还在 alpha，星数不够"
+    },
+    {
+      "repo": "Khalidabdi1/factory",
+      "reason": "单个作品，不是工具"
+    },
+    {
+      "repo": "xinrui-z/xinrui-z.github.io",
+      "reason": "私人主页"
+    },
+    {
+      "repo": "AlephAlpha/golly",
+      "reason": "非官方镜像，正主在 SourceForge"
+    },
+    {
+      "repo": "afhverjuekki/tolvera",
+      "reason": "快满一年没更新"
+    },
+    {
+      "repo": "programmersd21/halo",
+      "reason": "只提交过三次，再看看"
+    },
+    {
+      "repo": "facebookincubator/origami-oss",
+      "reason": "交互原型工具，和折纸无关"
+    },
+    {
+      "repo": "JuliaGraphics/Hikari.jl",
+      "reason": "依赖还没注册好，难上手"
+    },
+    {
+      "repo": "tt-a1i/archify",
+      "reason": "画架构图的工具，动画只是附带"
+    },
+    {
+      "repo": "aseprite/aseprite",
+      "reason": "手工画像素的编辑器"
+    },
+    {
+      "repo": "chubin/wttr.in",
+      "reason": "终端天气查询"
+    },
+    {
+      "repo": "ssloy/tinyrenderer",
+      "reason": "软件渲染课程"
+    },
+    {
+      "repo": "bradautomates/claude-video",
+      "reason": "让 AI 看视频，不出画面"
+    },
+    {
+      "repo": "JuneYaooo/rea-video",
+      "reason": "拆解视频，不出画面"
+    },
+    {
+      "repo": "gpujs/gpu.js",
+      "reason": "GPU 计算库"
+    },
+    {
+      "repo": "doorlessai/stickman-video-director",
+      "reason": "素材靠生图或视频模型"
+    },
+    {
+      "repo": "piskelapp/piskel",
+      "reason": "手工画像素的编辑器"
+    },
+    {
+      "repo": "sonic-pi-net/sonic-pi",
+      "reason": "只写音乐，没有画面"
+    },
+    {
+      "repo": "SaschaWillems/Vulkan",
+      "reason": "Vulkan 示例代码"
+    },
+    {
+      "repo": "Orama-Interactive/Pixelorama",
+      "reason": "手工画像素的编辑器"
+    },
+    {
+      "repo": "ArthurSonzogni/FTXUI",
+      "reason": "终端界面库"
+    },
+    {
+      "repo": "pixel-agents-hq/pixel-agents",
+      "reason": "AI 助手的像素办公室界面"
+    },
+    {
+      "repo": "dicebear/dicebear",
+      "reason": "头像生成库"
+    },
+    {
+      "repo": "rehan-remade/universal-modder",
+      "reason": "游戏改造，素材靠 fal 生成"
+    },
+    {
+      "repo": "microsoft/fast",
+      "reason": "网页组件框架"
+    },
+    {
+      "repo": "LibreSprite/LibreSprite",
+      "reason": "手工画像素的编辑器"
+    },
+    {
+      "repo": "PopostAI/popost",
+      "reason": "翻拍爆款视频的剪辑工具"
+    },
+    {
+      "repo": "schachmat/wego",
+      "reason": "终端天气查询"
+    },
+    {
+      "repo": "ringhyacinth/Star-Office-UI",
+      "reason": "AI 助手的像素办公室界面"
+    },
+    {
+      "repo": "rullerzhou-afk/clawd-on-desk",
+      "reason": "桌面宠物"
+    },
+    {
+      "repo": "0x0funky/agent-sprite-forge",
+      "reason": "靠提示词生成精灵图"
+    },
+    {
+      "repo": "Anil-matcha/AI-Youtube-Shorts-Generator",
+      "reason": "长视频切片工具"
+    },
+    {
+      "repo": "nateherkai/scroll-craft",
+      "reason": "做网站的技能"
+    },
+    {
+      "repo": "michidk/Unity-Script-Collection",
+      "reason": "Unity 脚本合集"
+    },
+    {
+      "repo": "JannisX11/blockbench",
+      "reason": "手工建模软件"
+    },
+    {
+      "repo": "zenstory-ai/drama-skills",
+      "reason": "短剧技能，靠生图生视频"
+    },
+    {
+      "repo": "jvalen/pixel-art-react",
+      "reason": "手工画像素的编辑器"
+    },
+    {
+      "repo": "srizzon/git-city",
+      "reason": "成品网站，GitHub 3D 城市"
+    },
+    {
+      "repo": "ConfettiFX/The-Forge",
+      "reason": "游戏渲染框架"
+    },
+    {
+      "repo": "shader-slang/slang",
+      "reason": "着色器编译器"
+    },
+    {
+      "repo": "crosire/reshade",
+      "reason": "给游戏注入后期的工具"
+    },
+    {
+      "repo": "gpuweb/gpuweb",
+      "reason": "WebGPU 标准文档"
+    },
+    {
+      "repo": "cwuom/NeriPlayer",
+      "reason": "音乐播放器"
+    },
+    {
+      "repo": "begeekmyfriend/yasea",
+      "reason": "直播推流客户端"
+    },
+    {
+      "repo": "crafter-station/petdex",
+      "reason": "桌面宠物"
+    },
+    {
+      "repo": "UnityCommunity/UnityLibrary",
+      "reason": "Unity 脚本合集"
+    },
+    {
+      "repo": "IrisShaders/Iris",
+      "reason": "Minecraft 模组"
+    },
+    {
+      "repo": "0xsline/OpenChatCut",
+      "reason": "视频剪辑软件"
+    },
+    {
+      "repo": "Hugo-Dz/spritefusion-pixel-snapper",
+      "reason": "像素对齐清理工具"
+    },
+    {
+      "repo": "UnderleveledBuilder/awesome-short-drama-skills",
+      "reason": "短剧技能清单"
+    },
+    {
+      "repo": "KhronosGroup/glslang",
+      "reason": "着色器编译器"
+    },
+    {
+      "repo": "Rust-GPU/rust-gpu",
+      "reason": "Rust 着色器工具链"
+    },
+    {
+      "repo": "indexable-inc/blaze",
+      "reason": "Rust 构建加速"
+    },
+    {
+      "repo": "ChartGPU/ChartGPU",
+      "reason": "图表库，动画少"
+    },
+    {
+      "repo": "jogboms/flutter_spinkit",
+      "reason": "加载指示器组件"
+    },
+    {
+      "repo": "digitalsamba/agent-video-toolkit",
+      "reason": "用生成模型出视频片段"
+    },
+    {
+      "repo": "qxresearch/qxresearch-event-1",
+      "reason": "Python 练手脚本"
+    },
+    {
+      "repo": "chaosprint/glicol",
+      "reason": "只写音乐，没有画面"
+    },
+    {
+      "repo": "scottlawsonbc/audio-reactive-led-strip",
+      "reason": "LED 灯带硬件"
+    },
+    {
+      "repo": "coronalabs/corona",
+      "reason": "游戏引擎"
+    },
+    {
+      "repo": "fengyiqicoder/awesome-fable-5.2",
+      "reason": "作品或作者清单，建议放相关合集"
+    },
+    {
+      "repo": "CrossGL/crosstl",
+      "reason": "着色器转译器"
+    },
+    {
+      "repo": "larymak/Python-project-Scripts",
+      "reason": "Python 练手脚本"
+    },
+    {
+      "repo": "sepandhaghighi/art",
+      "reason": "终端大字，静态"
+    },
+    {
+      "repo": "javierbyte/img2css",
+      "reason": "图片转 CSS，静态"
+    },
+    {
+      "repo": "ffroliva/gflow-cli",
+      "reason": "调用 Veo 和 Nano Banana"
+    },
+    {
+      "repo": "HUANGCHIHHUNGLeo/claude-real-video",
+      "reason": "让 AI 看视频，不出画面"
+    },
+    {
+      "repo": "andyhuo520/digital-human-koubo",
+      "reason": "数字人，调用生成模型"
+    },
+    {
+      "repo": "Stability-AI/stability-sdk",
+      "reason": "Stable Diffusion 接口"
+    },
+    {
+      "repo": "awawa-dev/HyperHDR",
+      "reason": "电视背光灯软件"
+    },
+    {
+      "repo": "AcademySoftwareFoundation/OpenShadingLanguage",
+      "reason": "离线渲染器的着色语言"
+    },
+    {
+      "repo": "spite/THREE.MeshLine",
+      "reason": "three.js 已自带粗线"
+    },
+    {
+      "repo": "Achno/gowall",
+      "reason": "壁纸换色工具"
+    },
+    {
+      "repo": "latentcat/latentbox",
+      "reason": "资源网站"
+    },
+    {
+      "repo": "trykimu/videoeditor",
+      "reason": "视频剪辑软件"
+    },
+    {
+      "repo": "RuntimeCompiledCPlusPlus/RuntimeCompiledCPlusPlus",
+      "reason": "C++ 热更新"
+    },
+    {
+      "repo": "bklit/bklit-ui",
+      "reason": "图表库，动画少"
+    },
+    {
+      "repo": "google/shaderc",
+      "reason": "着色器编译器"
+    },
+    {
+      "repo": "Ebony-Vinyl/EAC-design-world",
+      "reason": "绑定特定平台的工作台"
+    },
+    {
+      "repo": "CytopiaTeam/Cytopia",
+      "reason": "游戏"
+    },
+    {
+      "repo": "LedFx/LedFx",
+      "reason": "LED 灯带硬件"
+    },
+    {
+      "repo": "androoAGI/starnet",
+      "reason": "AI 助手的像素办公室界面"
+    },
+    {
+      "repo": "szczyglis-dev/py-gpt",
+      "reason": "AI 聊天系统"
+    },
+    {
+      "repo": "juliobsz/skills",
+      "reason": "做网站的技能"
+    },
+    {
+      "repo": "przemyslawzaworski/Unity3D-CG-programming",
+      "reason": "Unity 着色器目录，同类已有"
+    },
+    {
+      "repo": "dyphire/mpv-config",
+      "reason": "播放器配置"
+    },
+    {
+      "repo": "WASasquatch/was-node-suite-comfyui",
+      "reason": "ComfyUI 节点"
+    },
+    {
+      "repo": "dominikwilkowski/cfonts",
+      "reason": "终端大字，静态"
+    },
+    {
+      "repo": "fishfolk/jumpy",
+      "reason": "游戏"
+    },
+    {
+      "repo": "csdjk/LearnUnityShader",
+      "reason": "学习笔记，和入门精要源码重复"
+    },
+    {
+      "repo": "openvideodev/react-video-editor",
+      "reason": "视频剪辑软件"
+    },
+    {
+      "repo": "jau123/MeiGen-AI-Design-MCP",
+      "reason": "调用生成模型出图出片"
+    },
+    {
+      "repo": "tuanchauict/MonoSketch",
+      "reason": "画字符图的编辑器"
+    },
+    {
+      "repo": "fungos/cr",
+      "reason": "C++ 热更新"
+    },
+    {
+      "repo": "aras-p/glsl-optimizer",
+      "reason": "着色器优化器"
+    },
+    {
+      "repo": "giventofly/pixelit",
+      "reason": "图片转像素画，静态"
+    },
+    {
+      "repo": "microsoft/DirectXTK12",
+      "reason": "DirectX 工具库"
+    },
+    {
+      "repo": "TeamHypersomnia/Hypersomnia",
+      "reason": "游戏"
+    },
+    {
+      "repo": "TubeLabHQ/youtube-research-skills",
+      "reason": "YouTube 调研技能"
+    },
+    {
+      "repo": "naomiaro/waveform-playlist",
+      "reason": "音轨编辑器"
+    },
+    {
+      "repo": "taisei-project/taisei",
+      "reason": "游戏"
+    },
+    {
+      "repo": "CyberAgentGameEntertainment/NovaShader",
+      "reason": "Unity 特效材质，同类已有"
+    },
+    {
+      "repo": "YGYOOO/WorldX",
+      "reason": "AI 世界模拟"
+    },
+    {
+      "repo": "IonicaBizau/image-to-ascii",
+      "reason": "图片转字符，静态"
+    },
+    {
+      "repo": "jordanrendric/claude-video-vision",
+      "reason": "让 AI 看视频，不出画面"
+    },
+    {
+      "repo": "xero/figlet-fonts",
+      "reason": "字体合集或字体工具"
+    },
+    {
+      "repo": "imxv/Pretty-mermaid-skills",
+      "reason": "Mermaid 静态图"
+    },
+    {
+      "repo": "shinshin86/oh-my-logo",
+      "reason": "终端大字，静态"
+    },
+    {
+      "repo": "pireel/pireel",
+      "reason": "视频剪辑软件"
+    },
+    {
+      "repo": "pwaller/pyfiglet",
+      "reason": "终端大字，静态"
+    },
+    {
+      "repo": "xhunmon/VABlog",
+      "reason": "音视频资料汇总"
+    },
+    {
+      "repo": "robhagemans/hoard-of-bitfonts",
+      "reason": "字体合集或字体工具"
+    },
+    {
+      "repo": "kurbaitaev/ghost-editor",
+      "reason": "口播剪辑，同类已多"
+    },
+    {
+      "repo": "cayden970207/nb3-pixel-character-craft",
+      "reason": "精灵由 Nano Banana 生成"
+    },
+    {
+      "repo": "pthom/imgui_bundle",
+      "reason": "界面工具库"
+    },
+    {
+      "repo": "poetaman/arttime",
+      "reason": "终端时钟，字符画是静态的"
+    },
+    {
+      "repo": "zhouxiyu1997/friendmaker",
+      "reason": "给 Switch 自动画像素画"
+    },
+    {
+      "repo": "alexeyw/lot-map",
+      "reason": "AI 助手运行状态面板"
+    },
+    {
+      "repo": "zhenbai123/GPT-code-video-skills",
+      "reason": "技能合集，不是工具"
+    },
+    {
+      "repo": "yysskk/SwipeMenuViewController",
+      "reason": "iOS 分页组件"
+    },
+    {
+      "repo": "dmrschmidt/DSWaveformImage",
+      "reason": "波形控件"
+    },
+    {
+      "repo": "af-desktop/AF-Media-Bar",
+      "reason": "Windows 媒体控制栏"
+    },
+    {
+      "repo": "baku89/glisp",
+      "reason": "矢量绘图，没有时间轴和导出"
+    },
+    {
+      "repo": "fourzkw/dsh-drawai",
+      "reason": "绑定特定平台的工作台"
+    },
+    {
+      "repo": "aaronjanse/asciidots",
+      "reason": "字符画编程语言"
+    },
+    {
+      "repo": "athemeroy/awesome-claude-5-5-videos",
+      "reason": "已在相关合集里"
+    },
+    {
+      "repo": "1j01/textual-paint",
+      "reason": "终端画图程序"
+    },
+    {
+      "repo": "AxiomeCG/awesome-threejs",
+      "reason": "资源清单"
+    },
+    {
+      "repo": "ligurio/awesome-ttygames",
+      "reason": "游戏清单"
+    },
+    {
+      "repo": "blendi-remade/dioramas",
+      "reason": "网站素材由生成模型制作"
+    },
+    {
+      "repo": "DominikScholz/walzer",
+      "reason": "只写音乐，没有画面"
+    },
+    {
+      "repo": "petergyang/video-explainer",
+      "reason": "同类已多，可选 Blender"
+    },
+    {
+      "repo": "htkhiem/euphonica",
+      "reason": "音乐播放器"
+    },
+    {
+      "repo": "ColinGPT9/clips-studio",
+      "reason": "长视频切片工具"
+    },
+    {
+      "repo": "esimov/diagram",
+      "reason": "字符图转手绘图，静态"
+    },
+    {
+      "repo": "bernie-g/geckolib",
+      "reason": "Minecraft 模组动画库"
+    },
+    {
+      "repo": "sirioberati/ai-filmmaking-camera-control-seedance-2-5",
+      "reason": "画面由 Seedance 生成"
+    },
+    {
+      "repo": "rvion/CushyStudio",
+      "reason": "AI 生图平台"
+    },
+    {
+      "repo": "dylantarre/animation-principles",
+      "reason": "动画原则文字，同类已收"
+    },
+    {
+      "repo": "mohyware/clip-js",
+      "reason": "视频剪辑软件"
+    },
+    {
+      "repo": "guanmo-ai/awesome-ai-motion",
+      "reason": "作品或作者清单，建议放相关合集"
+    },
+    {
+      "repo": "addsumtech/slides_maker",
+      "reason": "做 PPT 的"
+    },
+    {
+      "repo": "raveberry/raveberry",
+      "reason": "多人点歌"
+    },
+    {
+      "repo": "louisedesadeleer/clipify",
+      "reason": "长视频切片工具"
+    },
+    {
+      "repo": "Orkas-AI/Orkas-VideoStudio",
+      "reason": "缺的镜头用视频模型生成"
+    },
+    {
+      "repo": "arla6ka/design.how",
+      "reason": "设计系统技能"
+    },
+    {
+      "repo": "gnovotny/nothing-to-watch",
+      "reason": "成品网站，电影海报墙"
+    },
+    {
+      "repo": "FelippeChemello/podcast-maker",
+      "reason": "README 写明不再维护"
+    },
+    {
+      "repo": "DhafinFawwaz/Unity-AnimationUI",
+      "reason": "Unity 界面补间工具"
+    },
+    {
+      "repo": "maxcurzi/tplay",
+      "reason": "终端播放器"
+    },
+    {
+      "repo": "mrusme/neonmodem",
+      "reason": "终端论坛"
+    },
+    {
+      "repo": "Nehanth/pooled",
+      "reason": "浏览器跑大模型"
+    },
+    {
+      "repo": "ascii-boxes/boxes",
+      "reason": "字符边框工具"
+    },
+    {
+      "repo": "v8hid/infinite-zoom-automatic1111-webui",
+      "reason": "SD webui 扩展"
+    },
+    {
+      "repo": "Jaycheng1103/chatgpt-video-editing-skills",
+      "reason": "剪辑环境安装说明"
+    },
+    {
+      "repo": "J-Rios/TLG_JoinCaptchaBot",
+      "reason": "Telegram 验证机器人"
+    },
+    {
+      "repo": "gabe565/ascii-movie",
+      "reason": "只能放星战字符片"
+    },
+    {
+      "repo": "YeJe-cpu/SeeCut",
+      "reason": "口播剪辑，同类已多"
+    },
+    {
+      "repo": "berkantay/gpucanvas",
+      "reason": "无限画布界面库"
+    },
+    {
+      "repo": "xixihhhh/hotclip",
+      "reason": "长视频切片工具"
+    },
+    {
+      "repo": "sakuraoxo-clio/weiyu-vibevideo-skills",
+      "reason": "口播剪辑，禁止商用"
+    },
+    {
+      "repo": "AnkleBreaker-Studio/unity-mcp-server",
+      "reason": "Unity MCP"
+    },
+    {
+      "repo": "ManimCommunity/awesome-manim",
+      "reason": "作品或作者清单，建议放相关合集"
+    },
+    {
+      "repo": "quodsoler/unreal-engine-skills",
+      "reason": "虚幻引擎技能"
+    },
+    {
+      "repo": "kevinbadi/blender-skills",
+      "reason": "靠 Blender 出画面"
+    },
+    {
+      "repo": "FableFlightTeam/FableFlight",
+      "reason": "游戏"
+    },
+    {
+      "repo": "CK42BB/vox-explainer-skill",
+      "reason": "画面靠生图模型生成"
+    },
+    {
+      "repo": "ddovod/jet-live",
+      "reason": "C++ 热更新"
+    },
+    {
+      "repo": "SyphoDev-yt/roblox-ai-skills",
+      "reason": "Roblox 技能"
+    },
+    {
+      "repo": "luisbocanegra/plasma-audio-visualizer",
+      "reason": "和 CAVA 重复"
+    },
+    {
+      "repo": "AustinZ21/cinematic-skills",
+      "reason": "从静帧到影片的生成流程"
+    },
+    {
+      "repo": "alnitak/flutter_soloud",
+      "reason": "音频插件"
+    },
+    {
+      "repo": "UstymUkhman/vite-plugin-glsl",
+      "reason": "着色器导入插件"
+    },
+    {
+      "repo": "gmidave/ai-motion-studio",
+      "reason": "工具打包安装脚本"
+    },
+    {
+      "repo": "mromidev/claude-blender-skills",
+      "reason": "靠 Blender 出画面"
+    },
+    {
+      "repo": "redcamel/RedGPU",
+      "reason": "WebGPU 引擎，同类已多"
+    },
+    {
+      "repo": "High-old-link/clip-studio-tabmate",
+      "reason": "数位板快捷键"
+    },
+    {
+      "repo": "mifsopo1/MifBlender",
+      "reason": "靠 Blender 出画面"
+    },
+    {
+      "repo": "huozhi/devjar",
+      "reason": "React 在线预览"
+    },
+    {
+      "repo": "quiet-debug-south/videoscribe-pro",
+      "reason": "推广安装包，疑似刷星"
+    },
+    {
+      "repo": "brendan-duncan/webgpu_inspector",
+      "reason": "WebGPU 调试器"
+    },
+    {
+      "repo": "tmhglnd/mercury",
+      "reason": "只写音乐，没有画面"
+    },
+    {
+      "repo": "zhuyansen/awesome-opus-5.5-video",
+      "reason": "已在相关合集里"
+    },
+    {
+      "repo": "frankxai/awesome-motion-design-agent-skills",
+      "reason": "已在相关合集里"
+    },
+    {
+      "repo": "FavioVazquez/showtime",
+      "reason": "同类已多"
+    },
+    {
+      "repo": "webgpu-tools/wesl-spec",
+      "reason": "着色语言规范"
+    },
+    {
+      "repo": "mattypark/Motion-graphics-skill",
+      "reason": "安装命令指向别人仓库，疑似搬运"
+    },
+    {
+      "repo": "Stink-O/orbital-laser",
+      "reason": "Minecraft 模组"
+    },
+    {
+      "repo": "pjagielski/punkt",
+      "reason": "只写音乐，没有画面"
+    },
+    {
+      "repo": "syydaniel/awesome-code-animation",
+      "reason": "就是本仓库"
+    },
+    {
+      "repo": "KyaniteLabs/kinocut",
+      "reason": "剪辑工具，已收同类"
+    },
+    {
+      "repo": "noriah/catnip",
+      "reason": "和 CAVA 重复"
+    },
+    {
+      "repo": "lupine-dev/bitlisten",
+      "reason": "成品网站，比特币交易"
+    },
+    {
+      "repo": "brendan-duncan/wgsl_reflect",
+      "reason": "着色器解析库"
+    },
+    {
+      "repo": "donkirkby/live-py-plugin",
+      "reason": "编辑器插件"
+    },
+    {
+      "repo": "LottieFiles/dotlottie-rs",
+      "reason": "底层库，网页版已收"
+    },
+    {
+      "repo": "azratul/live-share.nvim",
+      "reason": "多人编辑插件"
+    },
+    {
+      "repo": "OrangeOrcaDraws/gemini-chan-antigravity-pet",
+      "reason": "桌面宠物"
+    },
+    {
+      "repo": "EYamanS/texel-studio",
+      "reason": "先用模型生成参考图"
+    },
+    {
+      "repo": "xemantic/shader-web-background",
+      "reason": "和 glslCanvas 等重复"
+    },
+    {
+      "repo": "umutxyp/Personal-Website",
+      "reason": "个人网站"
+    },
+    {
+      "repo": "egeozin/open-scenes",
+      "reason": "用到 Blender 和生成素材"
+    },
+    {
+      "repo": "CX-ArtLab/BoopFace",
+      "reason": "机器人头像组件"
+    },
+    {
+      "repo": "Akxan/ppt-agent-skill",
+      "reason": "做 PPT 的"
+    },
+    {
+      "repo": "lurkar/just-add-z",
+      "reason": "3D 模型由 AI 生成"
+    },
+    {
+      "repo": "MONZikWasTaken/Framegen",
+      "reason": "视频插帧"
+    },
+    {
+      "repo": "AudioKit/Waveform",
+      "reason": "波形控件"
+    },
+    {
+      "repo": "proyecto26/animatable-component",
+      "reason": "网页动画组件，同类已多"
+    },
+    {
+      "repo": "rust-adventure/bevy-examples",
+      "reason": "Bevy 小示例"
+    },
+    {
+      "repo": "opusvideo/awesome-claude-video",
+      "reason": "已在相关合集里"
+    },
+    {
+      "repo": "jasonc00person/claude-copy-style",
+      "reason": "仿剪辑风格，和 reelmimic 重复"
+    },
+    {
+      "repo": "erduo1998-cell/erduo-broll-loop-engineering",
+      "reason": "作者已停止维护"
+    },
+    {
+      "repo": "Jackywxsz/motioncool",
+      "reason": "多数画风要付费"
+    },
+    {
+      "repo": "199-biotechnologies/motion-dev-animations-skill",
+      "reason": "网页动画技能，同类已收"
+    },
+    {
+      "repo": "httpsworldview/openmeters",
+      "reason": "音频表"
+    },
+    {
+      "repo": "RylanBot/melody-canvas",
+      "reason": "和 Astrofox 重复"
+    },
+    {
+      "repo": "openclaw-easy/ViralMint",
+      "reason": "长视频切片工具"
+    },
+    {
+      "repo": "mrpaidsocial/mrpaidsocial-video-editor-agent",
+      "reason": "口播剪辑，同类已多"
+    },
+    {
+      "repo": "PrajwalVandana/maestro-cli",
+      "reason": "终端音乐播放器"
+    },
+    {
+      "repo": "TheWisker/Cavasik",
+      "reason": "和 CAVA 重复"
+    },
+    {
+      "repo": "yuyou-dev/OpenHome3D",
+      "reason": "家装设计工具"
+    },
+    {
+      "repo": "kaltwrk/spektral",
+      "reason": "和 vgpu、TypeGPU 重复"
+    },
+    {
+      "repo": "ItsssssJack/claude-video-2",
+      "reason": "同类已多，可选 AI 片段"
+    },
+    {
+      "repo": "cobanov/awesome-diffusion",
+      "reason": "资源清单"
+    },
+    {
+      "repo": "YZarytskyi/react-voice-visualizer",
+      "reason": "波形控件"
+    },
+    {
+      "repo": "yuri-xyz/chroma",
+      "reason": "和 cava、scope-tui 类似"
+    },
+    {
+      "repo": "TinoGuo/loading_indicator",
+      "reason": "加载指示器组件"
+    },
+    {
+      "repo": "csthink/dashmotion",
+      "reason": "流程图动画，同类已有"
+    },
+    {
+      "repo": "teoxoy/encase",
+      "reason": "着色器内存布局库"
+    },
+    {
+      "repo": "LeaddeOpenLab/awesome-opus-5-5-video-prompts",
+      "reason": "提示词清单"
+    },
+    {
+      "repo": "cayden970207/pixel-barista",
+      "reason": "案例或资料清单"
+    },
+    {
+      "repo": "rainbowyuyu/manim_extend_rainbow",
+      "reason": "个人 Manim 组件集"
+    },
+    {
+      "repo": "Anil-matcha/zack-d-films-ai-video-generator",
+      "reason": "画面由 Veo 生成"
+    },
+    {
+      "repo": "tzfm/rustel",
+      "reason": "只写音乐，没有画面"
+    },
+    {
+      "repo": "ShiiRochi/wavesurfer-react",
+      "reason": "wavesurfer 已收"
+    },
+    {
+      "repo": "KRYPT-123/kiro-motion-studio",
+      "reason": "个人作品源码，路径写死"
+    },
+    {
+      "repo": "Shaitrish/37studio",
+      "reason": "社媒运营工具"
+    },
+    {
+      "repo": "kunkundi/minirtc",
+      "reason": "音视频传输引擎"
+    },
+    {
+      "repo": "Shouzhuo03/Shouzhuo-SFX-skill",
+      "reason": "只配音效，不出画面"
+    },
+    {
+      "repo": "Soulrant/supoclip-opus-studio",
+      "reason": "短视频切片流程"
+    },
+    {
+      "repo": "xianyu110/awesome-claude-opus-5.5",
+      "reason": "案例或资料清单"
+    },
+    {
+      "repo": "TripoGrowthLab/awesome-opus-5-5-prompts",
+      "reason": "提示词清单"
+    },
+    {
+      "repo": "chuspeeism/awesome-opus-5-5-videos",
+      "reason": "案例或资料清单"
+    },
+    {
+      "repo": "Kevin-730325/Opus5.5-Promo-skill",
+      "reason": "靠生图和图生视频"
+    },
+    {
+      "repo": "iart-ai/javascript-animation-skills",
+      "reason": "作者的 motion-skills 已收"
+    },
+    {
+      "repo": "imMamdouhaboammar/motion-graphics-skills",
+      "reason": "同类已多，含 Blender"
+    },
+    {
+      "repo": "HiAPIAI/awesome-opus-5-5-video-styles",
+      "reason": "提示词清单"
+    },
+    {
+      "repo": "fralapo/clippyme",
+      "reason": "长视频切片工具"
+    },
+    {
+      "repo": "GrepCut/OpenClipper",
+      "reason": "长视频切片工具"
+    },
+    {
+      "repo": "deenukhan/stick-figure-shorts",
+      "reason": "火柴人技能已有"
+    },
+    {
+      "repo": "nosqlnull/SparkAi-ChatGPT-AiWeb",
+      "reason": "AI 聊天系统"
+    },
+    {
+      "repo": "zerakii12/awesome-ai-creative-skills",
+      "reason": "案例或资料清单"
+    },
+    {
+      "repo": "zeroa234/game-asset-aesthetic-test",
+      "reason": "像素动画来自视频模型"
+    },
+    {
+      "repo": "nosqlnull/ChatGPT-SparkAi",
+      "reason": "AI 聊天系统"
+    },
+    {
+      "repo": "WhiteTowerAI/cut-as-code",
+      "reason": "剪辑技能，同类已多"
+    },
+    {
+      "repo": "Anil-matcha/ai-clipping-comfyui",
+      "reason": "长视频切片工具"
+    },
+    {
+      "repo": "deenukhan/story-animator",
+      "reason": "同类已多"
+    },
+    {
+      "repo": "haiy/opus55-video-guide-zh",
+      "reason": "教程导航"
+    },
+    {
+      "repo": "soler-yang/webcodecs-audio-visualizer-starter",
+      "reason": "只有导出工具，没有可视化画面"
+    },
+    {
+      "repo": "shinyobjectz/raea",
+      "reason": "许可限制用途，不算开源"
+    },
+    {
+      "repo": "GordenSun/marble-drop-mv",
+      "reason": "自带贴图由生图模型批量出，默认就用"
+    },
+    {
+      "repo": "doorlessai/explainer-video",
+      "reason": "仿知名频道，给付费产品引流"
+    },
+    {
+      "repo": "wish-motion/skills",
+      "reason": "同仓库的技能要用 AI 视频和 Blender"
+    },
+    {
+      "repo": "givemotion/givemotion",
+      "reason": "和 HyperFrames、Remotion 重合"
+    },
+    {
+      "repo": "Sportinger/MasterSelects",
+      "reason": "剪辑合成工具，同类已收"
+    },
+    {
+      "repo": "lumtekvn/lumreels",
+      "reason": "带推广链接，安装脚本被杀毒软件报"
+    },
+    {
+      "repo": "kiselas/every-frame-is-code",
+      "reason": "同类知识包已收不少"
+    },
+    {
+      "repo": "FrostNovaOrg/world-execute-web",
+      "reason": "同一首歌的 MV 已收一个"
     }
   ]
 }

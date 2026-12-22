@@ -6,7 +6,7 @@
 
 > Physically correct light bounces, with soft shadows, caustics and depth of field
 
-4 active projects · [Filter this style on the web version](https://syydaniel.github.io/awesome-code-animation/?lang=en&style=raytrace#table-sec) · Close to: [3D](3d.en.md), [Shaders & Psychedelic](shader.en.md)
+7 active projects · [Filter this style on the web version](https://syydaniel.github.io/awesome-code-animation/?lang=en&style=raytrace#table-sec) · Close to: [3D](3d.en.md), [Motion Graphics](mg.en.md), [Shaders & Psychedelic](shader.en.md)
 
 ## Core: start with these
 
@@ -16,6 +16,19 @@
 | **[Mitsuba 3](https://github.com/mitsuba-renderer/mitsuba3)** | Research-grade physically based renderer. Build scenes and render frame-by-frame animation with Python scripts.<br><sub>Good for: Realistic rendering · Also in: [3D](../styles/3d.en.md)</sub> | C++ / Python<br><sub>See repo</sub> | 3.1k | 2026‑12 |
 | **[mutracer](https://github.com/pissang/mutracer)** | WebGPU physically based path tracer, written by one of the ECharts authors.<br><sub>Good for: Realistic rendering · Also in: [3D](../styles/3d.en.md)</sub> | TypeScript / WebGPU<br><sub>MIT</sub> | 272 | 2026‑12 |
 | **[retrace.gl](https://github.com/stasilo/retrace.gl)** | Define signed distance field CSG shapes in code, ray trace them, and export the result.<br><sub>Good for: Ray-traced 3D · Also in: [Shaders & Psychedelic](../styles/shader.en.md), [3D](../styles/3d.en.md)</sub> | JavaScript<br><sub>GPL-3.0</sub> | 197 | 2026‑10 |
+
+## Other active tools · 1
+
+| Project | What it does | Written in, license | Stars | Updated |
+| --- | --- | --- | ---: | --- |
+| **[CPU Path Tracing Course](https://github.com/HeaoYe/CPUPathTracing)** | Code for a Bilibili course: write a realistic renderer from scratch, lecture by lecture, up to metal, glass, environment lighting and spectral rendering.<br><sub>Good for: Chinese tutorials</sub><br><sub>⚠️ It renders single still frames.</sub> | C++<br><sub>MIT</sub> | 68 | 2026‑08 |
+
+## Skills and films where AI writes the code · 2
+
+| Project | What it does | Written in, license | Stars | Updated |
+| --- | --- | --- | ---: | --- |
+| **[vork](https://github.com/voyager-so/vork)** | The agent writes the scene and your own GPU renders it: ray-traced glass and metal, water, fire and smoke, plus titles and charts.<br><sub>Good for: 3D shorts · VFX · Also in: [3D](../styles/3d.en.md), [Motion Graphics](../styles/mg.en.md)</sub><br><sub>⚠️ Needs an Apple Silicon Mac or a recent NVIDIA / AMD GPU. Paid cloud rendering is optional.</sub> | Rust<br><sub>MIT OR Apache-2.0</sub> | 2.8k | 2026‑12 |
+| **[Robot Vacuum POV](https://github.com/moritzkremb/robovac-pov)** | A 53-second short from a robot vacuum's point of view that looks filmed. Room, rug, sunlight and camera shake are all computed in code; renderer source and prompt included.<br><sub>Good for: Realistic short film · Also in: [3D](../styles/3d.en.md)</sub><br><sub>⚠️ Renders only on Apple silicon Macs (about an hour on the author's M5). No license in the repo.</sub> | C++ / Metal<br><sub>See repo</sub> | 45 | 2026‑11 |
 
 <sub>"See repo" means GitHub couldn't detect the license, so check the repository before commercial use.</sub>
 

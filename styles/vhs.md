@@ -6,7 +6,7 @@
 
 > 录像带色渗、信号抖动、扫描线和老电视质感
 
-11 个在更新的项目 · [在网页版里筛选这种画风](https://syydaniel.github.io/awesome-code-animation/?lang=zh&style=vhs#table-sec) · 相近的画风：[像素 · 复古](pixel.md)、[着色器 · 迷幻光影](shader.md)、[故障 · 后期特效](glitch.md)
+12 个在更新的项目 · [在网页版里筛选这种画风](https://syydaniel.github.io/awesome-code-animation/?lang=zh&style=vhs#table-sec) · 相近的画风：[像素 · 复古](pixel.md)、[着色器 · 迷幻光影](shader.md)、[故障 · 后期特效](glitch.md)
 
 ## 核心：先用这几个
 
@@ -17,7 +17,7 @@
 | **[WebGL CRT Shader](https://github.com/gingerbeardman/webgl-crt-shader)** | 可调参数的网页 CRT 着色器：扫描线、屏幕弯曲、荧光残影。<br><sub>适合：CRT 后期 · 也在：[着色器 · 迷幻光影](../styles/shader.md)</sub> | WebGL<br><sub>MIT</sub> | 186 | 2026‑01 |
 | **[ShaderGlass](https://github.com/mausimus/ShaderGlass)** | 在 Windows 桌面上叠加 CRT、像素等复古着色器，录屏就能得到复古画面。<br><sub>适合：复古后期 · 也在：[像素 · 复古](../styles/pixel.md)、[故障 · 后期特效](../styles/glitch.md)</sub> | C++（Windows）<br><sub>GPL-3.0</sub> | 4.5k | 2026‑12 |
 
-## 其他在更新的工具 · 7
+## 其他在更新的工具 · 8
 
 | 项目 | 能做什么 | 写法和许可证 | 星数 | 更新 |
 | --- | --- | --- | ---: | --- |
@@ -27,6 +27,7 @@
 | **[GodotRetro](https://github.com/ahopness/GodotRetro)** | Godot 的复古后期效果包：CRT、VHS、抖动、像素化。<br><sub>适合：复古后期 · 也在：[着色器 · 迷幻光影](../styles/shader.md)、[像素 · 复古](../styles/pixel.md)</sub> | Godot Shader<br><sub>见仓库</sub> | 831 | 2026‑07 |
 | **[Retro Crisis 着色器](https://github.com/RetroCrisis/Retro-Crisis-GDV-NTSC)** | RetroArch 的 CRT 着色器预设合集，基于 Guest Advanced NTSC，复刻各种老电视的画面。<br><sub>适合：CRT 后期 · 也在：[像素 · 复古](../styles/pixel.md)、[着色器 · 迷幻光影](../styles/shader.md)</sub> | Slang Shader<br><sub>GPL-3.0</sub> | 487 | 2026‑09 |
 | **[NTSCplayer](https://github.com/ferropop/NTSCplayer)** | 播放视频时实时加上 NTSC / VHS 质感的媒体播放器。<br><sub>适合：复古播放器</sub> | C++<br><sub>见仓库</sub> | 145 | 2026‑10 |
+| **[Ditherer](https://github.com/gyng/ditherer)** | 网页里的滤镜台：抖动、限色、故障、VHS、印刷质感随意叠加，参数能跟着音乐动，可导出 GIF 和视频。<br><sub>适合：图片视频滤镜 · VJ · 也在：[抖动 · 1-bit](../styles/dither.md)、[故障 · 后期特效](../styles/glitch.md)</sub> | TypeScript（WebGL2 / WASM）<br><sub>MIT</sub> | 102 | 2026‑10 |
 | **[VhsFx](https://github.com/NullTale/VhsFx)** | Unity URP 的 VHS 后期效果。<br><sub>适合：VHS 后期 · 也在：[故障 · 后期特效](../styles/glitch.md)</sub> | Unity<br><sub>见仓库</sub> | 90 | 2026‑03 |
 
 <sub>许可证写「见仓库」的，是 GitHub 没能自动识别，商用前请到仓库里核对原文。</sub>

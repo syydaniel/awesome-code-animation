@@ -6,7 +6,7 @@
 
 > 现场写代码出画面，视频合成器质感
 
-15 个在更新的项目 · [在网页版里筛选这种画风](https://syydaniel.github.io/awesome-code-animation/?lang=zh&style=live#table-sec) · 相近的画风：[着色器 · 迷幻光影](shader.md)、[3D 渲染](3d.md)、[音乐可视化](audio.md)
+18 个在更新的项目 · [在网页版里筛选这种画风](https://syydaniel.github.io/awesome-code-animation/?lang=zh&style=live#table-sec) · 相近的画风：[着色器 · 迷幻光影](shader.md)、[3D 渲染](3d.md)、[音乐可视化](audio.md)
 
 ## 核心：先用这几个
 
@@ -18,7 +18,7 @@
 | **[ossia score](https://github.com/ossia/score)** | 多媒体时间线编排工具，可同步音频、视频、灯光和着色器。<br><sub>适合：演出 · 装置</sub> | C++（图形界面）<br><sub>见仓库</sub> | 2.1k | 2026‑12 |
 | **[GLSL Sandbox](https://github.com/mrdoob/glsl-sandbox)** | three.js 作者做的着色器编辑器和作品画廊，打开就能改代码看效果。<br><sub>适合：着色器画廊 · 也在：[着色器 · 迷幻光影](../styles/shader.md)</sub> | JavaScript<br><sub>MIT</sub> | 1.7k | 2026‑08 |
 
-## 其他在更新的工具 · 10
+## 其他在更新的工具 · 13
 
 | 项目 | 能做什么 | 写法和许可证 | 星数 | 更新 |
 | --- | --- | --- | ---: | --- |
@@ -28,8 +28,11 @@
 | **[Fabric](https://github.com/Fabric-Project/Fabric)** | 继承 Quartz Composer 思路的节点式创意编程工具，用 Metal 渲染 3D、图像特效和音频反应场景。<br><sub>适合：实时视觉 · 节点创作 · 也在：[3D 渲染](../styles/3d.md)、[着色器 · 迷幻光影](../styles/shader.md)</sub><br><sub>⚠️ 只支持 macOS 15 及以上。</sub> | Swift（Metal）<br><sub>BSD-3-Clause</sub> | 617 | 2026‑12 |
 | **[Mosaic](https://github.com/d3cod3/Mosaic)** | 基于 openFrameworks 的可视化连线创意编程平台，节点、代码、音频都能接。<br><sub>适合：节点式创意编程 · 也在：[生成艺术 · 几何](../styles/gen.md)</sub> | C++<br><sub>GPL-3.0</sub> | 521 | 2026‑11 |
 | **[modV](https://github.com/vcync/modV)** | 模块化的音乐可视化和 VJ 工具，用 JavaScript 和着色器写模块。<br><sub>适合：VJ · 音乐可视化 · 也在：[音乐可视化](../styles/audio.md)</sub> | JavaScript<br><sub>MIT</sub> | 498 | 2026‑02 |
+| **[Rocket（音画同步工具）](https://github.com/rocket/rocket)** | demo 圈常用的音画同步工具：在像 tracker 一样的表格里打关键帧，镜头、颜色和特效就跟着音乐走。<br><sub>适合：音画同步 · 也在：[Demoscene 演示场景](../styles/demoscene.md)</sub><br><sub>⚠️ 只管时间轴和参数，画面要自己写。</sub> | C++ / C / JavaScript<br><sub>Zlib</sub> | 395 | 2026‑11 |
 | **[Infinite](https://github.com/n1m21n/Infinite)** | 开源视听工作站：画面、音乐和代码连在同一张节点图上，GPU 合成、程序化 3D 和合成器可以互相调制。<br><sub>适合：视听现场 · MV · 也在：[音乐可视化](../styles/audio.md)、[3D 渲染](../styles/3d.md)</sub> | C++ / 节点连线<br><sub>见仓库</sub> | 369 | 2026‑12 |
 | **[RayTK](https://github.com/t3kt/raytk)** | TouchDesigner 的光线步进着色器工具包，用节点搭 SDF 场景。<br><sub>适合：光线步进 · 也在：[着色器 · 迷幻光影](../styles/shader.md)、[3D 渲染](../styles/3d.md)</sub><br><sub>⚠️ 需要 TouchDesigner（商业软件，有免费版）。</sub> | TouchDesigner<br><sub>见仓库</sub> | 362 | 2026‑02 |
+| **[LiveCodeLab](https://github.com/davidedc/livecodelab)** | 在网页里边打字边出 3D 画面和声音，敲个 box 就冒出方块，小孩也能玩。<br><sub>适合：现场演出 · 入门 · 也在：[3D 渲染](../styles/3d.md)</sub> | CoffeeScript<br><sub>MIT</sub> | 348 | 2026‑12 |
+| **[Toaster](https://github.com/StopBanning/toaster)** | 电脑放什么歌，它就边听边写成会亮的代码，后面配多米诺、星球这些跟着鼓点动的画面。<br><sub>适合：音乐可视化 · 现场 · 也在：[音乐可视化](../styles/audio.md)</sub><br><sub>⚠️ 地球和 backrooms 两个背景是下载的现成视频，其他场景由代码画。</sub> | JavaScript<br><sub>MIT</sub> | 339 | 2026‑12 |
 | **[Radiance](https://github.com/zbanks/radiance)** | 给 VJ 用的视频艺术软件：节拍检测、着色器效果链、GIF 和视频素材混合。<br><sub>适合：VJ · 也在：[着色器 · 迷幻光影](../styles/shader.md)、[音乐可视化](../styles/audio.md)</sub> | C++<br><sub>见仓库</sub> | 249 | 2026‑04 |
 | **[Patchies](https://github.com/heypoom/patchies)** | 网页里的创意编程连线工具：把 p5.js、Hydra、GLSL、three.js 等小程序像模块一样连起来，做声画联动。<br><sub>适合：现场编程 · 创意编程 · 也在：[生成艺术 · 几何](../styles/gen.md)</sub><br><sub>⚠️ AGPL-3.0 许可。</sub> | TypeScript / 网页<br><sub>AGPL-3.0</sub> | 218 | 2026‑11 |
 

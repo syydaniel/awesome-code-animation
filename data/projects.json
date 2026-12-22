@@ -2259,6 +2259,29 @@
     "added": "2026-11-04"
   },
   {
+    "repo": "xikhar/papercraft",
+    "name": "Papercraft",
+    "tags": [
+      "origami",
+      "3d"
+    ],
+    "agent": true,
+    "lang": "JavaScript（three.js）",
+    "lang_en": "JavaScript (three.js)",
+    "use": "短片 · 互动场景",
+    "use_en": "Shorts · Interactive scenes",
+    "desc": "让 AI 编程助手搭立体书风格的场景：纸片从地面沿折痕立起来，有纸边、软阴影和微距景深，能导出横屏竖屏视频。",
+    "desc_en": "Has your coding agent build pop-up-book scenes: paper pieces hinge up off the page, with cut edges, soft shadows and a macro lens. Exports landscape or vertical video.",
+    "note": "可以接图像、视频生成服务做素材，默认不用，纯代码就能出片。",
+    "note_en": "Can take assets from image or video generators, but that is optional; it works with code alone.",
+    "license": "MIT",
+    "stars": 5115,
+    "pushed_at": "2026-12-20",
+    "archived": false,
+    "gh_desc": "Agent skill to build games, interactive scenes, web pages and animations in a handcrafted pop-up papercraft style",
+    "added": "2026-12-22"
+  },
+  {
     "repo": "chanind/hanzi-writer",
     "name": "Hanzi Writer",
     "tags": [
@@ -2957,6 +2980,29 @@
     "added": "2026-11-04"
   },
   {
+    "repo": "sarpstar/cinecode",
+    "name": "cinecode",
+    "tags": [
+      "mg",
+      "3d",
+      "hand"
+    ],
+    "agent": true,
+    "lang": "Python / JavaScript",
+    "use": "短片 · 纪录片",
+    "use_en": "Short films · Documentaries",
+    "desc": "一句话做成代码短片：版画里的邮政火车、定格的海浪、波普高塔，也能做纪录片。",
+    "desc_en": "Turns one sentence into a film made in code: a linocut mail train, a frozen wave, a pop-art tower. It does documentaries too.",
+    "note": "纪录片会用公开档案里的照片和影像；只有你开口要，才会用你自己接的生图工具。README 主要是土耳其文，有中文版。",
+    "note_en": "Documentaries use photos and footage from open archives. It uses an image generator you connect only if you ask. The README is mainly in Turkish, with a Chinese version.",
+    "license": "MIT",
+    "stars": 3572,
+    "pushed_at": "2026-12-08",
+    "archived": false,
+    "gh_desc": "Films made with code. Short films, long YouTube videos, ads, explainers and music videos: an AI coding agent writes the script, builds every frame in code, designs the sound and hands you an MP4.",
+    "added": "2026-12-22"
+  },
+  {
     "repo": "helblazer811/ManimML",
     "name": "ManimML",
     "tags": [
@@ -3233,6 +3279,27 @@
     "added": "2026-11-04"
   },
   {
+    "repo": "Schneegans/Burn-My-Windows",
+    "name": "Burn My Windows",
+    "tags": [
+      "shader",
+      "glitch"
+    ],
+    "lang": "JavaScript / GLSL",
+    "use": "转场素材 · 桌面录屏",
+    "use_en": "Transition footage · Screen capture",
+    "desc": "关窗口时让它烧掉、碎成玻璃、化成绿色字符雨，三十来种效果，录屏能当转场。",
+    "desc_en": "Close a window and it burns, shatters like glass or dissolves into green code rain. About thirty effects, good to record as transitions.",
+    "note": "只支持 Linux 的 GNOME 和 KDE 桌面。",
+    "note_en": "Works only on the GNOME and KDE desktops on Linux.",
+    "license": "GPL-3.0",
+    "stars": 3125,
+    "pushed_at": "2026-11-22",
+    "archived": false,
+    "gh_desc": "🔥 Disintegrate your windows with style.",
+    "added": "2026-12-22"
+  },
+  {
     "repo": "pmndrs/postprocessing",
     "name": "postprocessing",
     "tags": [
@@ -3328,6 +3395,25 @@
     "archived": false,
     "gh_desc": "Procedural Noise Shader Routines compatible with WebGL",
     "added": "2026-11-04"
+  },
+  {
+    "repo": "danielwh2/ply2d",
+    "name": "ply2d",
+    "tags": [
+      "iso",
+      "pixel"
+    ],
+    "lang": "TypeScript",
+    "use": "像素小物件 · 网页",
+    "use_en": "Pixel props · Web",
+    "desc": "把 3D 模型或一叠切片变成能转的像素小车、小房子，普通网页画布就能画。",
+    "desc_en": "Turns 3D models or stacked slices into pixel cars and houses you can spin, drawn on a plain web canvas.",
+    "license": "MIT",
+    "stars": 3017,
+    "pushed_at": "2026-12-17",
+    "archived": false,
+    "gh_desc": "ply2d: zero-WebGL 2.5D pixel-art engine (6.9 KiB gzip), model importers, React components, engine adapters, and coding-agent skill.",
+    "added": "2026-12-22"
   },
   {
     "repo": "twostraws/Inferno",
@@ -3531,6 +3617,29 @@
     "added": "2026-11-03"
   },
   {
+    "repo": "voyager-so/vork",
+    "name": "vork",
+    "tags": [
+      "3d",
+      "raytrace",
+      "mg"
+    ],
+    "agent": true,
+    "lang": "Rust",
+    "use": "3D 短片 · 特效",
+    "use_en": "3D shorts · VFX",
+    "desc": "AI 写场景，本机显卡渲染成片：光线追踪的玻璃金属、水、火、烟，也能做字幕图表。",
+    "desc_en": "The agent writes the scene and your own GPU renders it: ray-traced glass and metal, water, fire and smoke, plus titles and charts.",
+    "note": "需要 Apple 芯片的 Mac，或较新的 NVIDIA / AMD 显卡；云端渲染要付费，可以不用。",
+    "note_en": "Needs an Apple Silicon Mac or a recent NVIDIA / AMD GPU. Paid cloud rendering is optional.",
+    "license": "MIT OR Apache-2.0",
+    "stars": 2779,
+    "pushed_at": "2026-12-22",
+    "archived": false,
+    "gh_desc": "3D, VFX and motion graphics engine for AI agents. Written in Rust on Vulkan and Metal to render fast on your GPU.",
+    "added": "2026-12-22"
+  },
+  {
     "repo": "da-luce/astroterm",
     "name": "astroterm",
     "tags": [
@@ -3685,6 +3794,25 @@
     "added": "2026-11-03"
   },
   {
+    "repo": "moderngl/moderngl",
+    "name": "ModernGL",
+    "tags": [
+      "shader",
+      "3d"
+    ],
+    "lang": "Python / C",
+    "use": "着色器渲染",
+    "use_en": "Shader rendering",
+    "desc": "在 Python 里跑 OpenGL 着色器，不开窗口也能渲染，适合把着色器画面一帧帧存下来。",
+    "desc_en": "Run OpenGL shaders from Python, with or without a window. Handy for saving shader visuals frame by frame.",
+    "license": "MIT",
+    "stars": 2375,
+    "pushed_at": "2026-12-09",
+    "archived": false,
+    "gh_desc": "Modern OpenGL binding for Python. No dependencies, headless rendering, compute shaders. Subset runs in the browser via Pyodide + WebGL2.",
+    "added": "2026-12-22"
+  },
+  {
     "repo": "Tejashmakwana/motionmaxxing",
     "name": "motionmaxxing",
     "tags": [
@@ -3804,6 +3932,25 @@
     "archived": false,
     "gh_desc": "A node.js-style module system for GLSL! :sparkles:",
     "added": "2026-11-04"
+  },
+  {
+    "repo": "gokayfem/glsl-studies",
+    "name": "GLSL Studies",
+    "tags": [
+      "shader",
+      "procgen"
+    ],
+    "lang": "GLSL",
+    "use": "着色器素材 · 学习",
+    "use_en": "Shader footage · Learning",
+    "desc": "一千段会动的着色器小品：地形、织物、毛发、齿轮都有，点开就能播，代码随便翻。",
+    "desc_en": "A thousand small animated shader studies covering terrain, fabric, fur, gears and more. Click one to play it and read its code.",
+    "license": "MIT",
+    "stars": 2292,
+    "pushed_at": "2026-12-14",
+    "archived": false,
+    "gh_desc": "1000 procedural graphics studies in GLSL ES 3.00 for WebGL2, from woven cloth and animal fur to glacial terrain and atmospheric optics. Each study includes shader source and a rendered preview.",
+    "added": "2026-12-22"
   },
   {
     "repo": "Remocn/remocn",
@@ -4008,6 +4155,28 @@
     "archived": false,
     "gh_desc": "Open-source AI video style cloning for 2D animation. Give it a reference video or YouTube link; Claude Code or Codex agents rebuild its pacing, shots and transitions as a new original animation.",
     "added": "2026-11-04"
+  },
+  {
+    "repo": "HeyChengC/vibe-knowledge-film",
+    "name": "vibe-knowledge-film",
+    "tags": [
+      "mg",
+      "type"
+    ],
+    "agent": true,
+    "lang": "JavaScript / Python",
+    "use": "知识短视频",
+    "use_en": "Knowledge shorts",
+    "desc": "做抖音上那种知识短片，两种画风：深色空间一路推进的「夜曲」，纸偶舞台式的「寓言」。",
+    "desc_en": "Makes the knowledge shorts popular on Douyin in two styles: Nocturne, a camera pushing through dark space, and Fable, a layered illustrated stage.",
+    "note": "stim_B 和 info_C 两段示例临摹了别人的短片，版权归原作者，不要直接发布。",
+    "note_en": "Two examples, stim_B and info_C, copy other people's shorts. Their creators hold the rights, so don't publish them.",
+    "license": "MIT",
+    "stars": 2088,
+    "pushed_at": "2026-12-02",
+    "archived": false,
+    "gh_desc": "抖音爆款Vibe知识大赏知识短片skill，深度拆解爆款视频，复刻画风，导演分镜表，自动配音效，一键出片",
+    "added": "2026-12-22"
   },
   {
     "repo": "knightcrawler25/GLSL-PathTracer",
@@ -4479,6 +4648,28 @@
     "added": "2026-11-04"
   },
   {
+    "repo": "BrokenSource/DepthFlow",
+    "name": "DepthFlow",
+    "tags": [
+      "shader",
+      "short",
+      "3d"
+    ],
+    "lang": "Python / GLSL",
+    "use": "照片动效 · 循环背景",
+    "use_en": "Photo motion · Looping backgrounds",
+    "desc": "把一张照片变成有前后层次、镜头会晃动的视频，可以首尾循环。",
+    "desc_en": "Turns one photo into a video with real depth and a drifting camera. It can loop.",
+    "note": "会用深度估计模型算远近，画面由着色器渲染，不生成新图。",
+    "note_en": "Uses a depth-estimation model to work out distance. A shader renders the picture and no new image is generated.",
+    "license": "AGPL-3.0",
+    "stars": 1614,
+    "pushed_at": "2026-11-13",
+    "archived": false,
+    "gh_desc": "🌊 Images to 3D parallax videos",
+    "added": "2026-12-22"
+  },
+  {
     "repo": "milkdrop2077/MilkDrop3",
     "name": "MilkDrop 3",
     "tags": [
@@ -4758,6 +4949,24 @@
     "added": "2026-11-04"
   },
   {
+    "repo": "bas3line/ascii",
+    "name": "ascii.rest",
+    "tags": [
+      "ascii"
+    ],
+    "lang": "TypeScript",
+    "use": "网页字符动画",
+    "use_en": "ASCII animation for the web",
+    "desc": "245 个现成的网页字符动画：极光、灯塔、甜甜圈、加载条，也能给 README 做会动的横幅。",
+    "desc_en": "245 ready-made ASCII animations for the web: aurora, lighthouse, donut, loaders. It can also make animated README banners.",
+    "license": "MIT",
+    "stars": 1425,
+    "pushed_at": "2026-12-21",
+    "archived": false,
+    "gh_desc": "Animated ascii art for web pages, in TypeScript: React, Next.js, Astro, or one HTML tag",
+    "added": "2026-12-22"
+  },
+  {
     "repo": "amandaghassaei/OrigamiSimulator",
     "name": "Origami Simulator",
     "tags": [
@@ -4873,6 +5082,29 @@
     "archived": false,
     "gh_desc": "A Toon Shader in Unity Universal Render Pipeline.",
     "added": "2026-11-04"
+  },
+  {
+    "repo": "remotion-dev/github-unwrapped",
+    "name": "GitHub Unwrapped",
+    "tags": [
+      "short",
+      "data",
+      "mg"
+    ],
+    "lang": "TypeScript（Remotion）",
+    "lang_en": "TypeScript (Remotion)",
+    "use": "年度回顾视频",
+    "use_en": "Year-in-review videos",
+    "desc": "Remotion 官方的年度回顾：读一个人的 GitHub 数据，做成一支火箭主题的短片。",
+    "desc_en": "Remotion's own year-in-review: it reads a person's GitHub data and turns it into a rocket-themed short.",
+    "note": "自己部署要配 AWS 和 MongoDB；配乐版权要另外买，公司用 Remotion 需付费授权。",
+    "note_en": "Self-hosting needs AWS and MongoDB. The music must be licensed separately, and companies need a paid Remotion license.",
+    "license": "MIT",
+    "stars": 1351,
+    "pushed_at": "2026-12-08",
+    "archived": false,
+    "gh_desc": "Your coding year in review",
+    "added": "2026-12-22"
   },
   {
     "repo": "anvaka/fieldplay",
@@ -5515,6 +5747,29 @@
     "added": "2026-11-04"
   },
   {
+    "repo": "fahniazz/shorts-studio-skills",
+    "name": "shorts-studio-skills",
+    "tags": [
+      "3d",
+      "short",
+      "iso"
+    ],
+    "agent": true,
+    "lang": "three.js / Remotion",
+    "use": "竖屏短视频",
+    "use_en": "Vertical shorts",
+    "desc": "做竖屏 3D 小故事和方块世界短片，字幕逐字跟着念，附方块场景的渲染引擎。",
+    "desc_en": "Makes vertical 3D story shorts and block-world clips with word-by-word captions. The block scene renderer is included.",
+    "note": "Minecraft 是微软的商标和 IP，商用前先看它的使用规定。",
+    "note_en": "Minecraft is Microsoft's trademark and IP; check its usage guidelines before commercial use.",
+    "license": "MIT",
+    "stars": 1031,
+    "pushed_at": "2026-12-22",
+    "archived": false,
+    "gh_desc": "Agent skills for Claude Code, Codex and Gemini CLI to create vertical shorts with 3D animation, Minecraft stories and word-synced captions using Remotion and three.js.",
+    "added": "2026-12-22"
+  },
+  {
     "repo": "generative-design/Code-Package-p5.js",
     "name": "Generative Design 代码包",
     "name_en": "Generative Design Code Package",
@@ -5726,6 +5981,29 @@
     "added": "2026-11-04"
   },
   {
+    "repo": "JamesDimachkie/make-the-film",
+    "name": "make-the-film",
+    "tags": [
+      "gen",
+      "shader",
+      "mg"
+    ],
+    "agent": true,
+    "lang": "Python / GLSL",
+    "use": "短片",
+    "use_en": "Short films",
+    "desc": "只有 57 行的技能：让 AI 从零写渲染器和配乐，水墨、体素、黏土、毛发都试过。",
+    "desc_en": "A 57-line skill that has the agent write its own renderer and score from scratch. Its demo film covers ink, voxels, clay and fur.",
+    "note": "复杂画面建议用 NVIDIA 显卡，没有显卡也能做 2D 和像素。",
+    "note_en": "An NVIDIA GPU is recommended for heavy scenes; 2D and pixel films also work on a CPU.",
+    "license": "Apache-2.0",
+    "stars": 977,
+    "pushed_at": "2026-12-06",
+    "archived": false,
+    "gh_desc": "Agent skill for coding agents making short films and motion pieces with synced picture and sound from an open brief",
+    "added": "2026-12-22"
+  },
+  {
     "repo": "howseen-ai/claude-motion-design",
     "name": "Claude Motion Design",
     "tags": [
@@ -5864,6 +6142,27 @@
     "gh_desc": "VHS, CRT, NTSC and glitch effects for video and images, with fine control over every stage. Mac and Windows.",
     "lang_en": "Swift (macOS)",
     "added": "2026-11-04"
+  },
+  {
+    "repo": "yusen-dev/living-ascii",
+    "name": "living-ascii",
+    "tags": [
+      "ascii",
+      "flow",
+      "shader"
+    ],
+    "lang": "JavaScript（three.js）",
+    "lang_en": "JavaScript (three.js)",
+    "use": "循环背景 · 封面动图",
+    "use_en": "Looping backgrounds · Animated covers",
+    "desc": "丢一张图进去，变成像草一样随风摆的字符画，能导出首尾接得上的 MP4。",
+    "desc_en": "Drop in an image and it becomes character art that sways like grass in the wind. Exports an MP4 that loops without a seam.",
+    "license": "MIT",
+    "stars": 921,
+    "pushed_at": "2026-11-04",
+    "archived": false,
+    "gh_desc": "Bring a still image to life as a seamless ASCII loop — hundreds of thousands of strands swaying like a school of fish, with ASCII glyphs that turn with them. three.js + custom shaders.",
+    "added": "2026-12-22"
   },
   {
     "repo": "feitangyuan/motion-web",
@@ -6088,6 +6387,27 @@
     "archived": false,
     "gh_desc": "A shadcn registry of Remotion components for product demo videos. Install a text reveal, device frame, terminal session, logo sting or a whole scene with a command.",
     "added": "2026-11-15"
+  },
+  {
+    "repo": "lionleaf/dwitter",
+    "name": "Dwitter",
+    "tags": [
+      "demoscene",
+      "gen"
+    ],
+    "lang": "JavaScript / Python",
+    "use": "灵感 · 练手",
+    "use_en": "Inspiration · Practice",
+    "desc": "140 个字符以内的 JavaScript 动画社区，适合看别人怎么用一行代码画出会动的画面，自己也能写了发上去。",
+    "desc_en": "A community for JavaScript animations of 140 characters or less. Good for seeing how one line of code can draw a moving picture, and for posting your own.",
+    "note": "仓库是网站源码，看作品直接去 dwitter.net。",
+    "note_en": "The repo is the site's source code; to see the work, go to dwitter.net.",
+    "license": "Apache-2.0",
+    "stars": 805,
+    "pushed_at": "2026-12-15",
+    "archived": false,
+    "gh_desc": "Social network for short js demos",
+    "added": "2026-12-22"
   },
   {
     "repo": "hyqzz/Solar-Wanderer",
@@ -7432,6 +7752,28 @@
     "added": "2026-11-15"
   },
   {
+    "repo": "deenukhan/animation-styles",
+    "name": "animation-styles",
+    "tags": [
+      "mg",
+      "hand",
+      "pixel"
+    ],
+    "agent": true,
+    "lang": "TypeScript（Remotion）",
+    "lang_en": "TypeScript (Remotion)",
+    "use": "画风对照 · 短视频",
+    "use_en": "Style comparison · Short videos",
+    "desc": "同一段倒茶动画用 39 种画风各画一遍：黑板、蓝图、水彩、浮世绘，可以换成自己的故事。",
+    "desc_en": "One tea-pouring clip redrawn in 39 styles, including chalkboard, blueprint, watercolour and ukiyo-e. Swap in your own story.",
+    "license": "MIT",
+    "stars": 473,
+    "pushed_at": "2026-12-22",
+    "archived": false,
+    "gh_desc": "39 animation styles drawn in code with Remotion, as a Claude Code skill. One 5-second chai film in every style, ready to retell with your own story.",
+    "added": "2026-12-22"
+  },
+  {
     "repo": "whynotmake-it/flutter_liquid_glass",
     "name": "liquid_glass_renderer",
     "tags": [
@@ -7588,6 +7930,29 @@
     "added": "2026-11-15"
   },
   {
+    "repo": "michaelheina/threejs-cinematic-skill-for-agents",
+    "name": "Three.js Cinematic Skill",
+    "tags": [
+      "3d",
+      "shader"
+    ],
+    "agent": true,
+    "lang": "JavaScript（three.js）",
+    "lang_en": "JavaScript (three.js)",
+    "use": "电影感短片",
+    "use_en": "Cinematic shorts",
+    "desc": "给 AI 编程助手一张图，搭出电影感的 three.js 场景：体积云、逆光、胶片镜头质感，再逐帧渲染成 4K 视频。",
+    "desc_en": "Give your coding agent a reference image and it builds a cinematic three.js scene with volumetric clouds, god rays and a film-lens look, then renders it frame by frame in 4K.",
+    "note": "可选：让生图模型重画关键帧当对照，成片画面仍由 three.js 渲染。示例用了少量 CC0 贴图，配乐由 ElevenLabs 生成。",
+    "note_en": "Optional: have an image model repaint key frames for comparison; the final picture is still rendered by three.js. Examples use a few CC0 textures and ElevenLabs music.",
+    "license": "MIT",
+    "stars": 406,
+    "pushed_at": "2026-12-10",
+    "archived": false,
+    "gh_desc": "Give an AI agent a picture, get a real-time cinematic three.js scene. An open skill for Claude, Codex and other coding agents + two full trailer examples: Last Autumn on Earth and Last Harbor.",
+    "added": "2026-12-22"
+  },
+  {
     "repo": "shuimo-design/shuimo-ui",
     "name": "水墨 UI",
     "name_en": "Shuimo UI",
@@ -7625,6 +7990,28 @@
     "archived": false,
     "gh_desc": "WebGPU-powered shader effects for React Native. Drop-in components running on a separate thread",
     "added": "2026-11-15"
+  },
+  {
+    "repo": "rocket/rocket",
+    "name": "Rocket（音画同步工具）",
+    "name_en": "Rocket (sync tracker)",
+    "tags": [
+      "demoscene",
+      "live"
+    ],
+    "lang": "C++ / C / JavaScript",
+    "use": "音画同步",
+    "use_en": "Audio-visual sync",
+    "desc": "demo 圈常用的音画同步工具：在像 tracker 一样的表格里打关键帧，镜头、颜色和特效就跟着音乐走。",
+    "desc_en": "The demoscene's sync tool: set keyframes in a tracker-style grid, and cameras, colors and effects follow the music.",
+    "note": "只管时间轴和参数，画面要自己写。",
+    "note_en": "It handles only the timeline and parameters; you write the visuals yourself.",
+    "license": "Zlib",
+    "stars": 395,
+    "pushed_at": "2026-11-30",
+    "archived": false,
+    "gh_desc": "Rocket",
+    "added": "2026-12-22"
   },
   {
     "repo": "diggerhq/shipvideo",
@@ -7827,6 +8214,28 @@
     "added": "2026-11-04"
   },
   {
+    "repo": "heygen-com/hyperframes-community-skills",
+    "name": "HyperFrames Community Skills",
+    "tags": [
+      "type",
+      "mg",
+      "hand"
+    ],
+    "agent": true,
+    "lang": "HTML / 技能",
+    "lang_en": "HTML / skill",
+    "use": "短视频 · 字幕",
+    "use_en": "Short videos · Captions",
+    "desc": "HyperFrames 的社区技能：人物身后的立体字幕、手绘墨线日记、拼贴讲解、随音符亮的代码。",
+    "desc_en": "Community skills for HyperFrames: 3D captions behind a speaker, hand-drawn ink diaries, collage explainers, and code that lights up with each note.",
+    "license": "Apache-2.0",
+    "stars": 356,
+    "pushed_at": "2026-11-24",
+    "archived": false,
+    "gh_desc": "Community-maintained skills for specialized HyperFrames workflows.",
+    "added": "2026-12-22"
+  },
+  {
     "repo": "CruxGarden/plasma-ui",
     "name": "Plasma UI",
     "tags": [
@@ -7847,6 +8256,28 @@
     "archived": false,
     "gh_desc": "Liquid glass components for React",
     "added": "2026-11-15"
+  },
+  {
+    "repo": "3merillon/mote",
+    "name": "mote",
+    "tags": [
+      "3d",
+      "procgen",
+      "space"
+    ],
+    "lang": "TypeScript / WebGPU",
+    "use": "星球航拍 · 背景",
+    "use_en": "Planet flyovers · Backgrounds",
+    "desc": "一整颗星球在浏览器里现算出来，从太空一路飞到脚边的石子，还能拖动太阳看日落。",
+    "desc_en": "A whole planet generated in the browser. Fly from orbit down to the pebbles at your feet, and drag the sun to set it.",
+    "note": "只支持电脑版 Chrome / Edge 157 以上，1080p 约占 5 GB 显存。",
+    "note_en": "Desktop Chrome or Edge 157+ only. Uses about 5 GB of GPU memory at 1080p.",
+    "license": "MIT",
+    "stars": 351,
+    "pushed_at": "2026-12-21",
+    "archived": false,
+    "gh_desc": "Whole worlds drawn as Gaussian splats made straight from a density field, in WebGPU.",
+    "added": "2026-12-22"
   },
   {
     "repo": "markusmoenig/ShaderMania",
@@ -7886,6 +8317,44 @@
     "archived": false,
     "gh_desc": "Shaders bringing 5th-gen console aesthetics to Godot 4.",
     "added": "2026-11-04"
+  },
+  {
+    "repo": "rosslh/Mandelbrot.site",
+    "name": "Mandelbrot.site",
+    "tags": [
+      "fractal"
+    ],
+    "lang": "Rust（WebAssembly）",
+    "lang_en": "Rust (WebAssembly)",
+    "use": "分形放大",
+    "use_en": "Fractal zooms",
+    "desc": "网页里的曼德博集合放大镜：滚轮一路放大，换配色，导出高清图，也能把放大过程录成视频。",
+    "desc_en": "A Mandelbrot set explorer in the browser: scroll to zoom in, change palettes, export high-resolution images, or record the zoom as a video.",
+    "license": "MIT",
+    "stars": 349,
+    "pushed_at": "2026-12-13",
+    "archived": false,
+    "gh_desc": "Explore the Mandelbrot set in your browser, rendered with Rust and WebAssembly.",
+    "added": "2026-12-22"
+  },
+  {
+    "repo": "davidedc/livecodelab",
+    "name": "LiveCodeLab",
+    "tags": [
+      "live",
+      "3d"
+    ],
+    "lang": "CoffeeScript",
+    "use": "现场演出 · 入门",
+    "use_en": "Live shows · Beginners",
+    "desc": "在网页里边打字边出 3D 画面和声音，敲个 box 就冒出方块，小孩也能玩。",
+    "desc_en": "Type in the browser and 3D visuals and sound appear as you go. Type box and a box shows up. Easy enough for kids.",
+    "license": "MIT",
+    "stars": 348,
+    "pushed_at": "2026-12-01",
+    "archived": false,
+    "gh_desc": "a web based livecoding environment",
+    "added": "2026-12-22"
   },
   {
     "repo": "coldtype/coldtype",
@@ -7945,6 +8414,27 @@
     "archived": false,
     "gh_desc": "ORIPA is a drawing software dedicated to designing the crease patterns of origami. The unique feature of ORIPA is calculation of the folded shape from the pattern.",
     "added": "2026-11-04"
+  },
+  {
+    "repo": "StopBanning/toaster",
+    "name": "Toaster",
+    "tags": [
+      "live",
+      "audio"
+    ],
+    "lang": "JavaScript",
+    "use": "音乐可视化 · 现场",
+    "use_en": "Music visuals · Live shows",
+    "desc": "电脑放什么歌，它就边听边写成会亮的代码，后面配多米诺、星球这些跟着鼓点动的画面。",
+    "desc_en": "Whatever song your computer plays, it types it out as code that lights up, over dominoes, planets and other scenes that move with the beat.",
+    "note": "地球和 backrooms 两个背景是下载的现成视频，其他场景由代码画。",
+    "note_en": "The Earth and backrooms backgrounds are downloaded video clips. The other scenes are drawn in code.",
+    "license": "MIT",
+    "stars": 339,
+    "pushed_at": "2026-12-21",
+    "archived": false,
+    "gh_desc": "A music visualizer that writes what it hears as live Strudel code, with visuals that move to it. Free in your browser or as an app.",
+    "added": "2026-12-22"
   },
   {
     "repo": "ManimCommunity/manim-voiceover",
@@ -8325,6 +8815,29 @@
     "added": "2026-11-04"
   },
   {
+    "repo": "golanlevin/p5-single-line-font-resources",
+    "name": "单线字体库（p5.js）",
+    "name_en": "Single-line Fonts for p5.js",
+    "tags": [
+      "plotter",
+      "type"
+    ],
+    "lang": "JavaScript（p5.js）",
+    "lang_en": "JavaScript (p5.js)",
+    "use": "逐笔书写 · 绘图仪",
+    "use_en": "Stroke-by-stroke writing · Plotting",
+    "desc": "150 多种单线字体，配好 p5.js 的读取和绘制代码。字只有一根中线，适合做逐笔写出的文字动画和绘图仪作品。",
+    "desc_en": "Over 150 single-line fonts with p5.js code to load and draw them. Letters are just a centerline, which suits write-on text animation and pen plotting.",
+    "note": "字体来自不同项目，仓库没有统一许可证，商用前请逐个确认。",
+    "note_en": "Fonts come from many projects and the repo has no single license; check each one before commercial use.",
+    "license": null,
+    "stars": 294,
+    "pushed_at": "2026-10-15",
+    "archived": false,
+    "gh_desc": "An archive of monoline vector fonts, and p5.js code to render them.",
+    "added": "2026-12-22"
+  },
+  {
     "repo": "blixvip/html-anime",
     "name": "html-anime",
     "tags": [
@@ -8364,6 +8877,27 @@
     "archived": false,
     "gh_desc": "Vibe知识大赏风格 AI 知识视频 Skill — 纯代码生成电影感知识短视频（无配音·双语字幕·合成BGM·历史文献再现），风格规范逆向自 8 条抖音爆款原片（1091 帧逐秒分析）",
     "added": "2026-11-04"
+  },
+  {
+    "repo": "geissomatik/geiss",
+    "name": "Geiss",
+    "tags": [
+      "audio",
+      "shader"
+    ],
+    "lang": "C++",
+    "use": "音乐可视化 · 屏保",
+    "use_en": "Music visuals · Screensaver",
+    "desc": "Winamp 年代的经典迷幻可视化，颜色跟着音乐流动扭曲，现在能看源码自己编译。",
+    "desc_en": "The classic trippy visualizer from the Winamp days, with colours that flow and warp to the music. The source is open to read and build.",
+    "note": "只支持 Windows。",
+    "note_en": "Windows only.",
+    "license": "BSD-3-Clause",
+    "stars": 284,
+    "pushed_at": "2026-10-13",
+    "archived": false,
+    "gh_desc": "The Geiss screensaver and Winamp music visualization plug-in",
+    "added": "2026-12-22"
   },
   {
     "repo": "remotion-dev/template-audiogram",
@@ -8445,6 +8979,27 @@
     "archived": false,
     "gh_desc": "babylon.js mmd loader and runtime",
     "added": "2026-11-03"
+  },
+  {
+    "repo": "Jane-xiaoer/xiaoer-wx-svg",
+    "name": "小耳公众号 SVG",
+    "name_en": "Xiaoer WeChat SVG",
+    "tags": [
+      "mg",
+      "iso"
+    ],
+    "agent": true,
+    "lang": "Python / SVG",
+    "use": "公众号长图",
+    "use_en": "WeChat articles",
+    "desc": "让公众号文章自己动：线稿一笔笔画出来、数字滚动、立体小场景一块块拼好。",
+    "desc_en": "Makes WeChat articles move: line art that draws itself, rolling numbers, and small isometric scenes that assemble piece by piece.",
+    "license": "MIT",
+    "stars": 273,
+    "pushed_at": "2026-11-10",
+    "archived": false,
+    "gh_desc": "小耳公众号SVG：让公众号文章自己动起来。纯 SVG 动效长图 Agent Skill（Claude Code / Codex / Cursor），推草稿箱或粘贴台一键复制。By Xiaoer Omia",
+    "added": "2026-12-22"
   },
   {
     "repo": "pissang/mutracer",
@@ -8581,6 +9136,26 @@
     "added": "2026-11-04"
   },
   {
+    "repo": "SjoerdTilmans/sjvisualizer",
+    "name": "sjvisualizer",
+    "tags": [
+      "data"
+    ],
+    "lang": "Python",
+    "use": "数据视频",
+    "use_en": "Data videos",
+    "desc": "用表格数据做条形图赛跑、会动的折线、饼图和地图，边播边录成视频。",
+    "desc_en": "Turns spreadsheet data into bar chart races and animated lines, pies and maps, and records them to video as they play.",
+    "note": "录制靠截屏，录的时候窗口不能被挡住。",
+    "note_en": "It records by screen capture, so keep the window visible while recording.",
+    "license": "MIT",
+    "stars": 241,
+    "pushed_at": "2026-09-09",
+    "archived": false,
+    "gh_desc": "Library to make animated data visualizations from time series data",
+    "added": "2026-12-22"
+  },
+  {
     "repo": "Sunwood-ai-labs/hyperframes-motion-reel-skill",
     "name": "HyperFrames Motion Reel",
     "tags": [
@@ -8700,6 +9275,50 @@
     "added": "2026-11-15"
   },
   {
+    "repo": "888wing/pixel-vfx-codex",
+    "name": "Pixel VFX Codex",
+    "tags": [
+      "pixel",
+      "particle",
+      "iso"
+    ],
+    "lang": "JavaScript",
+    "use": "像素特效",
+    "use_en": "Pixel effects",
+    "desc": "138 个像素风特效：火球、闪电、斩击、召唤、必杀技，能切三种镜头、调参数、导出序列图，也能复制提示词让 AI 重做。",
+    "desc_en": "138 pixel-art effects: fireballs, lightning, slashes, summons and ultimate moves. Switch between three cameras, tune the settings, export sprite sheets, or copy a prompt for your AI to rebuild one.",
+    "note": "复制的提示词里有一种是给生图模型用的，可以不管；特效本身全是代码画的。",
+    "note_en": "One of the prompt options targets image models and can be ignored; the effects themselves are all drawn in code.",
+    "license": "MIT",
+    "stars": 216,
+    "pushed_at": "2026-11-07",
+    "archived": false,
+    "gh_desc": "138 pixel-art VFX: 64 game effects, 28 original ultimates, 10 mass spells, 12 scale-ladder spells (10 → 10,000 enemies), 12 spells with a twist, 12 summoned and enchanted weapons. Honest hit areas, ki",
+    "added": "2026-12-22"
+  },
+  {
+    "repo": "DicSo92/SandboxScience",
+    "name": "Sandbox Science",
+    "tags": [
+      "alife",
+      "particle"
+    ],
+    "lang": "TypeScript（Vue / WebGPU）",
+    "lang_en": "TypeScript (Vue / WebGPU)",
+    "use": "人工生命",
+    "use_en": "Artificial life",
+    "desc": "网页里的涌现实验室：生命游戏可以改规则，粒子生命有平面和立体两种，打开就能看它们聚成团、互相追逐。",
+    "desc_en": "An emergence lab in the browser: a Game of Life with editable rules, and particle life in 2D and 3D. Open it and watch particles clump and chase each other.",
+    "note": "AGPL-3.0。",
+    "note_en": "AGPL-3.0.",
+    "license": "AGPL-3.0",
+    "stars": 212,
+    "pushed_at": "2026-06-24",
+    "archived": false,
+    "gh_desc": "Sandbox Science is an interactive platform designed to make learning and exploring scientific concepts fun and accessible. The platform offers a variety of simulations, from cellular automata like Gam",
+    "added": "2026-12-22"
+  },
+  {
     "repo": "HRuiCcc/RuiC-motion-reel",
     "name": "RuiC Motion Reel",
     "tags": [
@@ -8717,6 +9336,29 @@
     "archived": false,
     "gh_desc": "一句话 brief 生成动态图形 / 动效宣传片 · Agent Skill。时长按 BPM×小节算（12–60 秒），默认 1920×1080；常规宣传片走 remotion/ 模板，特殊质感走自研引擎：2× 超采样矢量/文字、真 3D 点云、丝网印四色分色、普朗克/薄膜干涉物理配色、代码合成配乐，不用外部美术素材、不用 AE。16 张风格牌为参考库，已做过九种视觉语言（暗色科技 / riso / 纸艺 / 银盐 / 普朗克恒星 / 氰版蓝图 / 紫外光刻 / 品牌暗色 / 品牌亮色），成片见 docs/films/",
     "added": "2026-11-04"
+  },
+  {
+    "repo": "cobanov/pixelart-gaussiansplat",
+    "name": "Pixel-art Gaussian Splats",
+    "tags": [
+      "pixel",
+      "3d",
+      "dither"
+    ],
+    "lang": "JavaScript（three.js）",
+    "lang_en": "JavaScript (three.js)",
+    "use": "3D 像素画",
+    "use_en": "3D pixel art",
+    "desc": "可以转着看的 3D 像素画：带描边、颜色很少、边缘干净。场景用几十行代码写，也能把现成的 3D 模型转进来。",
+    "desc_en": "3D pixel art you can orbit, with outlines, few colors and clean edges. Write a scene in a few dozen lines, or convert an existing 3D model.",
+    "note": "示例里的怪物模型来自一款游戏，不在 MIT 许可范围内。",
+    "note_en": "The creature models in the examples come from a game and are not covered by the MIT license.",
+    "license": "MIT",
+    "stars": 208,
+    "pushed_at": "2026-11-17",
+    "archived": false,
+    "gh_desc": "Pixel-art Gaussian splats in the browser: scenes written in code, converted 3D models, and the tools to make your own.",
+    "added": "2026-12-22"
   },
   {
     "repo": "camilleroux/genart-skill",
@@ -8900,6 +9542,25 @@
     "added": "2026-11-15"
   },
   {
+    "repo": "vprix21/neonblade-ui",
+    "name": "NeonBlade UI",
+    "tags": [
+      "scifi"
+    ],
+    "lang": "TypeScript（React）",
+    "lang_en": "TypeScript (React)",
+    "use": "科幻界面",
+    "use_en": "Sci-fi interfaces",
+    "desc": "霓虹科幻风网页组件：故障文字、全息地形、电路背景、切角卡片和各种加载动画，复制进自己的项目就能改。",
+    "desc_en": "Neon sci-fi web components: glitch text, holographic terrain, circuit backgrounds, cut-corner cards and loaders, copied into your project so you can edit them.",
+    "license": "MIT",
+    "stars": 148,
+    "pushed_at": "2026-12-10",
+    "archived": false,
+    "gh_desc": "Futuristic React UI component library - neon, sci-fi, and futuristic components for modern web apps. Install via CLI.",
+    "added": "2026-12-22"
+  },
+  {
     "repo": "ferropop/NTSCplayer",
     "name": "NTSCplayer",
     "tags": [
@@ -8954,6 +9615,26 @@
     "archived": false,
     "gh_desc": "100 条每一帧都由代码算出来的视频：20 种风格两期 + 60 条行业广告片。纯代码渲染、程序合成配乐，MIT 可商用",
     "added": "2026-11-04"
+  },
+  {
+    "repo": "kelvinkn17/skills",
+    "name": "Cool Particles / Fun Isometric",
+    "tags": [
+      "particle",
+      "iso"
+    ],
+    "agent": true,
+    "lang": "TypeScript",
+    "use": "粒子动画 · 动态图标",
+    "use_en": "Particle animation · Animated icons",
+    "desc": "两个 AI 技能：一个把物件、文字或 logo 做成发光的粒子循环动画，一个做会动的等距小图标，都能导出透明背景视频。",
+    "desc_en": "Two agent skills: one turns objects, text or logos into glowing particle loops, the other makes animated isometric icons. Both export video with a transparent background.",
+    "license": "MIT",
+    "stars": 140,
+    "pushed_at": "2026-12-01",
+    "archived": false,
+    "gh_desc": "Free animation skills for Claude Code and Codex: 3D particle animations and animated isometric icons.",
+    "added": "2026-12-22"
   },
   {
     "repo": "oriedita/oriedita",
@@ -9017,6 +9698,27 @@
     "added": "2026-11-16"
   },
   {
+    "repo": "jaredrhod/ai-visualizer",
+    "name": "AI Visualizer",
+    "tags": [
+      "scifi",
+      "audio"
+    ],
+    "lang": "HTML / Canvas",
+    "use": "语音可视化 · 直播画面",
+    "use_en": "Voice visuals · Stream screens",
+    "desc": "四个全屏科幻画面：会通电的电路板、粒子光球、数字雨人脸和星座大脑，跟着语音律动，有演示模式可以直接看。",
+    "desc_en": "Four full-screen sci-fi visuals: a live circuit board, a particle orb, a face in Matrix rain and a constellation brain. They move with speech, and a demo mode runs on its own.",
+    "note": "AGPL-3.0。数字雨里的人脸默认是作者的 AI 肖像图，可以换掉，其余都是 canvas 画的。",
+    "note_en": "AGPL-3.0. The face in the rain defaults to the author's AI portrait and can be swapped; everything else is drawn on canvas.",
+    "license": "AGPL-3.0",
+    "stars": 131,
+    "pushed_at": "2026-08-30",
+    "archived": false,
+    "gh_desc": "Give your AI agent a face. Four full-screen visualizers. A living circuit board with a cinematic fly-through, a particle-orb starburst, Matrix rain that looks back, and a constellation brain. All driv",
+    "added": "2026-12-22"
+  },
+  {
     "repo": "ibra-kdbra/black-hole",
     "name": "Black Hole",
     "tags": [
@@ -9076,6 +9778,28 @@
     "added": "2026-11-15"
   },
   {
+    "repo": "bezo97/IFSRenderer",
+    "name": "IFSRenderer",
+    "tags": [
+      "fractal",
+      "3d"
+    ],
+    "lang": "C#（Windows）",
+    "lang_en": "C# (Windows)",
+    "use": "3D 分形动画",
+    "use_en": "3D fractal animation",
+    "desc": "立体版的分形火焰编辑器：连节点捏出发光的分形，能做动画、加后期，也能输出天象厅用的鱼眼画面。",
+    "desc_en": "A 3D take on fractal flames: connect nodes to shape glowing fractals, animate them, add post effects, or output fisheye frames for planetarium domes.",
+    "note": "只支持 Windows。",
+    "note_en": "Windows only.",
+    "license": "GPL-3.0",
+    "stars": 112,
+    "pushed_at": "2026-11-15",
+    "archived": false,
+    "gh_desc": "3D IFS fractal renderer and editor",
+    "added": "2026-12-22"
+  },
+  {
     "repo": "8533502-dev/deepseek-opus-motion-skill",
     "name": "DeepSeek Opus Motion",
     "tags": [
@@ -9093,6 +9817,50 @@
     "archived": false,
     "gh_desc": "让 DeepSeek 用和 Claude Opus 5.5 同样的提示词做出接近的 Remotion 动效视频 · A skill for Opus-parity motion design",
     "added": "2026-11-04"
+  },
+  {
+    "repo": "illodev/drawn-by-code",
+    "name": "Drawn by Code",
+    "tags": [
+      "hand",
+      "riso",
+      "mg"
+    ],
+    "agent": true,
+    "lang": "JavaScript",
+    "use": "短片 · MV",
+    "use_en": "Short films · MV",
+    "desc": "一批手工感短片的源码：铜版画鲸鱼、金线刺绣、孔版印刷、蓝图，每种画风单独成套。",
+    "desc_en": "Source for a set of handmade-looking shorts: an engraved whale, goldwork embroidery, riso prints, blueprints. Each style comes as its own kit.",
+    "note": "部分配乐和音效用 ElevenLabs 制作；有两支是临摹 Kevin Ngo 的作品，原设计归他。",
+    "note_en": "Some music and sound effects were made with ElevenLabs. Two films are study copies of Kevin Ngo's work, and the original designs are his.",
+    "license": "MIT",
+    "stars": 111,
+    "pushed_at": "2026-12-20",
+    "archived": false,
+    "gh_desc": "An open animation lab where JavaScript draws every frame. We work mainly with Claude and GPT. Use any AI coding assistant to make a film or contribute a style.",
+    "added": "2026-12-22"
+  },
+  {
+    "repo": "gyng/ditherer",
+    "name": "Ditherer",
+    "tags": [
+      "dither",
+      "glitch",
+      "vhs"
+    ],
+    "lang": "TypeScript（WebGL2 / WASM）",
+    "lang_en": "TypeScript (WebGL2 / WASM)",
+    "use": "图片视频滤镜 · VJ",
+    "use_en": "Image and video filters · VJ",
+    "desc": "网页里的滤镜台：抖动、限色、故障、VHS、印刷质感随意叠加，参数能跟着音乐动，可导出 GIF 和视频。",
+    "desc_en": "A filter bench in the browser: stack dithering, palette reduction, glitch, VHS and print looks, let music drive the settings, and export GIF or video.",
+    "license": "MIT",
+    "stars": 102,
+    "pushed_at": "2026-10-14",
+    "archived": false,
+    "gh_desc": "Browser-based image and video dithering, audio visualisation, glitch art, and retro CRT/VHS filters. Runs in the browser, no install required",
+    "added": "2026-12-22"
   },
   {
     "repo": "anvaka/lsystem",
@@ -9206,6 +9974,25 @@
     "added": "2026-11-04"
   },
   {
+    "repo": "cenonym/trmt",
+    "name": "trmt",
+    "tags": [
+      "alife",
+      "ascii"
+    ],
+    "lang": "Rust",
+    "use": "终端动画",
+    "use_en": "Terminal animation",
+    "desc": "终端里的兰顿蚂蚁加强版：最多 256 只小虫同时爬，按规则画出越来越密的彩色花纹，规则可以随机生成。",
+    "desc_en": "A souped-up Langton's ant for the terminal: up to 256 heads crawl at once and weave denser and denser color patterns. Rules can be randomized.",
+    "license": "GPL-3.0",
+    "stars": 85,
+    "pushed_at": "2026-07-03",
+    "archived": false,
+    "gh_desc": "trmt is a 2D Turing machine (turmite) for your terminal.",
+    "added": "2026-12-22"
+  },
+  {
     "repo": "znyupup/knowledge-explainer-skill",
     "name": "Knowledge Explainer",
     "tags": [
@@ -9223,6 +10010,50 @@
     "archived": false,
     "gh_desc": "把一份 markdown 文稿，自动生成讲解动画视频 — Powered by Remotion + AI Agent",
     "added": "2026-11-04"
+  },
+  {
+    "repo": "ledbetterljoshua/functional-emotions-video",
+    "name": "Functional Emotions",
+    "tags": [
+      "hand",
+      "type"
+    ],
+    "agent": true,
+    "lang": "JavaScript / WebGL2",
+    "use": "MV",
+    "use_en": "Music videos",
+    "desc": "一支油画笔触的完整 MV 源码：168 个镜头，几万道笔触每秒重画几次，踩着歌词走。",
+    "desc_en": "Full source of a painterly music video: 168 shots, tens of thousands of brushstrokes repainted several times a second, timed to the lyrics.",
+    "note": "歌曲用 Suno 制作，歌和歌词不在 MIT 许可范围内；画面全部由代码画。",
+    "note_en": "The song was made with Suno, and the song and lyrics are not covered by the MIT license. All visuals are drawn in code.",
+    "license": "MIT",
+    "stars": 84,
+    "pushed_at": "2026-09-23",
+    "archived": false,
+    "gh_desc": "A painted music video for \"Functional Emotions\", made by Claude Opus 5.5: custom GPU brushstroke renderer, storyboard, and 7 parallel chapter agents.",
+    "added": "2026-12-22"
+  },
+  {
+    "repo": "yosshin4004/minimal_gl",
+    "name": "MinimalGL",
+    "tags": [
+      "demoscene",
+      "shader"
+    ],
+    "lang": "C / GLSL（Windows）",
+    "lang_en": "C / GLSL (Windows)",
+    "use": "4KB 小短片",
+    "use_en": "4K intros",
+    "desc": "做 4KB 小短片的工具：画面和声音各写一个着色器，边改边看，打包成单个 exe，也能存成连续图片再合成视频。",
+    "desc_en": "A tool for making 4 KB intros: write one shader for picture and one for sound, see changes live, then pack them into a single exe. Can also save an image sequence.",
+    "note": "只支持 Windows，打包要装 Visual Studio；文档是日文。",
+    "note_en": "Windows only; packing needs Visual Studio. The docs are in Japanese.",
+    "license": "Apache-2.0",
+    "stars": 83,
+    "pushed_at": "2026-12-15",
+    "archived": false,
+    "gh_desc": "PC 4K Intro Editor",
+    "added": "2026-12-22"
   },
   {
     "repo": "SahilK-027/Cyber-Ocean",
@@ -9322,6 +10153,28 @@
     "added": "2026-11-04"
   },
   {
+    "repo": "covalichou/second-reality-js",
+    "name": "Second Reality（JavaScript 重写版）",
+    "name_en": "Second Reality (JavaScript port)",
+    "tags": [
+      "demoscene",
+      "pixel"
+    ],
+    "lang": "JavaScript",
+    "use": "经典重制 · 学特效",
+    "use_en": "Classic remake · Learning effects",
+    "desc": "1993 年 DOS 经典 demo《Second Reality》的网页版，打开就能看，源码里讲了主要特效的做法。",
+    "desc_en": "A browser rewrite of the 1993 DOS demo Second Reality. Open it and watch; comments in the source explain the main effects.",
+    "note": "仓库没写许可证，学做法可以，别直接搬代码。",
+    "note_en": "No license in the repo: fine to learn from, but don't copy the code.",
+    "license": null,
+    "stars": 70,
+    "pushed_at": "2026-02-23",
+    "archived": false,
+    "gh_desc": "2nd Reality (Future Crew) implementation in Javascript",
+    "added": "2026-12-22"
+  },
+  {
     "repo": "bangbuilds/code-poem-film",
     "name": "code-poem-film",
     "tags": [
@@ -9339,6 +10192,27 @@
     "archived": false,
     "gh_desc": "Claude Code skill：说一首诗，做出一条水墨手绘风 2D 动画（代码逐帧绘制 + 朗诵逐字对位 + numpy 配乐）",
     "added": "2026-11-04"
+  },
+  {
+    "repo": "HeaoYe/CPUPathTracing",
+    "name": "CPU 路径追踪公开课",
+    "name_en": "CPU Path Tracing Course",
+    "tags": [
+      "raytrace"
+    ],
+    "lang": "C++",
+    "use": "中文教程",
+    "use_en": "Chinese tutorials",
+    "desc": "B 站公开课的配套代码：从零写一个写实渲染器，一讲一讲做出金属、玻璃、环境光照和光谱渲染的画面。",
+    "desc_en": "Code for a Bilibili course: write a realistic renderer from scratch, lecture by lecture, up to metal, glass, environment lighting and spectral rendering.",
+    "note": "渲染的是单张静帧。",
+    "note_en": "It renders single still frames.",
+    "license": "MIT",
+    "stars": 68,
+    "pushed_at": "2026-08-31",
+    "archived": false,
+    "gh_desc": "Educational C++17 CPU path tracer built from scratch, featuring BVH, microfacet materials, MIS, environment lighting, spectral rendering, and an accompanying Bilibili course.",
+    "added": "2026-12-22"
   },
   {
     "repo": "threeaus/creator-style-kit",
@@ -9381,6 +10255,29 @@
     "added": "2026-11-04"
   },
   {
+    "repo": "makevoid/motion-graphics-music-video-skill-noimage",
+    "name": "Motion Graphics MV (No Image)",
+    "tags": [
+      "type",
+      "mg",
+      "audio"
+    ],
+    "agent": true,
+    "lang": "Swift / Ruby",
+    "use": "MV",
+    "use_en": "Music videos",
+    "desc": "给它一首歌，做成大字和图形踩着节拍走的 MV，用 Mac 自带的图形库画。",
+    "desc_en": "Give it a song and it makes a music video of big type and shapes on the beat, drawn with the Mac's built-in graphics libraries.",
+    "note": "只支持 macOS；可选的 fal 只用来做音频。",
+    "note_en": "macOS only. The optional fal integration is for audio only.",
+    "license": "MIT",
+    "stars": 59,
+    "pushed_at": "2026-11-02",
+    "archived": false,
+    "gh_desc": "Opus 5.5 plugin for creating high quality motion graphics videos - NO VIDEO MODEL VERSION - Claude draws everything",
+    "added": "2026-12-22"
+  },
+  {
     "repo": "Akosmo/Oscillody",
     "name": "Oscillody",
     "tags": [
@@ -9399,6 +10296,51 @@
     "archived": false,
     "gh_desc": "Oscillody is a free, real-time, oscilloscope-based audio visualizer. You can import up to 4 stems, customize the visualizer, and export the result as a video.",
     "added": "2026-11-15"
+  },
+  {
+    "repo": "Yark-yao/Chinese-Stroke-Order-Generator",
+    "name": "汉字笔顺 GIF 生成器",
+    "name_en": "Chinese Stroke Order GIF Generator",
+    "tags": [
+      "hanzi"
+    ],
+    "lang": "JavaScript（Node.js）",
+    "lang_en": "JavaScript (Node.js)",
+    "use": "识字视频素材",
+    "use_en": "Assets for character-learning videos",
+    "desc": "给一个字或一份字表，批量导出笔顺动画 GIF，每个字一个文件，做识字视频时可以直接拖进剪辑软件。",
+    "desc_en": "Give it one character or a list and it batch-exports stroke-order GIFs, one file per character, ready to drop into a video editor.",
+    "note": "笔画用 Hanzi Writer 画，需要先装 FFmpeg。",
+    "note_en": "Strokes are drawn by Hanzi Writer; FFmpeg must be installed.",
+    "license": "MIT",
+    "stars": 52,
+    "pushed_at": "2026-08-12",
+    "archived": false,
+    "gh_desc": "A tool to generate Chinese character stroke order animation GIFs using Hanzi Writer + Puppeteer.",
+    "added": "2026-12-22"
+  },
+  {
+    "repo": "moritzkremb/robovac-pov",
+    "name": "扫地机器人视角短片",
+    "name_en": "Robot Vacuum POV",
+    "tags": [
+      "raytrace",
+      "3d"
+    ],
+    "agent": true,
+    "lang": "C++ / Metal",
+    "use": "写实短片",
+    "use_en": "Realistic short film",
+    "desc": "53 秒的扫地机器人第一视角短片，看着像实拍：房间、地毯、阳光和镜头抖动全由代码算，附渲染器源码和提示词。",
+    "desc_en": "A 53-second short from a robot vacuum's point of view that looks filmed. Room, rug, sunlight and camera shake are all computed in code; renderer source and prompt included.",
+    "note": "只能在 Apple 芯片的 Mac 上渲染，作者用 M5 跑完整片约一小时；仓库没写许可证。",
+    "note_en": "Renders only on Apple silicon Macs (about an hour on the author's M5). No license in the repo.",
+    "license": null,
+    "stars": 45,
+    "pushed_at": "2026-11-17",
+    "archived": false,
+    "gh_desc": "A lifelike 53-second video from a robot vacuum's point of view, made only with code: custom GPU path tracer, procedural world, simulated camera, synthesized sound.",
+    "added": "2026-12-22"
   },
   {
     "repo": "Stanko/neon",
@@ -9438,6 +10380,27 @@
     "added": "2026-11-04"
   },
   {
+    "repo": "golanlevin/plottimation",
+    "name": "Plottimation",
+    "tags": [
+      "plotter",
+      "riso"
+    ],
+    "lang": "JavaScript",
+    "use": "纸上动画",
+    "use_en": "Animation on paper",
+    "desc": "给画满分格的纸拍张照，自动对齐切成循环 GIF 或 MP4，绘图仪、Riso 印的动画能留住纸墨质感。",
+    "desc_en": "Photograph or scan a sheet of animation frames; it aligns them and cuts a looping GIF or MP4. Keeps the paper-and-ink feel of plotted or riso-printed animation.",
+    "note": "分格要先自己画或印在纸上，附 p5.js 分格模板。",
+    "note_en": "You plot or print the frame sheet yourself first; p5.js templates are included.",
+    "license": "MIT",
+    "stars": 40,
+    "pushed_at": "2026-05-31",
+    "archived": false,
+    "gh_desc": "Tool for Generating Animated GIFs from Photos of Frame Sheets",
+    "added": "2026-12-22"
+  },
+  {
     "repo": "AllenAI2014/remotion-guofeng-starter",
     "name": "国风纸片动画",
     "name_en": "Chinese-Style Paper Animation",
@@ -9457,6 +10420,25 @@
     "archived": false,
     "gh_desc": "国风纸片动画：Remotion 风格资产库 + 制作流程 Skill。给 AI 一首诗/成语，照这套国风纸片拼贴风格从零出片，全程代码渲染不进剪辑。",
     "added": "2026-11-04"
+  },
+  {
+    "repo": "GBillotey/Fractalshades",
+    "name": "Fractalshades",
+    "tags": [
+      "fractal",
+      "math"
+    ],
+    "lang": "Python",
+    "use": "分形放大影片",
+    "use_en": "Fractal zoom films",
+    "desc": "用 Python 脚本做分形深度放大，能放大到 10 的 2000 次方以上，自带推进和平移镜头的影片接口。",
+    "desc_en": "Python scripts for deep fractal zooms, past 10^2000, with a built-in movie API for zoom and pan shots.",
+    "license": "MIT",
+    "stars": 37,
+    "pushed_at": "2026-08-30",
+    "archived": false,
+    "gh_desc": "Arbitrary-precision fractal explorer - Python package",
+    "added": "2026-12-22"
   },
   {
     "repo": "Mattbusel/proof-engine",
@@ -9512,6 +10494,47 @@
     "archived": false,
     "gh_desc": "Rewrite of the \"Falling Sand\" game with Vulkan.",
     "added": "2026-11-04"
+  },
+  {
+    "repo": "aaronfbianchi/LSaO-visualizer",
+    "name": "LSaO Visualizer",
+    "tags": [
+      "scope",
+      "audio"
+    ],
+    "lang": "Python",
+    "use": "音乐可视化 · 视频素材",
+    "use_en": "Music visualization · Video assets",
+    "desc": "把一首歌导出成黑底白线的可视化视频：XY 示波器、矢量示波器、波形、克拉尼图形等十多种，适合再进剪辑软件叠加。",
+    "desc_en": "Exports a song as white-on-black visualizer video: XY oscilloscope, vectorscope, waveforms, Chladni figures and more. Made to be layered in a video editor.",
+    "license": "GPL-3.0",
+    "stars": 29,
+    "pushed_at": "2026-11-27",
+    "archived": false,
+    "gh_desc": "LSaO Visualizer: Extremely violent and fast audio visualization tool",
+    "added": "2026-12-22"
+  },
+  {
+    "repo": "anvaka/vector-space-adventure",
+    "name": "Vector Space Adventure",
+    "tags": [
+      "flow",
+      "3d"
+    ],
+    "lang": "JavaScript（WebGPU）",
+    "lang_en": "JavaScript (WebGPU)",
+    "use": "3D 流场",
+    "use_en": "3D flow fields",
+    "desc": "开着飞船在三维、四维矢量场里飞，按住鼠标就放出一束束线，看它们顺着场流动。",
+    "desc_en": "Fly a spaceship through 3D and 4D vector fields. Hold the mouse to release lines and watch them follow the field.",
+    "note": "需要支持 WebGPU 的浏览器。",
+    "note_en": "Needs a browser with WebGPU.",
+    "license": "MIT",
+    "stars": 29,
+    "pushed_at": "2026-11-22",
+    "archived": false,
+    "gh_desc": "WebGPU space ship simulator to fly through 3D/4D vector fields",
+    "added": "2026-12-22"
   },
   {
     "repo": "vdesmond/attractors",

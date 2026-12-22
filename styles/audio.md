@@ -6,7 +6,7 @@
 
 > 频谱、波形、MilkDrop 式随音乐律动
 
-26 个在更新的项目 · [在网页版里筛选这种画风](https://syydaniel.github.io/awesome-code-animation/?lang=zh&style=audio#table-sec) · 相近的画风：[着色器 · 迷幻光影](shader.md)、[生成艺术 · 几何](gen.md)、[Live Coding · VJ](live.md)
+31 个在更新的项目 · [在网页版里筛选这种画风](https://syydaniel.github.io/awesome-code-animation/?lang=zh&style=audio#table-sec) · 相近的画风：[着色器 · 迷幻光影](shader.md)、[Live Coding · VJ](live.md)、[示波器 · 矢量光线](scope.md)
 
 ## 核心：先用这几个
 
@@ -19,7 +19,7 @@
 | **[audioMotion](https://github.com/hvianna/audioMotion-analyzer)** | 高分辨率实时频谱分析器，柱状、圆形等频谱样式可调。<br><sub>适合：音乐可视化 · 也在：[数据可视化动画](../styles/data.md)</sub><br><sub>⚠️ AGPL-3.0：用在对外提供的网络服务里时，需要公开修改后的源码。</sub> | JavaScript<br><sub>AGPL-3.0</sub> | 987 | 2026‑07 |
 | **[wavesurfer.js](https://github.com/katspaugh/wavesurfer.js)** | 网页音频波形绘制与播放，可做波形动画和音频编辑界面。<br><sub>适合：音频波形</sub> | TypeScript<br><sub>BSD-3-Clause</sub> | 10.5k | 2026‑12 |
 
-## 其他在更新的工具 · 19
+## 其他在更新的工具 · 23
 
 | 项目 | 能做什么 | 写法和许可证 | 星数 | 更新 |
 | --- | --- | --- | ---: | --- |
@@ -39,15 +39,20 @@
 | **[modV](https://github.com/vcync/modV)** | 模块化的音乐可视化和 VJ 工具，用 JavaScript 和着色器写模块。<br><sub>适合：VJ · 音乐可视化 · 也在：[Live Coding · VJ](../styles/live.md)</sub> | JavaScript<br><sub>MIT</sub> | 498 | 2026‑02 |
 | **[Open Cubic Player](https://github.com/mywave82/opencubicplayer)** | 老牌 DOS 播放器的 Unix 版，播放 MOD、S3M 等 tracker 音乐，附带复古可视化。<br><sub>适合：复古音乐可视化 · 也在：[Demoscene 演示场景](../styles/demoscene.md)、[ASCII · 终端](../styles/ascii.md)</sub> | C<br><sub>GPL-2.0</sub> | 458 | 2026‑08 |
 | **[Infinite](https://github.com/n1m21n/Infinite)** | 开源视听工作站：画面、音乐和代码连在同一张节点图上，GPU 合成、程序化 3D 和合成器可以互相调制。<br><sub>适合：视听现场 · MV · 也在：[Live Coding · VJ](../styles/live.md)、[3D 渲染](../styles/3d.md)</sub> | C++ / 节点连线<br><sub>见仓库</sub> | 369 | 2026‑12 |
+| **[Toaster](https://github.com/StopBanning/toaster)** | 电脑放什么歌，它就边听边写成会亮的代码，后面配多米诺、星球这些跟着鼓点动的画面。<br><sub>适合：音乐可视化 · 现场 · 也在：[Live Coding · VJ](../styles/live.md)</sub><br><sub>⚠️ 地球和 backrooms 两个背景是下载的现成视频，其他场景由代码画。</sub> | JavaScript<br><sub>MIT</sub> | 339 | 2026‑12 |
+| **[Geiss](https://github.com/geissomatik/geiss)** | Winamp 年代的经典迷幻可视化，颜色跟着音乐流动扭曲，现在能看源码自己编译。<br><sub>适合：音乐可视化 · 屏保 · 也在：[着色器 · 迷幻光影](../styles/shader.md)</sub><br><sub>⚠️ 只支持 Windows。</sub> | C++<br><sub>BSD-3-Clause</sub> | 284 | 2026‑10 |
 | **[Remotion 音频图模板](https://github.com/remotion-dev/template-audiogram)** | Remotion 官方模板：把播客音频做成带波形和字幕的短视频。<br><sub>适合：短视频 · 播客 · 也在：[短视频 · 字幕 · 快剪](../styles/short.md)</sub><br><sub>⚠️ 授权条款同 Remotion。</sub> | React / TS<br><sub>Remotion 许可</sub> | 283 | 2026‑11 |
 | **[Radiance](https://github.com/zbanks/radiance)** | 给 VJ 用的视频艺术软件：节拍检测、着色器效果链、GIF 和视频素材混合。<br><sub>适合：VJ · 也在：[Live Coding · VJ](../styles/live.md)、[着色器 · 迷幻光影](../styles/shader.md)</sub> | C++<br><sub>见仓库</sub> | 249 | 2026‑04 |
+| **[AI Visualizer](https://github.com/jaredrhod/ai-visualizer)** | 四个全屏科幻画面：会通电的电路板、粒子光球、数字雨人脸和星座大脑，跟着语音律动，有演示模式可以直接看。<br><sub>适合：语音可视化 · 直播画面 · 也在：[科幻 HUD · 赛博界面](../styles/scifi.md)</sub><br><sub>⚠️ AGPL-3.0。数字雨里的人脸默认是作者的 AI 肖像图，可以换掉，其余都是 canvas 画的。</sub> | HTML / Canvas<br><sub>AGPL-3.0</sub> | 131 | 2026‑08 |
 | **[Oscillody](https://github.com/Akosmo/Oscillody)** | 示波器风格的音频可视化软件：最多导入 4 条分轨，实时画出波形，调好样式后直接导出视频。<br><sub>适合：示波器波形 · 音乐可视化 · 也在：[示波器 · 矢量光线](../styles/scope.md)</sub> | GDScript（Godot）<br><sub>GPL-3.0</sub> | 57 | 2026‑12 |
+| **[LSaO Visualizer](https://github.com/aaronfbianchi/LSaO-visualizer)** | 把一首歌导出成黑底白线的可视化视频：XY 示波器、矢量示波器、波形、克拉尼图形等十多种，适合再进剪辑软件叠加。<br><sub>适合：音乐可视化 · 视频素材 · 也在：[示波器 · 矢量光线](../styles/scope.md)</sub> | Python<br><sub>GPL-3.0</sub> | 29 | 2026‑11 |
 
-## 让 AI 写代码的技能和作品 · 1
+## 让 AI 写代码的技能和作品 · 2
 
 | 项目 | 能做什么 | 写法和许可证 | 星数 | 更新 |
 | --- | --- | --- | ---: | --- |
 | **[Opus Video Skills](https://github.com/tuzhechen2005/opus-video-skills)** | 给 Claude Opus 用的做视频技能，每一帧画面和每一个音符都用代码生成。<br><sub>适合：短片 · MV · 也在：[扁平 MG 动效](../styles/mg.md)</sub> | JavaScript<br><sub>见仓库</sub> | 652 | 2026‑11 |
+| **[Motion Graphics MV (No Image)](https://github.com/makevoid/motion-graphics-music-video-skill-noimage)** | 给它一首歌，做成大字和图形踩着节拍走的 MV，用 Mac 自带的图形库画。<br><sub>适合：MV · 也在：[动态文字 · 歌词](../styles/type.md)、[扁平 MG 动效](../styles/mg.md)</sub><br><sub>⚠️ 只支持 macOS；可选的 fal 只用来做音频。</sub> | Swift / Ruby<br><sub>MIT</sub> | 59 | 2026‑11 |
 
 <sub>许可证写「见仓库」的，是 GitHub 没能自动识别，商用前请到仓库里核对原文。</sub>
 

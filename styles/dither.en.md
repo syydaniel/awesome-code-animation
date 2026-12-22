@@ -6,7 +6,7 @@
 
 > Black-and-white dither dots, with an old Mac and Return of the Obra Dinn feel
 
-6 active projects · [Filter this style on the web version](https://syydaniel.github.io/awesome-code-animation/?lang=en&style=dither#table-sec) · Close to: [Pixel & Retro](pixel.en.md), [Shaders & Psychedelic](shader.en.md), [3D](3d.en.md)
+8 active projects · [Filter this style on the web version](https://syydaniel.github.io/awesome-code-animation/?lang=en&style=dither#table-sec) · Close to: [Pixel & Retro](pixel.en.md), [3D](3d.en.md), [Shaders & Psychedelic](shader.en.md)
 
 ## Core: start with these
 
@@ -16,6 +16,13 @@
 | **[hitherdither](https://github.com/hbldh/hitherdither)** | Python dithering algorithm library with support for arbitrary palettes. For limited-color pixel looks and retro print textures.<br><sub>Good for: Dithering assets · Also in: [Pixel & Retro](../styles/pixel.en.md)</sub> | Python<br><sub>MIT</sub> | 261 | 2026‑12 |
 | **[ditherwave](https://github.com/sahilsaini5/ditherwave)** | WebGL2 dithering component under 8KB: Bayer, halftone, ASCII, and error diffusion.<br><sub>Good for: Web effects · Also in: [Shaders & Psychedelic](../styles/shader.en.md)</sub> | React / WebGL2<br><sub>MIT</sub> | 92 | 2026‑04 |
 | **[Dither Guy](https://github.com/manoelpiovesan/dither-guy)** | An open-source alternative to Dither Boy: applies Bayer, Floyd-Steinberg and other dithering to images and video for a low-colour retro display look.<br><sub>Good for: Dithering · Retro look · Also in: [Pixel & Retro](../styles/pixel.en.md)</sub> | Python<br><sub>GPL-3.0</sub> | 283 | 2026‑11 |
+
+## Other active tools · 2
+
+| Project | What it does | Written in, license | Stars | Updated |
+| --- | --- | --- | ---: | --- |
+| **[Pixel-art Gaussian Splats](https://github.com/cobanov/pixelart-gaussiansplat)** | 3D pixel art you can orbit, with outlines, few colors and clean edges. Write a scene in a few dozen lines, or convert an existing 3D model.<br><sub>Good for: 3D pixel art · Also in: [Pixel & Retro](../styles/pixel.en.md), [3D](../styles/3d.en.md)</sub><br><sub>⚠️ The creature models in the examples come from a game and are not covered by the MIT license.</sub> | JavaScript (three.js)<br><sub>MIT</sub> | 208 | 2026‑11 |
+| **[Ditherer](https://github.com/gyng/ditherer)** | A filter bench in the browser: stack dithering, palette reduction, glitch, VHS and print looks, let music drive the settings, and export GIF or video.<br><sub>Good for: Image and video filters · VJ · Also in: [Glitch & Post FX](../styles/glitch.en.md), [VHS & Analog](../styles/vhs.en.md)</sub> | TypeScript (WebGL2 / WASM)<br><sub>MIT</sub> | 102 | 2026‑10 |
 
 ## Skills and films where AI writes the code · 2
 

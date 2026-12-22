@@ -6,7 +6,7 @@
 
 > Equations, axes and geometric transforms on a 3Blue1Brown-style dark canvas
 
-21 active projects · [Filter this style on the web version](https://syydaniel.github.io/awesome-code-animation/?lang=en&style=math#table-sec) · Close to: [Code & Terminal Demo](code.en.md), [Data Animation](data.en.md), [3D](3d.en.md)
+22 active projects · [Filter this style on the web version](https://syydaniel.github.io/awesome-code-animation/?lang=en&style=math#table-sec) · Close to: [Code & Terminal Demo](code.en.md), [Data Animation](data.en.md), [Fractals & Chaos](fractal.en.md)
 
 ## Core: start with these
 
@@ -18,7 +18,7 @@
 | **[Mafs](https://github.com/stevenpetryk/mafs)** | React components for interactive math: coordinate planes, function plots, vectors. Build draggable math explainer animations.<br><sub>Good for: Interactive math</sub> | React<br><sub>MIT</sub> | 3.5k | 2026‑11 |
 | **[Code2Video](https://github.com/showlab/Code2Video)** | Academic project: has a large language model write Manim code to automatically generate educational explainer videos, with every frame rendered by code.<br><sub>Good for: Explainer videos</sub> | Python<br><sub>MIT</sub> | 2.6k | 2026‑11 |
 
-## Other active tools · 9
+## Other active tools · 10
 
 | Project | What it does | Written in, license | Stars | Updated |
 | --- | --- | --- | ---: | --- |
@@ -31,6 +31,7 @@
 | **[manim-physics](https://github.com/Matheart/manim-physics)** | Physics simulation extension for Manim: rigid bodies, electromagnetic fields, waves, pendulums, and other physics animations.<br><sub>Good for: Explainer videos · Also in: [Particles & Physics](../styles/particle.en.md)</sub> | Python<br><sub>MIT</sub> | 416 | 2026‑10 |
 | **[manim-voiceover](https://github.com/ManimCommunity/manim-voiceover)** | Adds voiceover to Manim animations, syncing animation timing to the speech automatically.<br><sub>Good for: Explainer videos</sub> | Python<br><sub>MIT</sub> | 337 | 2026‑06 |
 | **[Fractal Garden](https://github.com/trebeljahr/fractal-garden)** | 62 fractals in the browser: zoom into the Mandelbrot set, fly through a Menger sponge or write your own L-systems, each with an explainer.<br><sub>Good for: Fractals · Math art · Also in: [Fractals & Chaos](../styles/fractal.en.md)</sub> | TypeScript<br><sub>MIT</sub> | 170 | 2026‑11 |
+| **[Fractalshades](https://github.com/GBillotey/Fractalshades)** | Python scripts for deep fractal zooms, past 10^2000, with a built-in movie API for zoom and pan shots.<br><sub>Good for: Fractal zoom films · Also in: [Fractals & Chaos](../styles/fractal.en.md)</sub> | Python<br><sub>MIT</sub> | 37 | 2026‑08 |
 
 ## Skills and films where AI writes the code · 7
 

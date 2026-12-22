@@ -6,7 +6,7 @@
 
 > 几 KB 代码做出的实时短片、正弦滚动字幕和彩虹条
 
-3 个在更新的项目 · [在网页版里筛选这种画风](https://syydaniel.github.io/awesome-code-animation/?lang=zh&style=demoscene#table-sec) · 相近的画风：[着色器 · 迷幻光影](shader.md)、[Live Coding · VJ](live.md)、[音乐可视化](audio.md)
+7 个在更新的项目 · [在网页版里筛选这种画风](https://syydaniel.github.io/awesome-code-animation/?lang=zh&style=demoscene#table-sec) · 相近的画风：[着色器 · 迷幻光影](shader.md)、[Live Coding · VJ](live.md)、[像素 · 复古](pixel.md)
 
 ## 核心：先用这几个
 
@@ -15,6 +15,15 @@
 | **[TIC-80](https://github.com/nesbox/TIC-80)** | 幻想主机（240×136 像素、16 色），demoscene 小体积作品和直播 Byte Jam 常用。<br><sub>适合：像素动画 · 现场 · 也在：[像素 · 复古](../styles/pixel.md)、[Live Coding · VJ](../styles/live.md)</sub> | Lua / JS 等<br><sub>MIT</sub> | 6.2k | 2026‑12 |
 | **[Shader Minifier](https://github.com/laurentlb/shader-minifier)** | 把 GLSL / HLSL 代码压缩到最小，4KB、64KB 小体积 demo 的必备工具。<br><sub>适合：Demoscene · 也在：[着色器 · 迷幻光影](../styles/shader.md)</sub> | F#<br><sub>Apache-2.0</sub> | 589 | 2026‑12 |
 | **[Open Cubic Player](https://github.com/mywave82/opencubicplayer)** | 老牌 DOS 播放器的 Unix 版，播放 MOD、S3M 等 tracker 音乐，附带复古可视化。<br><sub>适合：复古音乐可视化 · 也在：[音乐可视化](../styles/audio.md)、[ASCII · 终端](../styles/ascii.md)</sub> | C<br><sub>GPL-2.0</sub> | 458 | 2026‑08 |
+
+## 其他在更新的工具 · 4
+
+| 项目 | 能做什么 | 写法和许可证 | 星数 | 更新 |
+| --- | --- | --- | ---: | --- |
+| **[Dwitter](https://github.com/lionleaf/dwitter)** | 140 个字符以内的 JavaScript 动画社区，适合看别人怎么用一行代码画出会动的画面，自己也能写了发上去。<br><sub>适合：灵感 · 练手 · 也在：[生成艺术 · 几何](../styles/gen.md)</sub><br><sub>⚠️ 仓库是网站源码，看作品直接去 dwitter.net。</sub> | JavaScript / Python<br><sub>Apache-2.0</sub> | 805 | 2026‑12 |
+| **[Rocket（音画同步工具）](https://github.com/rocket/rocket)** | demo 圈常用的音画同步工具：在像 tracker 一样的表格里打关键帧，镜头、颜色和特效就跟着音乐走。<br><sub>适合：音画同步 · 也在：[Live Coding · VJ](../styles/live.md)</sub><br><sub>⚠️ 只管时间轴和参数，画面要自己写。</sub> | C++ / C / JavaScript<br><sub>Zlib</sub> | 395 | 2026‑11 |
+| **[MinimalGL](https://github.com/yosshin4004/minimal_gl)** | 做 4KB 小短片的工具：画面和声音各写一个着色器，边改边看，打包成单个 exe，也能存成连续图片再合成视频。<br><sub>适合：4KB 小短片 · 也在：[着色器 · 迷幻光影](../styles/shader.md)</sub><br><sub>⚠️ 只支持 Windows，打包要装 Visual Studio；文档是日文。</sub> | C / GLSL（Windows）<br><sub>Apache-2.0</sub> | 83 | 2026‑12 |
+| **[Second Reality（JavaScript 重写版）](https://github.com/covalichou/second-reality-js)** | 1993 年 DOS 经典 demo《Second Reality》的网页版，打开就能看，源码里讲了主要特效的做法。<br><sub>适合：经典重制 · 学特效 · 也在：[像素 · 复古](../styles/pixel.md)</sub><br><sub>⚠️ 仓库没写许可证，学做法可以，别直接搬代码。</sub> | JavaScript<br><sub>见仓库</sub> | 70 | 2026‑02 |
 
 <sub>许可证写「见仓库」的，是 GitHub 没能自动识别，商用前请到仓库里核对原文。</sub>
 

@@ -6,7 +6,7 @@
 
 > 扁平图形、弹性缓动、形状变换
 
-98 个在更新的项目 · [在网页版里筛选这种画风](https://syydaniel.github.io/awesome-code-animation/?lang=zh&style=mg#table-sec) · 相近的画风：[动态文字 · 歌词](type.md)、[短视频 · 字幕 · 快剪](short.md)、[3D 渲染](3d.md)
+108 个在更新的项目 · [在网页版里筛选这种画风](https://syydaniel.github.io/awesome-code-animation/?lang=zh&style=mg#table-sec) · 相近的画风：[动态文字 · 歌词](type.md)、[短视频 · 字幕 · 快剪](short.md)、[3D 渲染](3d.md)
 
 ## 核心：先用这几个
 
@@ -19,7 +19,7 @@
 | **[Motion](https://github.com/motiondivision/motion)** | 原 Framer Motion，React 和 JS 动画库，弹簧、手势、布局过渡都很顺手。<br><sub>适合：网页动效</sub> | React / JS<br><sub>MIT</sub> | 37.1k | 2026‑12 |
 | **[mo.js](https://github.com/mojs/mojs)** | 专做 Motion Graphics 的 JS 库：爆裂、波纹、形状弹出等 MG 小动效。<br><sub>适合：特效素材</sub> | JavaScript<br><sub>MIT</sub> | 19k | 2026‑07 |
 
-## 其他在更新的工具 · 31
+## 其他在更新的工具 · 32
 
 | 项目 | 能做什么 | 写法和许可证 | 星数 | 更新 |
 | --- | --- | --- | ---: | --- |
@@ -47,6 +47,7 @@
 | **[Astrofox](https://github.com/astrofox-io/astrofox)** | 把音频做成可视化视频的动效软件：频谱、波形、文字、3D 图层可组合导出。<br><sub>适合：音乐可视化 · MV · 也在：[音乐可视化](../styles/audio.md)</sub><br><sub>⚠️ 以图形界面为主。</sub> | TypeScript（图形界面）<br><sub>MIT</sub> | 2k | 2026‑12 |
 | **[Animotion](https://github.com/animotionjs/animotion)** | 用 Svelte 写带动画的演示，代码高亮过渡、元素补间都很顺。<br><sub>适合：讲解视频 · 演讲 · 也在：[代码演示风](../styles/code.md)</sub> | Svelte<br><sub>MIT</sub> | 1.8k | 2026‑07 |
 | **[Liquid Logo](https://github.com/paper-design/liquid-logo)** | Paper 团队的小工具：把 Logo 变成流动的液态金属动画。<br><sub>适合：Logo 动效 · 也在：[液态玻璃 · 玻璃拟态](../styles/liquid.md)、[着色器 · 迷幻光影](../styles/shader.md)</sub> | TypeScript<br><sub>见仓库</sub> | 1.6k | 2026‑04 |
+| **[GitHub Unwrapped](https://github.com/remotion-dev/github-unwrapped)** | Remotion 官方的年度回顾：读一个人的 GitHub 数据，做成一支火箭主题的短片。<br><sub>适合：年度回顾视频 · 也在：[短视频 · 字幕 · 快剪](../styles/short.md)、[数据可视化动画](../styles/data.md)</sub><br><sub>⚠️ 自己部署要配 AWS 和 MongoDB；配乐版权要另外买，公司用 Remotion 需付费授权。</sub> | TypeScript（Remotion）<br><sub>MIT</sub> | 1.4k | 2026‑12 |
 | **[Rive 运行时](https://github.com/rive-app/rive-wasm)** | Rive 动画的网页运行时，带状态机的矢量交互动画，用代码控制状态切换。<br><sub>适合：交互动画</sub><br><sub>⚠️ 动画通常在 Rive 编辑器里做，编辑器本身不开源。</sub> | TypeScript<br><sub>MIT</sub> | 1.1k | 2026‑12 |
 | **[dotLottie Web](https://github.com/LottieFiles/dotlottie-web)** | LottieFiles 官方的 Lottie / dotLottie 网页播放器，基于 Rust + WASM，性能更好。<br><sub>适合：特效素材 · 网页动画</sub> | TypeScript<br><sub>MIT</sub> | 982 | 2026‑12 |
 | **[snapcn](https://github.com/shadcn-labs/snapcn)** | 做产品演示视频的 Remotion 组件库：AI 对话流、终端、设备外框、字幕等镜头，用 shadcn 命令装进项目。<br><sub>适合：产品演示视频 · 也在：[短视频 · 字幕 · 快剪](../styles/short.md)、[代码演示风](../styles/code.md)</sub> | TypeScript（Remotion）<br><sub>MIT</sub> | 807 | 2026‑12 |
@@ -55,7 +56,7 @@
 | **[drawsvg](https://github.com/cduck/drawsvg)** | 用 Python 生成 SVG 图形和动画，可以在 Jupyter 里交互预览。<br><sub>适合：SVG 动画 · 也在：[数据可视化动画](../styles/data.md)</sub> | Python<br><sub>MIT</sub> | 704 | 2026‑11 |
 | **[Remotion Bits](https://github.com/av/remotion-bits)** | Remotion 的现成动画组件：文字特效、渐变转场、粒子、3D 场景、图表等，可以按需拷进项目。<br><sub>适合：MG 组件 · 短视频 · 也在：[动态文字 · 歌词](../styles/type.md)、[粒子 · 流体 · 物理](../styles/particle.md)</sub><br><sub>⚠️ 非 Remotion 官方项目。</sub> | TypeScript（Remotion）<br><sub>MIT</sub> | 531 | 2026‑09 |
 
-## 让 AI 写代码的技能和作品 · 61
+## 让 AI 写代码的技能和作品 · 70
 
 | 项目 | 能做什么 | 写法和许可证 | 星数 | 更新 |
 | --- | --- | --- | ---: | --- |
@@ -75,13 +76,16 @@
 | **[reanimate](https://github.com/NiazMorshed2007/reanimate)** | Claude Code 技能：逐帧拆解任何一段动画，再用代码复刻，并逐帧验证复刻得像不像。<br><sub>适合：复刻动画</sub> | JavaScript<br><sub>MIT</sub> | 4.2k | 2026‑10 |
 | **[Bang Motion](https://github.com/bangtutorial/bang-motion)** | 浏览器动效技能：片头、宣传片、转场、动态文字，五种风格。<br><sub>适合：片头 · 宣传片 · 也在：[动态文字 · 歌词](../styles/type.md)</sub><br><sub>⚠️ 可选的 After Effects 卡通讲解要通过 Higgsfield 桥接；默认流程是浏览器里的代码动画。</sub> | HTML<br><sub>MIT</sub> | 3.9k | 2026‑09 |
 | **[huashu-motion](https://github.com/alchaincyf/huashu-motion)** | 国人作品：让 AI 编程助手做产品发布片，自己写配乐，可以指着画面改。<br><sub>适合：产品宣传片 · 也在：[3D 渲染](../styles/3d.md)</sub> | JavaScript<br><sub>MIT</sub> | 3.8k | 2026‑12 |
+| **[cinecode](https://github.com/sarpstar/cinecode)** | 一句话做成代码短片：版画里的邮政火车、定格的海浪、波普高塔，也能做纪录片。<br><sub>适合：短片 · 纪录片 · 也在：[3D 渲染](../styles/3d.md)、[手绘 · 白板 · 水彩](../styles/hand.md)</sub><br><sub>⚠️ 纪录片会用公开档案里的照片和影像；只有你开口要，才会用你自己接的生图工具。README 主要是土耳其文，有中文版。</sub> | Python / JavaScript<br><sub>MIT</sub> | 3.6k | 2026‑12 |
 | **[motion-skills](https://github.com/iart-ai/motion-skills)** | 50 个 AI 编程助手技能：动态文字、数据可视化、讲解视频、竖屏短视频、WebGL、Manim。<br><sub>适合：各类视频</sub> | Markdown 技能<br><sub>MIT</sub> | 3.5k | 2026‑12 |
 | **[P(doom) MV](https://github.com/JohnHeibel/PDoomVideo)** | Claude Opus 5.5 写代码做出的音乐 MV《I'm Upping My P(doom)》完整源码。<br><sub>适合：MV · 也在：[动态文字 · 歌词](../styles/type.md)</sub> | JavaScript<br><sub>见仓库</sub> | 3.1k | 2026‑09 |
 | **[Pixel2Motion](https://github.com/nolangz/pixel2motion)** | 把位图 Logo 转成干净的 SVG，再做成 Logo 动画和视频预览。<br><sub>适合：Logo 动画</sub> | Python / SVG<br><sub>MIT</sub> | 2.8k | 2026‑12 |
+| **[vork](https://github.com/voyager-so/vork)** | AI 写场景，本机显卡渲染成片：光线追踪的玻璃金属、水、火、烟，也能做字幕图表。<br><sub>适合：3D 短片 · 特效 · 也在：[3D 渲染](../styles/3d.md)、[写实光追](../styles/raytrace.md)</sub><br><sub>⚠️ 需要 Apple 芯片的 Mac，或较新的 NVIDIA / AMD 显卡；云端渲染要付费，可以不用。</sub> | Rust<br><sub>MIT OR Apache-2.0</sub> | 2.8k | 2026‑12 |
 | **[motionmaxxing](https://github.com/Tejashmakwana/motionmaxxing)** | Agent 技能：做发布片、产品宣传和动态文字短片。先抓品牌、定一个只有这个品牌能用的点子，再按从 53 个专业镜头里逐帧量出来的节奏做动效，渲染后自己看帧、逐项过检查。<br><sub>适合：发布片 · 产品宣传 · 动态文字 · 也在：[动态文字 · 歌词](../styles/type.md)</sub> | JavaScript（HyperFrames + GSAP）<br><sub>Apache-2.0</sub> | 2.3k | 2026‑10 |
 | **[Kubai Icons](https://github.com/kubai087/kubai-icons)** | Agent 技能：按同一种手法画带动效的 SVG 图标，给它一个产品，它画出这个产品需要的整套图标；附 2,800 多个现成图标，React、Vue 和纯 SVG 都能用。<br><sub>适合：动画图标</sub><br><sub>⚠️ 图标库是 MIT 许可；技能本身用的是作者自定的 Kubai Icons License（源码可看），使用前先读条款。</sub> | JavaScript / TypeScript（SVG）<br><sub>见仓库</sub> | 2.3k | 2026‑12 |
 | **[代码动画画风提示词](https://github.com/XiaoyeCodes/code-animation-prompts)** | 341 种代码动画画风提示词和 196 张参考静帧，带离线挑选器，可装成 Claude Code / Codex 技能。<br><sub>适合：画风提示词</sub> | HTML / 技能<br><sub>见仓库</sub> | 2.1k | 2026‑11 |
 | **[Cinematic Skill](https://github.com/Moh4696/cinematic-skill)** | Agent 技能：做带旁白的纪录短片。一个连续镜头扫过照片、地图和卡片，印章、划线、数字滚动卡在旁白说到的那个词上，每一帧都由 Skia 代码画出来。<br><sub>适合：带旁白的纪录短片 · 讲解片</sub><br><sub>⚠️ 画面里的照片是它找来的公版图，不是生成的。</sub> | Python（Skia）<br><sub>MIT</sub> | 2.1k | 2026‑11 |
+| **[vibe-knowledge-film](https://github.com/HeyChengC/vibe-knowledge-film)** | 做抖音上那种知识短片，两种画风：深色空间一路推进的「夜曲」，纸偶舞台式的「寓言」。<br><sub>适合：知识短视频 · 也在：[动态文字 · 歌词](../styles/type.md)</sub><br><sub>⚠️ stim_B 和 info_C 两段示例临摹了别人的短片，版权归原作者，不要直接发布。</sub> | JavaScript / Python<br><sub>MIT</sub> | 2.1k | 2026‑12 |
 | **[AI Animation Skills](https://github.com/Unclecheng-li/AI_Animation)** | 17 个让 AI 编程助手写单文件 HTML 动画的技能：PPT 式讲解、流程图、网络协议、动态架构图、分镜演示等。<br><sub>适合：讲解演示 · 原理动画 · 也在：[数据可视化动画](../styles/data.md)</sub> | HTML / 技能<br><sub>MIT</sub> | 2k | 2026‑12 |
 | **[Claude Remotion Skill](https://github.com/haidrrrry/claude-remotion-skill)** | 教 Claude Code、Claude Desktop 写 Remotion 视频的开源技能。<br><sub>适合：短视频</sub> | TypeScript<br><sub>MIT</sub> | 1.9k | 2026‑12 |
 | **[Motion Graphics Skills](https://github.com/Barty-Bart/motion-graphics)** | 给 Claude Code 和 Codex 用的动态图形技能合集。<br><sub>适合：MG 动画</sub> | HTML / 技能<br><sub>见仓库</sub> | 1.9k | 2026‑10 |
@@ -91,6 +95,7 @@
 | **[Rossark Motion](https://github.com/rossark0/rossark-motion-skill)** | Claude Code 技能：把任意 SVG 做成 60 帧的专业动画。<br><sub>适合：SVG 动画</sub> | Swift / SVG<br><sub>MIT</sub> | 1.1k | 2026‑12 |
 | **[genjutsu](https://github.com/AThevon/genjutsu)** | 给 Claude Code、claude.ai 用的创意编程技能：动效、微交互和设计感。<br><sub>适合：创意编程 · 也在：[生成艺术 · 几何](../styles/gen.md)</sub> | Python / 技能<br><sub>见仓库</sub> | 1k | 2026‑12 |
 | **[归藏产品宣传片](https://github.com/op7418/guizang-product-video-skill)** | 归藏的宣传片技能：复用产品的真实组件和设计语言，用代码做软件更新宣传片，含文案、配乐和配音。<br><sub>适合：软件宣传片</sub> | Python<br><sub>AGPL-3.0</sub> | 1k | 2026‑10 |
+| **[make-the-film](https://github.com/JamesDimachkie/make-the-film)** | 只有 57 行的技能：让 AI 从零写渲染器和配乐，水墨、体素、黏土、毛发都试过。<br><sub>适合：短片 · 也在：[生成艺术 · 几何](../styles/gen.md)、[着色器 · 迷幻光影](../styles/shader.md)</sub><br><sub>⚠️ 复杂画面建议用 NVIDIA 显卡，没有显卡也能做 2D 和像素。</sub> | Python / GLSL<br><sub>Apache-2.0</sub> | 977 | 2026‑12 |
 | **[Claude Motion Design](https://github.com/howseen-ai/claude-motion-design)** | 纯代码动效视频技能：HTML + Playwright + ffmpeg，全程不用 AI 生成画面。<br><sub>适合：MG 视频</sub> | Python<br><sub>MIT</sub> | 976 | 2026‑10 |
 | **[motion-web](https://github.com/feitangyuan/motion-web)** | onetake 作者的另一套技能：用原生 three.js、Canvas、WebGL 做动效优先的创意网站。<br><sub>适合：动效网站 · 也在：[3D 渲染](../styles/3d.md)</sub> | HTML / JS<br><sub>见仓库</sub> | 911 | 2026‑11 |
 | **[Content Studio（design-agent）](https://github.com/langchain-ai/design-agent)** | LangChain 开源的设计 agent：在聊天里提需求，产出符合品牌规范的静图、幻灯片、图表和动效短片；视频用 HyperFrames 搭，由代码渲染、检查和交付。<br><sub>适合：品牌物料 · 发布片 · 也在：[数据可视化动画](../styles/data.md)</sub><br><sub>⚠️ 基于 Deep Agents，完整部署要接 Slack，本地可以不带 key 试用。图片生成是可选功能，需要自己的 OpenAI 或 Google key。</sub> | JavaScript / Python（HyperFrames）<br><sub>Apache-2.0</sub> | 841 | 2026‑12 |
@@ -105,13 +110,16 @@
 | **[xilo-opus-video](https://github.com/Kianzzz/xilo-opus-video)** | 国人作品：用 Claude Opus 写代码做视频，先给三个方案和预览，确认后逐帧渲染成片。<br><sub>适合：短片 · 也在：[3D 渲染](../styles/3d.md)</sub> | Python<br><sub>MIT</sub> | 496 | 2026‑09 |
 | **[What If Animation](https://github.com/kelano86/what-if-animation)** | 输入一个「如果……会怎样」的话题，出一支完整的讲解动画，不用图像或视频模型。<br><sub>适合：讲解短片</sub> | TypeScript<br><sub>MIT</sub> | 480 | 2026‑10 |
 | **[lemo-wake](https://github.com/lemomo-ai/lemo-wake)** | 给 Claude Code 一张图，它把文字、物体和人物拆开用代码重建，做成约 5 秒、首尾无缝的循环动图。<br><sub>适合：照片动图 · Logo 动效 · 也在：[短视频 · 字幕 · 快剪](../styles/short.md)</sub><br><sub>⚠️ 代码和文档用 CC BY-NC 4.0，不能商用。可选的本地小模型负责抠图、估深度和补背景（LaMa），下载前会先询问；不用图像生成。</sub> | Python / HTML<br><sub>见仓库</sub> | 473 | 2026‑10 |
+| **[animation-styles](https://github.com/deenukhan/animation-styles)** | 同一段倒茶动画用 39 种画风各画一遍：黑板、蓝图、水彩、浮世绘，可以换成自己的故事。<br><sub>适合：画风对照 · 短视频 · 也在：[手绘 · 白板 · 水彩](../styles/hand.md)、[像素 · 复古](../styles/pixel.md)</sub> | TypeScript（Remotion）<br><sub>MIT</sub> | 473 | 2026‑12 |
 | **[iso-figure](https://github.com/MrBongoC/ai-iso-skill)** | Claude 技能：说出一个物件，得到一个 HTML 文件，里面是细线等距图，按下零件会动、会出数字或声音。<br><sub>适合：等距插图 · 交互动画 · 也在：[等距 · 体素](../styles/iso.md)</sub> | SVG / 技能<br><sub>MIT</sub> | 409 | 2026‑10 |
 | **[shipvideo](https://github.com/diggerhq/shipvideo)** | 贴一个网址或一句话，Opus 写 HTML、云端渲染，得到 20–40 秒的发布视频，不用视频模型。<br><sub>适合：产品发布片</sub> | TypeScript<br><sub>见仓库</sub> | 388 | 2026‑10 |
 | **[motion2code](https://github.com/lovisdotio/motion2code)** | 把一段动效视频复刻成循环的 SVG + GSAP 代码，并逐帧比对。<br><sub>适合：复刻动效</sub><br><sub>⚠️ 示例里的参考视频由视频模型生成；本技能只负责用代码复刻。</sub> | HTML<br><sub>MIT</sub> | 384 | 2026‑10 |
+| **[HyperFrames Community Skills](https://github.com/heygen-com/hyperframes-community-skills)** | HyperFrames 的社区技能：人物身后的立体字幕、手绘墨线日记、拼贴讲解、随音符亮的代码。<br><sub>适合：短视频 · 字幕 · 也在：[动态文字 · 歌词](../styles/type.md)、[手绘 · 白板 · 水彩](../styles/hand.md)</sub> | HTML / 技能<br><sub>Apache-2.0</sub> | 356 | 2026‑11 |
 | **[YouTube Motion Graphics](https://github.com/sirioberati/YouTube-AI-Motion-Graphics)** | 74 块 HTML 动画讲解板：图表、示意图、流程，给 YouTube 讲解视频用。<br><sub>适合：讲解视频素材 · 也在：[数据可视化动画](../styles/data.md)</sub> | HTML<br><sub>MIT</sub> | 310 | 2026‑10 |
 | **[BB-Video](https://github.com/BubbleBrainBB/BB-Video)** | 纯代码做视频的技能：带配音的讲解片和产品宣传片，32 种画风。<br><sub>适合：讲解 · 宣传片 · 也在：[3D 渲染](../styles/3d.md)</sub><br><sub>⚠️ 3D 吉祥物可选用 Blender 制作，不装 Blender 时用 three.js。</sub> | JavaScript<br><sub>MIT</sub> | 306 | 2026‑12 |
 | **[html-anime](https://github.com/blixvip/html-anime)** | 把场景描述变成分镜表，再让编程助手用 HTML 把整部片画出来，不调用视频模型。<br><sub>适合：动画短片 · 也在：[二次元 · MMD · VRM](../styles/anime.md)</sub> | JavaScript<br><sub>MIT</sub> | 290 | 2026‑12 |
 | **[Vibe 知识短片](https://github.com/xiazhuo123456789/vibe-knowledge-video)** | 国人作品：纯代码生成电影感知识短视频，双语字幕、合成配乐、历史文献再现。<br><sub>适合：知识短视频 · 也在：[动态文字 · 歌词](../styles/type.md)</sub> | Python<br><sub>见仓库</sub> | 284 | 2026‑12 |
+| **[小耳公众号 SVG](https://github.com/Jane-xiaoer/xiaoer-wx-svg)** | 让公众号文章自己动：线稿一笔笔画出来、数字滚动、立体小场景一块块拼好。<br><sub>适合：公众号长图 · 也在：[等距 · 体素](../styles/iso.md)</sub> | Python / SVG<br><sub>MIT</sub> | 273 | 2026‑11 |
 | **[HyperFrames Motion Reel](https://github.com/Sunwood-ai-labs/hyperframes-motion-reel-skill)** | Claude Code 技能：一句主题做出卡点的动态图形展示片，大字排版、变形转场和运镜，用 HyperFrames 渲染。<br><sub>适合：展示片 · 卡点 MG · 也在：[动态文字 · 歌词](../styles/type.md)</sub> | HTML / GSAP<br><sub>MIT</sub> | 238 | 2026‑09 |
 | **[code-brand-film](https://github.com/nutllwhy/code-brand-film)** | Agent 技能：用代码做 15 秒品牌宣传片。画面是一页 HTML，GSAP 时间轴驱动、HyperFrames 逐帧渲染，配乐用 Python 合成，带三道分别检查代码、摆位和成片画面的质量闸门。<br><sub>适合：15 秒品牌片</sub> | Python / JavaScript（HyperFrames + GSAP）<br><sub>MIT</sub> | 230 | 2026‑10 |
 | **[RuiC Motion Reel](https://github.com/HRuiCcc/RuiC-motion-reel)** | 国人作品：一句话生成动效宣传片，时长按 BPM 和小节计算，常规宣传片走 Remotion 模板。<br><sub>适合：宣传片</sub> | Python<br><sub>见仓库</sub> | 211 | 2026‑11 |
@@ -119,7 +127,9 @@
 | **[sy-style-100](https://github.com/xiaoxiong20xx-code/sy-style-100)** | 国人作品：100 条每一帧都由代码算出来的视频，20 种画风加 60 条行业广告，可商用。<br><sub>适合：画风样片</sub> | HTML<br><sub>MIT</sub> | 140 | 2026‑11 |
 | **[Kalem](https://github.com/leodavincs/kalem)** | Claude Code 技能：把视频拆成场景，按每个场景的内容挑最合适的引擎来画（Paper.js、PixiJS、HyperFrames、three.js、Manim 等），再用翻页之类的转场接起来，配上对帧的音效。<br><sub>适合：分场景讲解视频 · 也在：[手绘 · 白板 · 水彩](../styles/hand.md)</sub><br><sub>⚠️ 说明以土耳其语为主，有英文版。其中「levha」这一路的手稿风格要用 Codex 的图像生成出底图，可以用参数关掉，蓝图风格全靠代码；其余引擎都是代码渲染。</sub> | Python / JavaScript<br><sub>见仓库</sub> | 132 | 2026‑11 |
 | **[DeepSeek Opus Motion](https://github.com/8533502-dev/deepseek-opus-motion-skill)** | 让 DeepSeek 用和 Claude Opus 同样的提示词做出接近的 Remotion 动效视频。<br><sub>适合：动效视频</sub> | TypeScript<br><sub>MIT</sub> | 111 | 2026‑10 |
+| **[Drawn by Code](https://github.com/illodev/drawn-by-code)** | 一批手工感短片的源码：铜版画鲸鱼、金线刺绣、孔版印刷、蓝图，每种画风单独成套。<br><sub>适合：短片 · MV · 也在：[手绘 · 白板 · 水彩](../styles/hand.md)、[Riso · 剪纸拼贴](../styles/riso.md)</sub><br><sub>⚠️ 部分配乐和音效用 ElevenLabs 制作；有两支是临摹 Kevin Ngo 的作品，原设计归他。</sub> | JavaScript<br><sub>MIT</sub> | 111 | 2026‑12 |
 | **[Knowledge Explainer](https://github.com/znyupup/knowledge-explainer-skill)** | 把一份 Markdown 文稿自动做成讲解动画视频，用 Remotion 渲染。<br><sub>适合：讲解动画</sub> | JavaScript<br><sub>MIT</sub> | 84 | 2026‑04 |
+| **[Motion Graphics MV (No Image)](https://github.com/makevoid/motion-graphics-music-video-skill-noimage)** | 给它一首歌，做成大字和图形踩着节拍走的 MV，用 Mac 自带的图形库画。<br><sub>适合：MV · 也在：[动态文字 · 歌词](../styles/type.md)、[音乐可视化](../styles/audio.md)</sub><br><sub>⚠️ 只支持 macOS；可选的 fal 只用来做音频。</sub> | Swift / Ruby<br><sub>MIT</sub> | 59 | 2026‑11 |
 
 <sub>许可证写「见仓库」的，是 GitHub 没能自动识别，商用前请到仓库里核对原文。</sub>
 

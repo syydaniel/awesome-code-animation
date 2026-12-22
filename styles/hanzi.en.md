@@ -6,7 +6,7 @@
 
 > Chinese characters and handwriting written out stroke by stroke
 
-5 active projects · [Filter this style on the web version](https://syydaniel.github.io/awesome-code-animation/?lang=en&style=hanzi#table-sec) · Close to: [Kinetic Type & Lyrics](type.en.md), [Hand-drawn & Whiteboard](hand.en.md)
+6 active projects · [Filter this style on the web version](https://syydaniel.github.io/awesome-code-animation/?lang=en&style=hanzi#table-sec) · Close to: [Kinetic Type & Lyrics](type.en.md), [Hand-drawn & Whiteboard](hand.en.md)
 
 ## Core: start with these
 
@@ -17,11 +17,12 @@
 | **[Tegaki](https://github.com/gkurt/tegaki)** | Handwriting animation for the web: any font and any text can be turned into a pen-writing effect.<br><sub>Good for: Handwriting animation · Also in: [Kinetic Type & Lyrics](../styles/type.en.md), [Hand-drawn & Whiteboard](../styles/hand.en.md)</sub> | TypeScript<br><sub>MIT</sub> | 3.5k | 2026‑11 |
 | **[Make Me a Hanzi](https://github.com/skishore/makemeahanzi)** | Open-source Chinese character stroke and component data. Stroke order animations such as Hanzi Writer use its data.<br><sub>Good for: Stroke data</sub> | Data / JS<br><sub>LGPL / Arphic font license</sub> | 2.8k | 2026‑03 |
 
-## Other active tools · 1
+## Other active tools · 2
 
 | Project | What it does | Written in, license | Stars | Updated |
 | --- | --- | --- | ---: | --- |
 | **[Stroke Order Animator](https://github.com/chill-chinese/stroke-order-animator)** | Flutter stroke-order animations and writing quizzes for Chinese characters, using stroke data from Make Me a Hanzi.<br><sub>Good for: Stroke order animation</sub><br><sub>⚠️ Stroke data is under the Arphic Public License.</sub> | Dart (Flutter)<br><sub>BSD-3-Clause</sub> | 112 | 2026‑05 |
+| **[Chinese Stroke Order GIF Generator](https://github.com/Yark-yao/Chinese-Stroke-Order-Generator)** | Give it one character or a list and it batch-exports stroke-order GIFs, one file per character, ready to drop into a video editor.<br><sub>Good for: Assets for character-learning videos</sub><br><sub>⚠️ Strokes are drawn by Hanzi Writer; FFmpeg must be installed.</sub> | JavaScript (Node.js)<br><sub>MIT</sub> | 52 | 2026‑08 |
 
 <sub>"See repo" means GitHub couldn't detect the license, so check the repository before commercial use.</sub>
 

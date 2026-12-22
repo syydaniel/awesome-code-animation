@@ -6,7 +6,7 @@
 
 > 低分辨率、有限色板、CRT 扫描线、PS1 质感
 
-29 个在更新的项目 · [在网页版里筛选这种画风](https://syydaniel.github.io/awesome-code-animation/?lang=zh&style=pixel#table-sec) · 相近的画风：[VHS · 模拟信号](vhs.md)、[着色器 · 迷幻光影](shader.md)、[3D 渲染](3d.md)
+34 个在更新的项目 · [在网页版里筛选这种画风](https://syydaniel.github.io/awesome-code-animation/?lang=zh&style=pixel#table-sec) · 相近的画风：[VHS · 模拟信号](vhs.md)、[着色器 · 迷幻光影](shader.md)、[3D 渲染](3d.md)
 
 ## 核心：先用这几个
 
@@ -18,7 +18,7 @@
 | **[libretro GLSL Shaders](https://github.com/libretro/glsl-shaders)** | RetroArch 的着色器合集：CRT 扫描线、像素放大等复古显示效果。<br><sub>适合：复古后期 · 也在：[着色器 · 迷幻光影](../styles/shader.md)、[VHS · 模拟信号](../styles/vhs.md)</sub> | GLSL<br><sub>见仓库</sub> | 1.3k | 2026‑12 |
 | **[pixelfx](https://github.com/patch-gg/pixelfx)** | 244 个用代码写的像素特效动画：火焰、爆炸、魔法、天气等，可导出精灵图；附带 AI 编程助手技能。<br><sub>适合：像素特效素材</sub> | JavaScript<br><sub>MIT</sub> | 13.5k | 2026‑11 |
 
-## 其他在更新的工具 · 19
+## 其他在更新的工具 · 23
 
 | 项目 | 能做什么 | 写法和许可证 | 星数 | 更新 |
 | --- | --- | --- | ---: | --- |
@@ -29,6 +29,7 @@
 | **[ShaderGlass](https://github.com/mausimus/ShaderGlass)** | 在 Windows 桌面上叠加 CRT、像素等复古着色器，录屏就能得到复古画面。<br><sub>适合：复古后期 · 也在：[故障 · 后期特效](../styles/glitch.md)、[VHS · 模拟信号](../styles/vhs.md)</sub> | C++（Windows）<br><sub>GPL-3.0</sub> | 4.5k | 2026‑12 |
 | **[Godot Shaders](https://github.com/gdquest-demos/godot-shaders)** | GDQuest 整理的 Godot 2D / 3D 着色器大合集，溶解、描边、水面、像素化都有。<br><sub>适合：着色器合集 · 也在：[着色器 · 迷幻光影](../styles/shader.md)、[3D 渲染](../styles/3d.md)</sub> | Godot Shader<br><sub>见仓库</sub> | 4.3k | 2026‑11 |
 | **[Sandspiel](https://github.com/MaxBittker/sandspiel)** | 浏览器里的落沙沙盒：沙、水、火、植物按元胞自动机规则互相作用，画面像会流动的像素画。<br><sub>适合：落沙画面 · 也在：[落沙 · 像素物理](../styles/sand.md)</sub> | Rust / WASM<br><sub>MIT</sub> | 3.2k | 2026‑09 |
+| **[ply2d](https://github.com/danielwh2/ply2d)** | 把 3D 模型或一叠切片变成能转的像素小车、小房子，普通网页画布就能画。<br><sub>适合：像素小物件 · 网页 · 也在：[等距 · 体素](../styles/iso.md)</sub> | TypeScript<br><sub>MIT</sub> | 3k | 2026‑12 |
 | **[timg](https://github.com/hzeller/timg)** | 在终端里显示图片、播放视频，用字符块和终端图形协议。<br><sub>适合：终端播放 · 也在：[ASCII · 终端](../styles/ascii.md)</sub> | C++（命令行）<br><sub>GPL-2.0</sub> | 2.8k | 2026‑08 |
 | **[WASM-4](https://github.com/aduros/wasm4)** | 极简幻想主机（160×160 像素、4 色），可以用多种语言写像素小作品。<br><sub>适合：像素动画</sub> | 多种语言<br><sub>ISC</sub> | 1.6k | 2026‑11 |
 | **[DOjS](https://github.com/SuperIlu/DOjS)** | 跑在 MS-DOS 上的 JavaScript 创意编程环境，API 类似 p5.js，复古味十足。<br><sub>适合：复古创意编程 · 也在：[生成艺术 · 几何](../styles/gen.md)</sub> | JavaScript（DOS）<br><sub>见仓库</sub> | 966 | 2026‑12 |
@@ -39,10 +40,13 @@
 | **[Ultimate Retro Shaders](https://github.com/Zorochase/ultimate-retro-shader-collection)** | Godot 4 的复古着色器合集，做出 PS1、N64 时代的抖动、低多边形、贴图摇晃质感。<br><sub>适合：PS1 复古 3D · 也在：[3D 渲染](../styles/3d.md)、[着色器 · 迷幻光影](../styles/shader.md)</sub> | Godot Shader<br><sub>MIT</sub> | 349 | 2026‑08 |
 | **[Dither Guy](https://github.com/manoelpiovesan/dither-guy)** | 开源的 Dither Boy 替代品：给图片和视频加 Bayer、Floyd-Steinberg 等抖动，做出老显示器的质感。<br><sub>适合：抖动效果 · 复古画面 · 也在：[抖动 · 1-bit](../styles/dither.md)</sub> | Python<br><sub>GPL-3.0</sub> | 283 | 2026‑11 |
 | **[hitherdither](https://github.com/hbldh/hitherdither)** | Python 抖动算法库，支持任意调色板，做限色像素和复古印刷感画面。<br><sub>适合：抖动素材 · 也在：[抖动 · 1-bit](../styles/dither.md)</sub> | Python<br><sub>MIT</sub> | 261 | 2026‑12 |
+| **[Pixel VFX Codex](https://github.com/888wing/pixel-vfx-codex)** | 138 个像素风特效：火球、闪电、斩击、召唤、必杀技，能切三种镜头、调参数、导出序列图，也能复制提示词让 AI 重做。<br><sub>适合：像素特效 · 也在：[粒子 · 流体 · 物理](../styles/particle.md)、[等距 · 体素](../styles/iso.md)</sub><br><sub>⚠️ 复制的提示词里有一种是给生图模型用的，可以不管；特效本身全是代码画的。</sub> | JavaScript<br><sub>MIT</sub> | 216 | 2026‑11 |
+| **[Pixel-art Gaussian Splats](https://github.com/cobanov/pixelart-gaussiansplat)** | 可以转着看的 3D 像素画：带描边、颜色很少、边缘干净。场景用几十行代码写，也能把现成的 3D 模型转进来。<br><sub>适合：3D 像素画 · 也在：[3D 渲染](../styles/3d.md)、[抖动 · 1-bit](../styles/dither.md)</sub><br><sub>⚠️ 示例里的怪物模型来自一款游戏，不在 MIT 许可范围内。</sub> | JavaScript（three.js）<br><sub>MIT</sub> | 208 | 2026‑11 |
 | **[Sand Slide](https://github.com/kiwijuice56/sand-slide)** | 用 Godot 和 GDExtension 写的高速落沙游戏，元素种类很多。<br><sub>适合：落沙画面 · 也在：[落沙 · 像素物理](../styles/sand.md)</sub> | Godot / C++<br><sub>MIT</sub> | 145 | 2026‑09 |
 | **[FallingSandEngine](https://github.com/PieKing1215/FallingSandEngine)** | Rust 写的实验性 2D 落沙引擎，类似《Noita》那样每个像素都参与物理。<br><sub>适合：落沙引擎 · 也在：[落沙 · 像素物理](../styles/sand.md)</sub> | Rust<br><sub>BSD-3-Clause</sub> | 76 | 2026‑04 |
+| **[Second Reality（JavaScript 重写版）](https://github.com/covalichou/second-reality-js)** | 1993 年 DOS 经典 demo《Second Reality》的网页版，打开就能看，源码里讲了主要特效的做法。<br><sub>适合：经典重制 · 学特效 · 也在：[Demoscene 演示场景](../styles/demoscene.md)</sub><br><sub>⚠️ 仓库没写许可证，学做法可以，别直接搬代码。</sub> | JavaScript<br><sub>见仓库</sub> | 70 | 2026‑02 |
 
-## 让 AI 写代码的技能和作品 · 5
+## 让 AI 写代码的技能和作品 · 6
 
 | 项目 | 能做什么 | 写法和许可证 | 星数 | 更新 |
 | --- | --- | --- | ---: | --- |
@@ -50,6 +54,7 @@
 | **[Animate](https://github.com/cth9191/animate)** | Claude Code 技能：用单个 canvas 程序化绘制短动画，内置剪纸、排线墨水、Riso 印刷、速写本、数学、像素、等距 7 种画风。<br><sub>适合：讲解视频 · 短片 · 也在：[手绘 · 白板 · 水彩](../styles/hand.md)、[数学讲解风](../styles/math.md)、[Riso · 剪纸拼贴](../styles/riso.md)</sub> | JavaScript / Canvas<br><sub>MIT</sub> | 3.1k | 2026‑10 |
 | **[Diorama](https://github.com/sloemo01/diorama)** | 让 AI 编程助手搭 three.js 微缩场景：小人带关节动画，默认是 64 色有序抖动的像素风，也可以选描边卡通。<br><sub>适合：微缩场景短片 · 也在：[3D 渲染](../styles/3d.md)、[抖动 · 1-bit](../styles/dither.md)</sub><br><sub>⚠️ 默认混用可商用授权的 3D 素材和手搭模型，来源记录在仓库里。</sub> | JavaScript（three.js）<br><sub>MIT</sub> | 833 | 2026‑11 |
 | **[Codixel](https://github.com/mankidev/codixel)** | 教 Claude Code 用代码做像素动画：从参考图拼出角色、加骨骼再像素化，也讲火焰、烟雾、光束等特效。<br><sub>适合：像素精灵 · 游戏特效</sub><br><sub>⚠️ 参考图需要自己找（自己的或许可允许的），不调用图像生成。</sub> | JavaScript / 技能<br><sub>MIT</sub> | 523 | 2026‑11 |
+| **[animation-styles](https://github.com/deenukhan/animation-styles)** | 同一段倒茶动画用 39 种画风各画一遍：黑板、蓝图、水彩、浮世绘，可以换成自己的故事。<br><sub>适合：画风对照 · 短视频 · 也在：[扁平 MG 动效](../styles/mg.md)、[手绘 · 白板 · 水彩](../styles/hand.md)</sub> | TypeScript（Remotion）<br><sub>MIT</sub> | 473 | 2026‑12 |
 | **[weilanx Claude Videos](https://github.com/Azure12355/weilanx-claude-videos)** | 国人作品：手绘风和像素风讲解视频，用 Remotion + React + SVG 纯代码写成。<br><sub>适合：讲解视频 · 也在：[手绘 · 白板 · 水彩](../styles/hand.md)</sub><br><sub>⚠️ 有一个技能的封面图用了文生图，可以换成代码渲染的帧。</sub> | TypeScript<br><sub>MIT</sub> | 329 | 2026‑11 |
 
 <sub>许可证写「见仓库」的，是 GitHub 没能自动识别，商用前请到仓库里核对原文。</sub>

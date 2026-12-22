@@ -6,7 +6,7 @@
 
 > 算法图案、流场、无缝循环
 
-39 个在更新的项目 · [在网页版里筛选这种画风](https://syydaniel.github.io/awesome-code-animation/?lang=zh&style=gen#table-sec) · 相近的画风：[扁平 MG 动效](mg.md)、[3D 渲染](3d.md)、[着色器 · 迷幻光影](shader.md)
+41 个在更新的项目 · [在网页版里筛选这种画风](https://syydaniel.github.io/awesome-code-animation/?lang=zh&style=gen#table-sec) · 相近的画风：[扁平 MG 动效](mg.md)、[着色器 · 迷幻光影](shader.md)、[3D 渲染](3d.md)
 
 ## 核心：先用这几个
 
@@ -19,7 +19,7 @@
 | **[css-doodle](https://github.com/css-doodle/css-doodle)** | 用 CSS 规则批量生成图案和动画的网页组件。<br><sub>适合：生成艺术</sub> | CSS<br><sub>MPL-2.0</sub> | 6.1k | 2026‑12 |
 | **[Two.js](https://github.com/jonobr1/two.js)** | 2D 矢量绘图 API，同一套代码可输出 SVG、Canvas 或 WebGL，适合几何扁平动画。<br><sub>适合：网页动画 · 也在：[扁平 MG 动效](../styles/mg.md)</sub> | JavaScript<br><sub>MIT</sub> | 9.1k | 2026‑12 |
 
-## 其他在更新的工具 · 29
+## 其他在更新的工具 · 30
 
 | 项目 | 能做什么 | 写法和许可证 | 星数 | 更新 |
 | --- | --- | --- | ---: | --- |
@@ -39,6 +39,7 @@
 | **[OPENRNDR](https://github.com/openrndr/openrndr)** | Kotlin 创意编程框架，适合做生成图形和实时视觉。<br><sub>适合：生成艺术 · 演出</sub> | Kotlin<br><sub>见仓库</sub> | 994 | 2026‑12 |
 | **[DOjS](https://github.com/SuperIlu/DOjS)** | 跑在 MS-DOS 上的 JavaScript 创意编程环境，API 类似 p5.js，复古味十足。<br><sub>适合：复古创意编程 · 也在：[像素 · 复古](../styles/pixel.md)</sub> | JavaScript（DOS）<br><sub>见仓库</sub> | 966 | 2026‑12 |
 | **[Fragment](https://github.com/raphaelameaume/fragment)** | 新一代创意编程工具包，热更新、参数面板、导出帧序列都内置好了。<br><sub>适合：生成艺术 · 也在：[着色器 · 迷幻光影](../styles/shader.md)</sub><br><sub>⚠️ 仍在 alpha 阶段。</sub> | JavaScript<br><sub>MIT</sub> | 956 | 2026‑12 |
+| **[Dwitter](https://github.com/lionleaf/dwitter)** | 140 个字符以内的 JavaScript 动画社区，适合看别人怎么用一行代码画出会动的画面，自己也能写了发上去。<br><sub>适合：灵感 · 练手 · 也在：[Demoscene 演示场景](../styles/demoscene.md)</sub><br><sub>⚠️ 仓库是网站源码，看作品直接去 dwitter.net。</sub> | JavaScript / Python<br><sub>Apache-2.0</sub> | 805 | 2026‑12 |
 | **[vsketch](https://github.com/abey79/vsketch)** | 为绘图仪设计的 Python 生成艺术环境，改参数实时预览，导出单线 SVG。<br><sub>适合：生成艺术 · 绘图仪 · 也在：[绘图仪 · 单线画](../styles/plotter.md)</sub> | Python<br><sub>见仓库</sub> | 619 | 2026‑12 |
 | **[Bauble](https://github.com/ianthehenry/bauble)** | 用 Lisp 和数学做 3D 艺术的游乐场，背后是有向距离场光线步进。<br><sub>适合：3D 数学艺术 · 也在：[着色器 · 迷幻光影](../styles/shader.md)、[3D 渲染](../styles/3d.md)</sub> | Janet（Lisp）<br><sub>MIT</sub> | 602 | 2026‑05 |
 | **[Processing](https://github.com/processing/processing4)** | 创意编程的老牌工具，可以逐帧保存图片再合成视频。<br><sub>适合：生成艺术</sub> | Java<br><sub>见仓库</sub> | 559 | 2026‑12 |
@@ -53,13 +54,14 @@
 | **[L-System Explorer](https://github.com/anvaka/lsystem)** | WebGL 的 L 系统浏览器，几行规则长出植物、雪花和分形曲线。<br><sub>适合：生长图案 · 也在：[人工生命 · 生长形态](../styles/alife.md)</sub> | JavaScript / WebGL<br><sub>MIT</sub> | 101 | 2026‑11 |
 | **[neon](https://github.com/Stanko/neon)** | 用二维向量场生成的霓虹线条生成艺术。<br><sub>适合：生成艺术 · 也在：[流场 · 风场](../styles/flow.md)</sub> | JavaScript<br><sub>见仓库</sub> | 44 | 2026‑01 |
 
-## 让 AI 写代码的技能和作品 · 4
+## 让 AI 写代码的技能和作品 · 5
 
 | 项目 | 能做什么 | 写法和许可证 | 星数 | 更新 |
 | --- | --- | --- | ---: | --- |
 | **[Awesome Opus 5.5 Videos](https://github.com/yihui-dev/awesome-opus5-5-videos)** | 703 条让 Opus 5.5 写代码出片的提示词，附原帖和重制预览，以动态图形、讲解和 3D 场景为主。<br><sub>适合：提示词合集 · MV · 也在：[扁平 MG 动效](../styles/mg.md)、[3D 渲染](../styles/3d.md)</sub><br><sub>⚠️ 少数案例叠加了 AI 生成的图片或用到 Blender，条目上有标注。</sub> | HTML / Canvas / three.js<br><sub>MIT</sub> | 18k | 2026‑12 |
 | **[anidoodle](https://github.com/alexgreensh/anidoodle)** | AI 编程助手技能：用代码画插画、循环动画和带配乐的短片，几十种画风，每次渲染结果一致。<br><sub>适合：插画 · 循环动画 · 短片 · 也在：[手绘 · 白板 · 水彩](../styles/hand.md)</sub> | TypeScript<br><sub>Apache-2.0</sub> | 3.3k | 2026‑12 |
 | **[genjutsu](https://github.com/AThevon/genjutsu)** | 给 Claude Code、claude.ai 用的创意编程技能：动效、微交互和设计感。<br><sub>适合：创意编程 · 也在：[扁平 MG 动效](../styles/mg.md)</sub> | Python / 技能<br><sub>见仓库</sub> | 1k | 2026‑12 |
+| **[make-the-film](https://github.com/JamesDimachkie/make-the-film)** | 只有 57 行的技能：让 AI 从零写渲染器和配乐，水墨、体素、黏土、毛发都试过。<br><sub>适合：短片 · 也在：[着色器 · 迷幻光影](../styles/shader.md)、[扁平 MG 动效](../styles/mg.md)</sub><br><sub>⚠️ 复杂画面建议用 NVIDIA 显卡，没有显卡也能做 2D 和像素。</sub> | Python / GLSL<br><sub>Apache-2.0</sub> | 977 | 2026‑12 |
 | **[genart](https://github.com/camilleroux/genart-skill)** | Claude Code 生成艺术插件：哈希种子出图，任意分辨率都能重现，支持 Canvas、p5.js、three.js、SVG 和绘图仪导出。<br><sub>适合：生成艺术 · 链上作品 · 也在：[绘图仪 · 单线画](../styles/plotter.md)</sub> | JavaScript / 技能<br><sub>MIT</sub> | 205 | 2026‑11 |
 
 <sub>许可证写「见仓库」的，是 GitHub 没能自动识别，商用前请到仓库里核对原文。</sub>

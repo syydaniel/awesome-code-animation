@@ -6,7 +6,7 @@
 
 > Algorithmic patterns, flow fields, seamless loops
 
-39 active projects · [Filter this style on the web version](https://syydaniel.github.io/awesome-code-animation/?lang=en&style=gen#table-sec) · Close to: [Motion Graphics](mg.en.md), [3D](3d.en.md), [Shaders & Psychedelic](shader.en.md)
+41 active projects · [Filter this style on the web version](https://syydaniel.github.io/awesome-code-animation/?lang=en&style=gen#table-sec) · Close to: [Motion Graphics](mg.en.md), [Shaders & Psychedelic](shader.en.md), [3D](3d.en.md)
 
 ## Core: start with these
 
@@ -19,7 +19,7 @@
 | **[css-doodle](https://github.com/css-doodle/css-doodle)** | Web component that generates patterns and animations in bulk from CSS rules.<br><sub>Good for: Generative art</sub> | CSS<br><sub>MPL-2.0</sub> | 6.1k | 2026‑12 |
 | **[Two.js](https://github.com/jonobr1/two.js)** | 2D vector drawing API. The same code outputs SVG, Canvas, or WebGL, good for flat geometric animation.<br><sub>Good for: Web animation · Also in: [Motion Graphics](../styles/mg.en.md)</sub> | JavaScript<br><sub>MIT</sub> | 9.1k | 2026‑12 |
 
-## Other active tools · 29
+## Other active tools · 30
 
 | Project | What it does | Written in, license | Stars | Updated |
 | --- | --- | --- | ---: | --- |
@@ -39,6 +39,7 @@
 | **[OPENRNDR](https://github.com/openrndr/openrndr)** | Kotlin creative coding framework, good for generative graphics and real-time visuals.<br><sub>Good for: Generative art · Performances</sub> | Kotlin<br><sub>See repo</sub> | 994 | 2026‑12 |
 | **[DOjS](https://github.com/SuperIlu/DOjS)** | JavaScript creative coding environment that runs on MS-DOS, with a p5.js-like API and plenty of retro flavor.<br><sub>Good for: Retro creative coding · Also in: [Pixel & Retro](../styles/pixel.en.md)</sub> | JavaScript (DOS)<br><sub>See repo</sub> | 966 | 2026‑12 |
 | **[Fragment](https://github.com/raphaelameaume/fragment)** | Modern creative coding toolkit with hot reload, a parameter panel, and frame sequence export built in.<br><sub>Good for: Generative art · Also in: [Shaders & Psychedelic](../styles/shader.en.md)</sub><br><sub>⚠️ Still in alpha.</sub> | JavaScript<br><sub>MIT</sub> | 956 | 2026‑12 |
+| **[Dwitter](https://github.com/lionleaf/dwitter)** | A community for JavaScript animations of 140 characters or less. Good for seeing how one line of code can draw a moving picture, and for posting your own.<br><sub>Good for: Inspiration · Practice · Also in: [Demoscene](../styles/demoscene.en.md)</sub><br><sub>⚠️ The repo is the site's source code; to see the work, go to dwitter.net.</sub> | JavaScript / Python<br><sub>Apache-2.0</sub> | 805 | 2026‑12 |
 | **[vsketch](https://github.com/abey79/vsketch)** | Python generative art environment for pen plotters. Tweak parameters with live preview, export single-line SVG.<br><sub>Good for: Generative art · Pen plotters · Also in: [Plotter & Line Art](../styles/plotter.en.md)</sub> | Python<br><sub>See repo</sub> | 619 | 2026‑12 |
 | **[Bauble](https://github.com/ianthehenry/bauble)** | Playground for making 3D art with Lisp and math, built on signed distance field ray marching.<br><sub>Good for: 3D math art · Also in: [Shaders & Psychedelic](../styles/shader.en.md), [3D](../styles/3d.en.md)</sub> | Janet (Lisp)<br><sub>MIT</sub> | 602 | 2026‑05 |
 | **[Processing](https://github.com/processing/processing4)** | The long-standing creative coding tool; save images frame by frame and stitch them into video.<br><sub>Good for: Generative art</sub> | Java<br><sub>See repo</sub> | 559 | 2026‑12 |
@@ -53,13 +54,14 @@
 | **[L-System Explorer](https://github.com/anvaka/lsystem)** | L-system explorer in WebGL. A few rules grow plants, snowflakes and fractal curves.<br><sub>Good for: Growth patterns · Also in: [Artificial Life & Growth](../styles/alife.en.md)</sub> | JavaScript / WebGL<br><sub>MIT</sub> | 101 | 2026‑11 |
 | **[neon](https://github.com/Stanko/neon)** | Generative art of neon lines made with a 2D vector field.<br><sub>Good for: Generative art · Also in: [Flow & Wind Fields](../styles/flow.en.md)</sub> | JavaScript<br><sub>See repo</sub> | 44 | 2026‑01 |
 
-## Skills and films where AI writes the code · 4
+## Skills and films where AI writes the code · 5
 
 | Project | What it does | Written in, license | Stars | Updated |
 | --- | --- | --- | ---: | --- |
 | **[Awesome Opus 5.5 Videos](https://github.com/yihui-dev/awesome-opus5-5-videos)** | 703 prompts people used to make videos with Claude Opus 5.5, each linked to the original post and a live remake. The picture is drawn in code (Canvas, SVG, three.js): mostly motion graphics, explainers and 3D scenes.<br><sub>Good for: Prompt collection · MV · Also in: [Motion Graphics](../styles/mg.en.md), [3D](../styles/3d.en.md)</sub><br><sub>⚠️ A few entries overlay AI-generated images or use Blender; those are labeled.</sub> | HTML / Canvas / three.js<br><sub>MIT</sub> | 18k | 2026‑12 |
 | **[anidoodle](https://github.com/alexgreensh/anidoodle)** | AI coding agent skill: draws illustrations, loop animations, and short films with soundtracks in code, in dozens of styles, with identical results on every render.<br><sub>Good for: Illustration · Looping animation · Short films · Also in: [Hand-drawn & Whiteboard](../styles/hand.en.md)</sub> | TypeScript<br><sub>Apache-2.0</sub> | 3.3k | 2026‑12 |
 | **[genjutsu](https://github.com/AThevon/genjutsu)** | Creative coding skills for Claude Code and claude.ai: motion, micro-interactions, and design sense.<br><sub>Good for: Creative coding · Also in: [Motion Graphics](../styles/mg.en.md)</sub> | Python / skill<br><sub>See repo</sub> | 1k | 2026‑12 |
+| **[make-the-film](https://github.com/JamesDimachkie/make-the-film)** | A 57-line skill that has the agent write its own renderer and score from scratch. Its demo film covers ink, voxels, clay and fur.<br><sub>Good for: Short films · Also in: [Shaders & Psychedelic](../styles/shader.en.md), [Motion Graphics](../styles/mg.en.md)</sub><br><sub>⚠️ An NVIDIA GPU is recommended for heavy scenes; 2D and pixel films also work on a CPU.</sub> | Python / GLSL<br><sub>Apache-2.0</sub> | 977 | 2026‑12 |
 | **[genart](https://github.com/camilleroux/genart-skill)** | A generative art plugin for Claude Code: hash-seeded, deterministic pieces that render the same at any resolution, covering Canvas, p5.js, three.js, SVG and pen-plotter export.<br><sub>Good for: Generative art · On-chain art · Also in: [Plotter & Line Art](../styles/plotter.en.md)</sub> | JavaScript / skill<br><sub>MIT</sub> | 205 | 2026‑11 |
 
 <sub>"See repo" means GitHub couldn't detect the license, so check the repository before commercial use.</sub>

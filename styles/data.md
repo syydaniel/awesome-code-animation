@@ -6,7 +6,7 @@
 
 > 图表生长、条形图竞赛、Git 历史动画
 
-24 个在更新的项目 · [在网页版里筛选这种画风](https://syydaniel.github.io/awesome-code-animation/?lang=zh&style=data#table-sec) · 相近的画风：[扁平 MG 动效](mg.md)、[数学讲解风](math.md)、[代码演示风](code.md)
+26 个在更新的项目 · [在网页版里筛选这种画风](https://syydaniel.github.io/awesome-code-animation/?lang=zh&style=data#table-sec) · 相近的画风：[扁平 MG 动效](mg.md)、[数学讲解风](math.md)、[代码演示风](code.md)
 
 ## 核心：先用这几个
 
@@ -18,7 +18,7 @@
 | **[Vizzu](https://github.com/vizzuhq/vizzu-lib)** | 专门做数据动画的图表库，图表之间可以平滑变形过渡，适合讲数据故事。<br><sub>适合：数据故事动画</sub> | JavaScript<br><sub>Apache-2.0</sub> | 2.1k | 2026‑04 |
 | **[deck.gl](https://github.com/visgl/deck.gl)** | 大规模地理数据可视化：轨迹动画、3D 柱状地图等。<br><sub>适合：地图动画 · 也在：[3D 渲染](../styles/3d.md)、[地图 · 路线动画](../styles/map.md)</sub> | TypeScript<br><sub>MIT</sub> | 14.9k | 2026‑12 |
 
-## 其他在更新的工具 · 15
+## 其他在更新的工具 · 17
 
 | 项目 | 能做什么 | 写法和许可证 | 星数 | 更新 |
 | --- | --- | --- | ---: | --- |
@@ -33,10 +33,12 @@
 | **[AntV L7](https://github.com/antvis/L7)** | 蚂蚁 AntV 的大规模地理可视化引擎，飞线、轨迹、热力等地图动画。<br><sub>适合：地图动画 · 也在：[地图 · 路线动画](../styles/map.md)</sub> | TypeScript<br><sub>MIT</sub> | 4.1k | 2026‑12 |
 | **[thi.ng/umbrella](https://github.com/thi-ng/umbrella)** | 由上百个 TypeScript 包组成的生成艺术与可视化工具集，作者长期维护。<br><sub>适合：生成艺术 · 也在：[生成艺术 · 几何](../styles/gen.md)</sub> | TypeScript<br><sub>Apache-2.0</sub> | 3.8k | 2026‑12 |
 | **[Logstalgia](https://github.com/acaudwell/Logstalgia)** | 把网站访问日志变成乒乓球式的动画。<br><sub>适合：趣味可视化</sub> | C++（命令行）<br><sub>GPL-3.0</sub> | 1.8k | 2026‑03 |
+| **[GitHub Unwrapped](https://github.com/remotion-dev/github-unwrapped)** | Remotion 官方的年度回顾：读一个人的 GitHub 数据，做成一支火箭主题的短片。<br><sub>适合：年度回顾视频 · 也在：[短视频 · 字幕 · 快剪](../styles/short.md)、[扁平 MG 动效](../styles/mg.md)</sub><br><sub>⚠️ 自己部署要配 AWS 和 MongoDB；配乐版权要另外买，公司用 Remotion 需付费授权。</sub> | TypeScript（Remotion）<br><sub>MIT</sub> | 1.4k | 2026‑12 |
 | **[audioMotion](https://github.com/hvianna/audioMotion-analyzer)** | 高分辨率实时频谱分析器，柱状、圆形等频谱样式可调。<br><sub>适合：音乐可视化 · 也在：[音乐可视化](../styles/audio.md)</sub><br><sub>⚠️ AGPL-3.0：用在对外提供的网络服务里时，需要公开修改后的源码。</sub> | JavaScript<br><sub>AGPL-3.0</sub> | 987 | 2026‑07 |
 | **[party-mode](https://github.com/preziotte/party-mode)** | 基于 D3 的实验性音乐可视化，多种几何律动图案。<br><sub>适合：音乐可视化 · 也在：[音乐可视化](../styles/audio.md)</sub> | JavaScript<br><sub>见仓库</sub> | 811 | 2026‑08 |
 | **[drawsvg](https://github.com/cduck/drawsvg)** | 用 Python 生成 SVG 图形和动画，可以在 Jupyter 里交互预览。<br><sub>适合：SVG 动画 · 也在：[扁平 MG 动效](../styles/mg.md)</sub> | Python<br><sub>MIT</sub> | 704 | 2026‑11 |
 | **[manim-web](https://github.com/maloyan/manim-web)** | 3Blue1Brown Manim 的 TypeScript 移植，在浏览器 canvas 里渲染，另带分子、化学和地图模块。<br><sub>适合：数学动画 · 网页 · 也在：[数学讲解风](../styles/math.md)</sub> | TypeScript<br><sub>MIT</sub> | 538 | 2026‑11 |
+| **[sjvisualizer](https://github.com/SjoerdTilmans/sjvisualizer)** | 用表格数据做条形图赛跑、会动的折线、饼图和地图，边播边录成视频。<br><sub>适合：数据视频</sub><br><sub>⚠️ 录制靠截屏，录的时候窗口不能被挡住。</sub> | Python<br><sub>MIT</sub> | 241 | 2026‑09 |
 
 ## 让 AI 写代码的技能和作品 · 4
 

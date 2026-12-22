@@ -6,7 +6,7 @@
 
 > Spectrums, waveforms and MilkDrop-style visuals that move with the music
 
-26 active projects · [Filter this style on the web version](https://syydaniel.github.io/awesome-code-animation/?lang=en&style=audio#table-sec) · Close to: [Shaders & Psychedelic](shader.en.md), [Generative Art](gen.en.md), [Live Coding & VJ](live.en.md)
+31 active projects · [Filter this style on the web version](https://syydaniel.github.io/awesome-code-animation/?lang=en&style=audio#table-sec) · Close to: [Shaders & Psychedelic](shader.en.md), [Live Coding & VJ](live.en.md), [Oscilloscope & Vector](scope.en.md)
 
 ## Core: start with these
 
@@ -19,7 +19,7 @@
 | **[audioMotion](https://github.com/hvianna/audioMotion-analyzer)** | High-resolution real-time spectrum analyzer with adjustable bar, radial, and other styles.<br><sub>Good for: Music visualizer · Also in: [Data Animation](../styles/data.en.md)</sub><br><sub>⚠️ AGPL-3.0: if used in a network service offered to others, you must publish your modified source.</sub> | JavaScript<br><sub>AGPL-3.0</sub> | 987 | 2026‑07 |
 | **[wavesurfer.js](https://github.com/katspaugh/wavesurfer.js)** | Draws and plays audio waveforms on the web. Can be used for waveform animation and audio editing interfaces.<br><sub>Good for: Audio waveforms</sub> | TypeScript<br><sub>BSD-3-Clause</sub> | 10.5k | 2026‑12 |
 
-## Other active tools · 19
+## Other active tools · 23
 
 | Project | What it does | Written in, license | Stars | Updated |
 | --- | --- | --- | ---: | --- |
@@ -39,15 +39,20 @@
 | **[modV](https://github.com/vcync/modV)** | Modular music visualizer and VJ tool. Write modules in JavaScript and shaders.<br><sub>Good for: VJ · Music visualizer · Also in: [Live Coding & VJ](../styles/live.en.md)</sub> | JavaScript<br><sub>MIT</sub> | 498 | 2026‑02 |
 | **[Open Cubic Player](https://github.com/mywave82/opencubicplayer)** | Unix version of the classic DOS player. Plays tracker music such as MOD and S3M, with retro visualizations.<br><sub>Good for: Retro music visualizer · Also in: [Demoscene](../styles/demoscene.en.md), [ASCII & Terminal](../styles/ascii.en.md)</sub> | C<br><sub>GPL-2.0</sub> | 458 | 2026‑08 |
 | **[Infinite](https://github.com/n1m21n/Infinite)** | An open-source audiovisual workstation: visuals, music and code share one node canvas, with GPU compositing, procedural 3D and a synth rack that modulate each other.<br><sub>Good for: Audiovisual live · MV · Also in: [Live Coding & VJ](../styles/live.en.md), [3D](../styles/3d.en.md)</sub> | C++ / Node graph<br><sub>See repo</sub> | 369 | 2026‑12 |
+| **[Toaster](https://github.com/StopBanning/toaster)** | Whatever song your computer plays, it types it out as code that lights up, over dominoes, planets and other scenes that move with the beat.<br><sub>Good for: Music visuals · Live shows · Also in: [Live Coding & VJ](../styles/live.en.md)</sub><br><sub>⚠️ The Earth and backrooms backgrounds are downloaded video clips. The other scenes are drawn in code.</sub> | JavaScript<br><sub>MIT</sub> | 339 | 2026‑12 |
+| **[Geiss](https://github.com/geissomatik/geiss)** | The classic trippy visualizer from the Winamp days, with colours that flow and warp to the music. The source is open to read and build.<br><sub>Good for: Music visuals · Screensaver · Also in: [Shaders & Psychedelic](../styles/shader.en.md)</sub><br><sub>⚠️ Windows only.</sub> | C++<br><sub>BSD-3-Clause</sub> | 284 | 2026‑10 |
 | **[Remotion Audiogram Template](https://github.com/remotion-dev/template-audiogram)** | Official Remotion template: turns podcast audio into short videos with a waveform and captions.<br><sub>Good for: Short videos · Podcasts · Also in: [Shorts, Captions & Editing](../styles/short.en.md)</sub><br><sub>⚠️ Same license terms as Remotion.</sub> | React / TS<br><sub>Remotion License</sub> | 283 | 2026‑11 |
 | **[Radiance](https://github.com/zbanks/radiance)** | Video art software for VJs: beat detection, shader effect chains, and mixing of GIF and video clips.<br><sub>Good for: VJ · Also in: [Live Coding & VJ](../styles/live.en.md), [Shaders & Psychedelic](../styles/shader.en.md)</sub> | C++<br><sub>See repo</sub> | 249 | 2026‑04 |
+| **[AI Visualizer](https://github.com/jaredrhod/ai-visualizer)** | Four full-screen sci-fi visuals: a live circuit board, a particle orb, a face in Matrix rain and a constellation brain. They move with speech, and a demo mode runs on its own.<br><sub>Good for: Voice visuals · Stream screens · Also in: [Sci-fi HUD](../styles/scifi.en.md)</sub><br><sub>⚠️ AGPL-3.0. The face in the rain defaults to the author's AI portrait and can be swapped; everything else is drawn on canvas.</sub> | HTML / Canvas<br><sub>AGPL-3.0</sub> | 131 | 2026‑08 |
 | **[Oscillody](https://github.com/Akosmo/Oscillody)** | An oscilloscope-style audio visualizer: import up to four stems, draw their waveforms in real time, style them and export a video.<br><sub>Good for: Oscilloscope waveforms · Music visualization · Also in: [Oscilloscope & Vector](../styles/scope.en.md)</sub> | GDScript (Godot)<br><sub>GPL-3.0</sub> | 57 | 2026‑12 |
+| **[LSaO Visualizer](https://github.com/aaronfbianchi/LSaO-visualizer)** | Exports a song as white-on-black visualizer video: XY oscilloscope, vectorscope, waveforms, Chladni figures and more. Made to be layered in a video editor.<br><sub>Good for: Music visualization · Video assets · Also in: [Oscilloscope & Vector](../styles/scope.en.md)</sub> | Python<br><sub>GPL-3.0</sub> | 29 | 2026‑11 |
 
-## Skills and films where AI writes the code · 1
+## Skills and films where AI writes the code · 2
 
 | Project | What it does | Written in, license | Stars | Updated |
 | --- | --- | --- | ---: | --- |
 | **[Opus Video Skills](https://github.com/tuzhechen2005/opus-video-skills)** | Video-making skills for Claude Opus, where every frame and every note is generated in code.<br><sub>Good for: Short films · MV · Also in: [Motion Graphics](../styles/mg.en.md)</sub> | JavaScript<br><sub>See repo</sub> | 652 | 2026‑11 |
+| **[Motion Graphics MV (No Image)](https://github.com/makevoid/motion-graphics-music-video-skill-noimage)** | Give it a song and it makes a music video of big type and shapes on the beat, drawn with the Mac's built-in graphics libraries.<br><sub>Good for: Music videos · Also in: [Kinetic Type & Lyrics](../styles/type.en.md), [Motion Graphics](../styles/mg.en.md)</sub><br><sub>⚠️ macOS only. The optional fal integration is for audio only.</sub> | Swift / Ruby<br><sub>MIT</sub> | 59 | 2026‑11 |
 
 <sub>"See repo" means GitHub couldn't detect the license, so check the repository before commercial use.</sub>
 

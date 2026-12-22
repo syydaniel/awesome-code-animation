@@ -6,7 +6,7 @@
 
 > Growing charts, bar chart races, Git history animations
 
-24 active projects · [Filter this style on the web version](https://syydaniel.github.io/awesome-code-animation/?lang=en&style=data#table-sec) · Close to: [Motion Graphics](mg.en.md), [Math Explainer](math.en.md), [Code & Terminal Demo](code.en.md)
+26 active projects · [Filter this style on the web version](https://syydaniel.github.io/awesome-code-animation/?lang=en&style=data#table-sec) · Close to: [Motion Graphics](mg.en.md), [Math Explainer](math.en.md), [Code & Terminal Demo](code.en.md)
 
 ## Core: start with these
 
@@ -18,7 +18,7 @@
 | **[Vizzu](https://github.com/vizzuhq/vizzu-lib)** | Chart library built for data animation. Charts morph smoothly into one another, good for data storytelling.<br><sub>Good for: Data story animation</sub> | JavaScript<br><sub>Apache-2.0</sub> | 2.1k | 2026‑04 |
 | **[deck.gl](https://github.com/visgl/deck.gl)** | Large-scale geospatial data visualization: animated trajectories, 3D column maps, and more.<br><sub>Good for: Map animation · Also in: [3D](../styles/3d.en.md), [Map & Route](../styles/map.en.md)</sub> | TypeScript<br><sub>MIT</sub> | 14.9k | 2026‑12 |
 
-## Other active tools · 15
+## Other active tools · 17
 
 | Project | What it does | Written in, license | Stars | Updated |
 | --- | --- | --- | ---: | --- |
@@ -33,10 +33,12 @@
 | **[AntV L7](https://github.com/antvis/L7)** | Large-scale geospatial visualization engine from Ant Group's AntV. Map animations such as flying lines, trajectories, and heatmaps.<br><sub>Good for: Map animation · Also in: [Map & Route](../styles/map.en.md)</sub> | TypeScript<br><sub>MIT</sub> | 4.1k | 2026‑12 |
 | **[thi.ng/umbrella](https://github.com/thi-ng/umbrella)** | Toolkit of over a hundred TypeScript packages for generative art and visualization, long maintained by its author.<br><sub>Good for: Generative art · Also in: [Generative Art](../styles/gen.en.md)</sub> | TypeScript<br><sub>Apache-2.0</sub> | 3.8k | 2026‑12 |
 | **[Logstalgia](https://github.com/acaudwell/Logstalgia)** | Turns website access logs into a Pong-style animation.<br><sub>Good for: Playful visualization</sub> | C++ (CLI)<br><sub>GPL-3.0</sub> | 1.8k | 2026‑03 |
+| **[GitHub Unwrapped](https://github.com/remotion-dev/github-unwrapped)** | Remotion's own year-in-review: it reads a person's GitHub data and turns it into a rocket-themed short.<br><sub>Good for: Year-in-review videos · Also in: [Shorts, Captions & Editing](../styles/short.en.md), [Motion Graphics](../styles/mg.en.md)</sub><br><sub>⚠️ Self-hosting needs AWS and MongoDB. The music must be licensed separately, and companies need a paid Remotion license.</sub> | TypeScript (Remotion)<br><sub>MIT</sub> | 1.4k | 2026‑12 |
 | **[audioMotion](https://github.com/hvianna/audioMotion-analyzer)** | High-resolution real-time spectrum analyzer with adjustable bar, radial, and other styles.<br><sub>Good for: Music visualizer · Also in: [Music Visualization](../styles/audio.en.md)</sub><br><sub>⚠️ AGPL-3.0: if used in a network service offered to others, you must publish your modified source.</sub> | JavaScript<br><sub>AGPL-3.0</sub> | 987 | 2026‑07 |
 | **[party-mode](https://github.com/preziotte/party-mode)** | Experimental D3-based music visualizer with several rhythmic geometric patterns.<br><sub>Good for: Music visualizer · Also in: [Music Visualization](../styles/audio.en.md)</sub> | JavaScript<br><sub>See repo</sub> | 811 | 2026‑08 |
 | **[drawsvg](https://github.com/cduck/drawsvg)** | Generate SVG graphics and animations from Python, with interactive preview in Jupyter.<br><sub>Good for: SVG animation · Also in: [Motion Graphics](../styles/mg.en.md)</sub> | Python<br><sub>MIT</sub> | 704 | 2026‑11 |
 | **[manim-web](https://github.com/maloyan/manim-web)** | A TypeScript port of 3Blue1Brown's Manim that renders in a browser canvas, plus molecular, chemistry, biology and map modules.<br><sub>Good for: Math animation · Web · Also in: [Math Explainer](../styles/math.en.md)</sub> | TypeScript<br><sub>MIT</sub> | 538 | 2026‑11 |
+| **[sjvisualizer](https://github.com/SjoerdTilmans/sjvisualizer)** | Turns spreadsheet data into bar chart races and animated lines, pies and maps, and records them to video as they play.<br><sub>Good for: Data videos</sub><br><sub>⚠️ It records by screen capture, so keep the window visible while recording.</sub> | Python<br><sub>MIT</sub> | 241 | 2026‑09 |
 
 ## Skills and films where AI writes the code · 4
 

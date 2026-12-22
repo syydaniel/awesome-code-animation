@@ -6,7 +6,7 @@
 
 > Glowing wireframes, chamfered frames and futuristic interfaces with decoding text
 
-3 active projects · [Filter this style on the web version](https://syydaniel.github.io/awesome-code-animation/?lang=en&style=scifi#table-sec) · Close to: [Motion Graphics](mg.en.md), [Music Visualization](audio.en.md)
+5 active projects · [Filter this style on the web version](https://syydaniel.github.io/awesome-code-animation/?lang=en&style=scifi#table-sec) · Close to: [Music Visualization](audio.en.md), [Motion Graphics](mg.en.md)
 
 ## Core: start with these
 
@@ -15,6 +15,13 @@
 | **[Arwes](https://github.com/arwes/arwes)** | Sci-fi web UI framework with futuristic effects: glowing borders, expanding lines, and text decoding.<br><sub>Good for: Sci-fi UI · Also in: [Motion Graphics](../styles/mg.en.md)</sub> | TypeScript<br><sub>MIT</sub> | 7.6k | 2026‑07 |
 | **[Cosmic UI](https://github.com/rizznme/cosmic-ui)** | Sci-fi themed component collection for building spaceship-console style interfaces.<br><sub>Good for: Sci-fi UI</sub> | Astro / CSS<br><sub>MIT</sub> | 772 | 2026‑12 |
 | **[HaloFlux](https://github.com/Ryder191/haloflux)** | Sci-fi light-ring visualization that pulses to the beat. Pure Canvas in a single HTML file, no dependencies.<br><sub>Good for: Music visualizer · Also in: [Music Visualization](../styles/audio.en.md)</sub><br><sub>⚠️ Noncommercial use only.</sub> | Canvas<br><sub>Non-commercial</sub> | 967 | 2026‑12 |
+
+## Other active tools · 2
+
+| Project | What it does | Written in, license | Stars | Updated |
+| --- | --- | --- | ---: | --- |
+| **[NeonBlade UI](https://github.com/vprix21/neonblade-ui)** | Neon sci-fi web components: glitch text, holographic terrain, circuit backgrounds, cut-corner cards and loaders, copied into your project so you can edit them.<br><sub>Good for: Sci-fi interfaces</sub> | TypeScript (React)<br><sub>MIT</sub> | 148 | 2026‑12 |
+| **[AI Visualizer](https://github.com/jaredrhod/ai-visualizer)** | Four full-screen sci-fi visuals: a live circuit board, a particle orb, a face in Matrix rain and a constellation brain. They move with speech, and a demo mode runs on its own.<br><sub>Good for: Voice visuals · Stream screens · Also in: [Music Visualization](../styles/audio.en.md)</sub><br><sub>⚠️ AGPL-3.0. The face in the rain defaults to the author's AI portrait and can be swapped; everything else is drawn on canvas.</sub> | HTML / Canvas<br><sub>AGPL-3.0</sub> | 131 | 2026‑08 |
 
 <sub>"See repo" means GitHub couldn't detect the license, so check the repository before commercial use.</sub>
 

@@ -483,13 +483,16 @@ RELATED = [
         ("jasonwebb/morphogenesis-resources", "用代码「长出」形态的资料大全：反应扩散、差异生长、黏菌、L 系统", "growing forms with code: reaction-diffusion, differential growth, slime molds, L-systems"),
         ("psykon/awesome-demoscene", "Demoscene 的工具、代码和资料", "demoscene tools, code and reading"),
         ("vanrez-nez/awesome-glsl", "学习 GLSL 着色器的资源合集", "resources for learning GLSL shaders"),
-        ("QianMo/Awesome-Unity-Shader", "浅墨整理的炫酷 Unity 着色器合集（中文）", "a collection of striking Unity shaders, in Chinese")]),
+        ("QianMo/Awesome-Unity-Shader", "浅墨整理的炫酷 Unity 着色器合集（中文）", "a collection of striking Unity shaders, in Chinese"),
+        ("ManimCommunity/awesome-manim", "用 Manim 做视频的作者名单", "people who make videos with Manim")]),
     ("Claude / Opus 作品和提示词（少数作品用了 Blender 或生成模型，请自行甄别）", "Claude / Opus films and prompts (a few use Blender or generation models, so check first)", [
         ("yihui-dev/awesome-opus5-5-videos", "用 Claude Opus 5.5 做出的视频和背后的提示词", "videos made with Claude Opus 5.5 and the prompts behind them"),
         ("joeseesun/opus-video-prompts", "中文整理的 Opus 5.5 代码视频案例和可复制的提示词", "Opus 5.5 code-video examples and copyable prompts, in Chinese"),
         ("athemeroy/awesome-claude-5-5-videos", "标注了来源和模型的 Claude 5.5 视频工作流", "Claude 5.5 video workflows with source and model noted"),
         ("zhuyansen/awesome-opus-5.5-video", "Opus 5.5 做的视频、动态图形、3D 场景和游戏", "videos, motion graphics, 3D scenes and games made with Opus 5.5"),
-        ("opusvideo/awesome-claude-video", "Claude Opus 5.5 视频和动画合集", "Claude Opus 5.5 videos and animation")]),
+        ("opusvideo/awesome-claude-video", "Claude Opus 5.5 视频和动画合集", "Claude Opus 5.5 videos and animation"),
+        ("fengyiqicoder/awesome-fable-5.2", "用 Claude Fable 5.2 做的游戏、3D 世界和网页，能直接打开", "games, 3D worlds and web pages made with Claude Fable 5.2 that you can open"),
+        ("guanmo-ai/awesome-ai-motion", "动效和创意视频，附源码、提示词和制作过程（中文）", "motion design and creative video with source, prompts and making-of notes, in Chinese")]),
     ("AI 做视频的技能（部分会调用生成模型，和这里的收录标准不同）", "AI video skills (some call generation models, so their rules differ)", [
         ("zhuyansen/awesome-claude-video-skills", "让编程助手做视频的技能合集", "skills that let coding agents make videos"),
         ("frankxai/awesome-motion-design-agent-skills", "动效设计方向的 AI 技能合集", "AI skills for motion design")]),
@@ -499,16 +502,17 @@ RELATED = [
 def readme_md(g):
     T = g.T
     agent = sum(1 for p in LIVE if p.get("agent"))
-    banner = "assets/banner.en.png" if g.en and (ROOT / "assets" / "banner.en.png").exists() else "assets/banner.png"
+    art = f"https://raw.githubusercontent.com/syydaniel/syydaniel/main/assets/awesome-code-animation{'-en' if g.en else ''}"  # 横幅和主页共用，在 syydaniel 仓库里画
     channel_n = sum(len(gr["items"]) for ch in CHANNELS for gr in ch["groups"])
     title = T("代码画风图鉴 · Awesome Code Animation", "Awesome Code Animation")
     out = [
         '<div align="center">', "",
-        f'<a href="{page_url(en=g.en)}"><img src="{banner}" alt="{title}" width="100%"></a>', "",
+        f'<a href="{page_url(en=g.en)}"><picture><source media="(prefers-color-scheme: dark)" srcset="{art}-dark.svg"><img src="{art}-light.svg" alt="{title}" width="100%"></picture></a>', "",
         f"# {title}", "",
-        T("**用代码画动画、做 MV 的开源项目合集，按画风索引。**", "**Open-source tools for making animations and music videos with code, indexed by visual style.**"), "",
-        T(f"一共 {len(styles)} 种画风。还在更新的好项目排在前面，停更的放进归档。",
-          f"{len(styles)} styles in total. Good projects that are still being updated come first. Projects that have stopped go to the archive."), "",
+        T("能用代码做动画和 MV 的开源项目，我收集了一份，按画风分好了。",
+          "Open-source projects for making animations and music videos with code, sorted by visual style."), "",
+        T(f"一共 {len(styles)} 种画风。每种里我最推荐的几个叫「核心」，排在最前面，一年没更新的会挪到归档。",
+          f"There are {len(styles)} styles. My picks in each one are marked as core and come first. Anything without an update for a year moves to the archive."), "",
         " ".join([
             "[![Awesome](https://awesome.re/badge.svg)](https://awesome.re)",
             f"[![GitHub Stars](https://img.shields.io/github/stars/{REPO}?style=social)]({REPO_URL})",
@@ -520,18 +524,18 @@ def readme_md(g):
         f"**[{T('打开网页版', 'Open the web version')}]({page_url(en=g.en)})** · [{T('English', 'Chinese version')}]({'README.md' if g.en else 'README.en.md'}) · [{T('推荐项目', 'Suggest a project')}]({REPO_URL}/issues/new/choose)", "",
         "</div>", "",
         '<a name="picks"></a>', "", T("## 按目的挑", "## Start from your goal"), "", picks_md(g), "",
-        T(f"有关键词想直接搜、想按语言筛，用[网页版的项目总表]({page_url('table-sec')})。", f"To search by keyword or filter by language, use the [table on the web version]({page_url('table-sec', True)})."), "",
+        T(f"想直接搜关键词，或者只看某种编程语言的，网页版里有[一张总表]({page_url('table-sec')})。", f"To search by keyword or filter by language, use the [table on the web version]({page_url('table-sec', True)})."), "",
         '<a name="index"></a>', "", T("## 看图挑画风", "## Browse styles by picture"), "",
-        T("说不出叫什么，就看图。点进去先是这种画风的核心项目，再是其他在更新的。名字后面的数字是在更新的项目数，样图都是用代码画的。",
+        T("想要的那种画面叫不出名字也没关系，看图找就行，样图都是用代码画的。名字后面的数字，是这种画风里还在更新的项目有多少个。",
           "Can't name it? Go by the picture. Each page opens with that style's core projects, then the other active ones. The number counts active projects, and every thumbnail is drawn with code."), "",
         T(f"### 主流画风 · {len(MAIN)} 种", f"### Main styles · {len(MAIN)}"), "", index_cells(MAIN, g), "",
         '<a name="niche"></a>', "", T(f"### 小众画风 · {len(NICHE)} 种", f"### Niche styles · {len(NICHE)}"), "",
-        T("用的人比较少的画风，收录门槛是 20 星。", "Less common styles. The bar here is 20 stars."), "",
+        T("做的人少一些，所以门槛低，有 20 颗星就收。主流画风要 200 颗。", "Less common styles, so the bar is lower: 20 stars here, 200 for the main styles."), "",
         index_cells(NICHE, g, 4, 2), "",
         '<a name="relations"></a><a name="all"></a><a name="archive"></a>', "", T("## 专题清单", "## Lists by topic"), "",
         T("| 清单 | 里面是什么 |", "| List | What's inside |"), "| --- | --- |",
-        T(f"| [让 AI 写代码出片](lists/ai.md) · {agent} | 让 Claude、Opus 等 AI 编程助手写代码来出画面的技能和作品 |",
-          f"| [AI writes the code](lists/ai.en.md) · {agent} | Skills and films where coding agents such as Claude or Opus write the code |"),
+        T(f"| [让 AI 写代码出片](lists/ai.md) · {agent} | 让 Claude Code 这类 AI 编程助手写代码来出画面的技能和作品 |",
+          f"| [AI writes the code](lists/ai.en.md) · {agent} | Skills and films where coding agents such as Claude Code write the code |"),
         T(f"| [three.js 出片通道](lists/threejs.md) · {channel_n} | 把 three.js 场景变成视频：出片管线、AI 技能、镜头特效 |",
           f"| [three.js films](lists/threejs.en.md) · {channel_n} | Turning three.js scenes into video: pipelines, AI skills, effects |"),
         T(f"| [关系图谱](lists/relations.md) · {len(relations)} | 项目之间的关系：替代、插件、演化 |",
@@ -541,7 +545,7 @@ def readme_md(g):
         *newest_md(g),
         *showcase_short(g),
         '<a name="rules"></a>', "", T("## 收录标准", "## What gets listed"), "",
-        T("画面必须由代码绘制或渲染。用视频、图像生成模型出画面的不收，用 Blender 等 3D 软件出画面的也不收；带有可选生成功能的，会在说明里注明。",
+        T("画面得是代码画出来的。靠视频模型、图像模型出画面的没有收，用 Blender 这类 3D 软件渲染的也没有收。有的项目带着可选的生成功能，我会在说明里写一句。",
           "Frames must be drawn or rendered by code. Projects that make their pictures with video or image generation models aren't listed, and neither are ones that render through Blender or other 3D apps. Optional generation features are noted on the entry."), "",
         T("| 分层 | 怎么算 |", "| Tier | How it works |"), "| --- | --- |",
         T(f"| **核心** | 人工挑选，每种画风最多 {CORE_MAX} 个，并且近一年有更新 |", f"| **Core** | Hand-picked, up to {CORE_MAX} per style, and updated within the last year |"),
@@ -551,9 +555,9 @@ def readme_md(g):
         T("星数和分层每周一自动刷新。看过但没收的，连同原因记在 [`data/excluded.json`](data/excluded.json)。",
           "Stars and tiers refresh every Monday. Projects we looked at and left out are in [`data/excluded.json`](data/excluded.json), with reasons in Chinese."), "",
         T("## 参与", "## Contributing"), "",
-        T(f"发现好项目，[提个 Issue]({REPO_URL}/issues/new/choose) 就行；想直接改数据，看 [CONTRIBUTING.md](CONTRIBUTING.md)。README、`styles/`、`lists/` 和网页都由 `python scripts/build.py` 生成，请不要手改。",
+        T(f"看到好的项目，[提个 Issue]({REPO_URL}/issues/new/choose) 告诉我就行，自己写的也可以。想直接改数据的话看 [CONTRIBUTING.md](CONTRIBUTING.md)。这一页、`styles/`、`lists/` 和网页都是 `python scripts/build.py` 生成的，手改的下次会被盖掉。",
           f"Found a good project? [Open an issue]({REPO_URL}/issues/new/choose). To edit the data yourself, see [CONTRIBUTING.en.md](CONTRIBUTING.en.md). The READMEs, `styles/`, `lists/` and the web page are generated by `python scripts/build.py`, so please don't edit them by hand."), "",
-        T(f"觉得有用，可以点个 [⭐ Star]({REPO_URL})，下次好找，也能让更多人看到。", f"If it helped, a [⭐ star]({REPO_URL}) makes it easier to find again, for you and for others."), "",
+        T(f"用得上的话点个 [⭐ Star]({REPO_URL})，下次好找。", f"If it helped, a [⭐ star]({REPO_URL}) makes it easier to find again, for you and for others."), "",
         T("<details><summary><b>相关合集</b></summary>", "<details><summary><b>Related lists</b></summary>"), "",
     ]
     for zh, en, items in RELATED:
@@ -563,7 +567,7 @@ def readme_md(g):
         "## Star History", "",
         f"[![Star History Chart](https://api.star-history.com/svg?repos={REPO}&type=Date)](https://star-history.com/#{REPO}&Date)", "",
         T("## 许可", "## License"), "",
-        T("整理内容以 [CC0 1.0](LICENSE) 发布，可以自由使用。`docs/showcase/` 里的作品版权归各自作者。各项目的许可证以其仓库为准。",
+        T("这份整理是 [CC0 1.0](LICENSE)，随便用。`docs/showcase/` 里的作品归各自的作者，每个项目的许可看它自己的仓库。",
           "The curation is released under [CC0 1.0](LICENSE) and is free to use. Works in `docs/showcase/` stay with their authors. Each project keeps its own license."), "",
     ]
     return "\n".join(out)

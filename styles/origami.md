@@ -6,7 +6,7 @@
 
 > 一张纸按折痕折起来，纸模、纸雕和纸艺风 3D
 
-8 个在更新的项目 · [在网页版里筛选这种画风](https://syydaniel.github.io/awesome-code-animation/?lang=zh&style=origami#table-sec) · 相近的画风：[3D 渲染](3d.md)
+9 个在更新的项目 · [在网页版里筛选这种画风](https://syydaniel.github.io/awesome-code-animation/?lang=zh&style=origami#table-sec) · 相近的画风：[3D 渲染](3d.md)
 
 ## 核心：先用这几个
 
@@ -25,6 +25,12 @@
 | **[Papercraft World](https://github.com/andrewwoan/aimee-xus-papercraft-world)** | 纸艺风格的季节主题 3D 作品集网站，可以当纸艺画风的 three.js 参考。<br><sub>适合：纸艺 3D 网页 · 也在：[3D 渲染](../styles/3d.md)</sub> | three.js<br><sub>MIT</sub> | 229 | 2026‑10 |
 | **[Oriedita](https://github.com/oriedita/oriedita)** | 折纸折痕编辑器和折叠模拟器（Orihime 的分支）。<br><sub>适合：折纸设计</sub><br><sub>⚠️ 以图形界面为主。</sub> | Java<br><sub>见仓库</sub> | 139 | 2026‑12 |
 | **[kami](https://github.com/maxwase/kami)** | 用物理铰链驱动的折纸模拟器。<br><sub>适合：折纸模拟</sub> | Rust<br><sub>MIT</sub> | 135 | 2026‑11 |
+
+## 让 AI 写代码的技能和作品 · 1
+
+| 项目 | 能做什么 | 写法和许可证 | 星数 | 更新 |
+| --- | --- | --- | ---: | --- |
+| **[Papercraft](https://github.com/xikhar/papercraft)** | 让 AI 编程助手搭立体书风格的场景：纸片从地面沿折痕立起来，有纸边、软阴影和微距景深，能导出横屏竖屏视频。<br><sub>适合：短片 · 互动场景 · 也在：[3D 渲染](../styles/3d.md)</sub><br><sub>⚠️ 可以接图像、视频生成服务做素材，默认不用，纯代码就能出片。</sub> | JavaScript（three.js）<br><sub>MIT</sub> | 5.1k | 2026‑12 |
 
 <sub>许可证写「见仓库」的，是 GitHub 没能自动识别，商用前请到仓库里核对原文。</sub>
 
