@@ -6,7 +6,7 @@
 
 > 现场写代码出画面，视频合成器质感
 
-18 个在更新的项目 · [在网页版里筛选这种画风](https://syydaniel.github.io/awesome-code-animation/?lang=zh&style=live#table-sec) · 相近的画风：[着色器 · 迷幻光影](shader.md)、[3D 渲染](3d.md)、[音乐可视化](audio.md)
+19 个在更新的项目 · [在网页版里筛选这种画风](https://syydaniel.github.io/awesome-code-animation/?lang=zh&style=live#table-sec) · 相近的画风：[着色器 · 迷幻光影](shader.md)、[3D 渲染](3d.md)、[音乐可视化](audio.md)
 
 ## 核心：先用这几个
 
@@ -18,7 +18,7 @@
 | **[ossia score](https://github.com/ossia/score)** | 多媒体时间线编排工具，可同步音频、视频、灯光和着色器。<br><sub>适合：演出 · 装置</sub> | C++（图形界面）<br><sub>见仓库</sub> | 2.1k | 2026‑12 |
 | **[GLSL Sandbox](https://github.com/mrdoob/glsl-sandbox)** | three.js 作者做的着色器编辑器和作品画廊，打开就能改代码看效果。<br><sub>适合：着色器画廊 · 也在：[着色器 · 迷幻光影](../styles/shader.md)</sub> | JavaScript<br><sub>MIT</sub> | 1.7k | 2026‑08 |
 
-## 其他在更新的工具 · 13
+## 其他在更新的工具 · 14
 
 | 项目 | 能做什么 | 写法和许可证 | 星数 | 更新 |
 | --- | --- | --- | ---: | --- |
@@ -35,6 +35,7 @@
 | **[Toaster](https://github.com/StopBanning/toaster)** | 电脑放什么歌，它就边听边写成会亮的代码，后面配多米诺、星球这些跟着鼓点动的画面。<br><sub>适合：音乐可视化 · 现场 · 也在：[音乐可视化](../styles/audio.md)</sub><br><sub>⚠️ 地球和 backrooms 两个背景是下载的现成视频，其他场景由代码画。</sub> | JavaScript<br><sub>MIT</sub> | 339 | 2026‑12 |
 | **[Radiance](https://github.com/zbanks/radiance)** | 给 VJ 用的视频艺术软件：节拍检测、着色器效果链、GIF 和视频素材混合。<br><sub>适合：VJ · 也在：[着色器 · 迷幻光影](../styles/shader.md)、[音乐可视化](../styles/audio.md)</sub> | C++<br><sub>见仓库</sub> | 249 | 2026‑04 |
 | **[Patchies](https://github.com/heypoom/patchies)** | 网页里的创意编程连线工具：把 p5.js、Hydra、GLSL、three.js 等小程序像模块一样连起来，做声画联动。<br><sub>适合：现场编程 · 创意编程 · 也在：[生成艺术 · 几何](../styles/gen.md)</sub><br><sub>⚠️ AGPL-3.0 许可。</sub> | TypeScript / 网页<br><sub>AGPL-3.0</sub> | 218 | 2026‑11 |
+| **[Bytebeat Composer](https://github.com/SthephanShinkufag/bytebeat-composer)** | 写一行公式就能出一段音乐，波形跟着画在屏幕上，有描点、连线、频谱几种画法，还带一大库现成曲子。<br><sub>适合：音乐可视化 · 现场演出 · 也在：[示波器 · 矢量光线](../styles/scope.md)</sub> | JavaScript<br><sub>MIT</sub> | 162 | 2026‑11 |
 
 <sub>许可证写「见仓库」的，是 GitHub 没能自动识别，商用前请到仓库里核对原文。</sub>
 

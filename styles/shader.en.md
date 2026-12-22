@@ -6,7 +6,7 @@
 
 > Procedural light, noise, fluid gradients and abstract forms
 
-92 active projects · [Filter this style on the web version](https://syydaniel.github.io/awesome-code-animation/?lang=en&style=shader#table-sec) · Close to: [3D](3d.en.md), [Liquid Glass](liquid.en.md), [Live Coding & VJ](live.en.md)
+93 active projects · [Filter this style on the web version](https://syydaniel.github.io/awesome-code-animation/?lang=en&style=shader#table-sec) · Close to: [3D](3d.en.md), [Liquid Glass](liquid.en.md), [Live Coding & VJ](live.en.md)
 
 ## Core: start with these
 
@@ -19,7 +19,7 @@
 | **[TypeGPU](https://github.com/software-mansion/TypeGPU)** | Toolkit for writing WebGPU shaders in TypeScript. Type-safe, works on the web and in React Native.<br><sub>Good for: WebGPU shaders</sub> | TypeScript / WebGPU<br><sub>MIT</sub> | 3.4k | 2026‑12 |
 | **[Shaders](https://github.com/shader-effects-inc/shaders)** | WebGPU effect components for React, Vue, Svelte, Solid, and other frameworks.<br><sub>Good for: Web effects</sub> | TypeScript<br><sub>MIT</sub> | 6.2k | 2026‑12 |
 
-## Other active tools · 82
+## Other active tools · 83
 
 | Project | What it does | Written in, license | Stars | Updated |
 | --- | --- | --- | ---: | --- |
@@ -89,6 +89,7 @@
 | **[Plasma UI](https://github.com/CruxGarden/plasma-ui)** | Liquid React panels rendered in WebGL: they fuse like droplets when they touch and refract whatever is behind them.<br><sub>Good for: Liquid glass · Interfaces · Also in: [Liquid Glass](../styles/liquid.en.md)</sub><br><sub>⚠️ Pre-1.0 and GPU-heavy; does not run well on mobile.</sub> | TypeScript (React / WebGL)<br><sub>MIT</sub> | 352 | 2026‑12 |
 | **[ShaderMania](https://github.com/markusmoenig/ShaderMania)** | Metal fragment shader editor for macOS and iPadOS.<br><sub>Good for: Shader editors</sub> | Swift (macOS / iPad)<br><sub>MIT</sub> | 350 | 2026‑05 |
 | **[Ultimate Retro Shaders](https://github.com/Zorochase/ultimate-retro-shader-collection)** | Retro shader collection for Godot 4, giving the dithering, low-poly, and texture-wobble look of the PS1 and N64 era.<br><sub>Good for: PS1 retro 3D · Also in: [Pixel & Retro](../styles/pixel.en.md), [3D](../styles/3d.en.md)</sub> | Godot Shader<br><sub>MIT</sub> | 349 | 2026‑08 |
+| **[Sketch](https://github.com/spite/sketch)** | Experiments that turn 3D models into drawings, with cross-hatching and engraving produced live by shaders.<br><sub>Good for: Shader footage · Learning · Also in: [Hand-drawn & Whiteboard](../styles/hand.en.md)</sub> | JavaScript (three.js)<br><sub>MIT</sub> | 337 | 2026‑08 |
 | **[Poseidon](https://github.com/owenyuwono/poseidon)** | GPU-driven real-time FFT ocean, in three.js with WebGPU.<br><sub>Good for: Ocean · Also in: [3D](../styles/3d.en.md)</sub> | three.js / TSL<br><sub>MIT</sub> | 330 | 2026‑08 |
 | **[Singularity](https://github.com/MisterPrada/singularity)** | Black hole written in TSL, the three.js shading language. Runs on WebGPU and WebGL.<br><sub>Good for: Space effects · Also in: [Space & Stars](../styles/space.en.md)</sub> | three.js / TSL<br><sub>See repo</sub> | 324 | 2026‑02 |
 | **[Natural Disasters](https://github.com/Token-Gremlin/natural-disasters)** | Fully procedural cinematic ocean and extreme weather simulation in the browser: storms, waves, tornadoes.<br><sub>Good for: Weather effects · Also in: [Particles & Physics](../styles/particle.en.md), [3D](../styles/3d.en.md)</sub> | WebGPU<br><sub>MIT</sub> | 319 | 2026‑09 |

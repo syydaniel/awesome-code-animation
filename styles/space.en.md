@@ -6,7 +6,7 @@
 
 > The solar system, starfields, galaxy arms and black holes
 
-10 active projects · [Filter this style on the web version](https://syydaniel.github.io/awesome-code-animation/?lang=en&style=space#table-sec) · Close to: [Shaders & Psychedelic](shader.en.md), [3D](3d.en.md), [Particles & Physics](particle.en.md)
+12 active projects · [Filter this style on the web version](https://syydaniel.github.io/awesome-code-animation/?lang=en&style=space#table-sec) · Close to: [Shaders & Psychedelic](shader.en.md), [3D](3d.en.md), [Particles & Physics](particle.en.md)
 
 ## Core: start with these
 
@@ -17,16 +17,18 @@
 | **[Singularity](https://github.com/MisterPrada/singularity)** | Black hole written in TSL, the three.js shading language. Runs on WebGPU and WebGL.<br><sub>Good for: Space effects · Also in: [Shaders & Psychedelic](../styles/shader.en.md)</sub> | three.js / TSL<br><sub>See repo</sub> | 324 | 2026‑02 |
 | **[Solar Wanderer](https://github.com/hyqzz/Solar-Wanderer)** | A 1:1 real-time solar system in the browser using NASA JPL ephemeris data. Fly to any planet.<br><sub>Good for: Solar system animation · Also in: [3D](../styles/3d.en.md)</sub> | three.js<br><sub>MIT</sub> | 799 | 2026‑11 |
 
-## Other active tools · 6
+## Other active tools · 8
 
 | Project | What it does | Written in, license | Stars | Updated |
 | --- | --- | --- | ---: | --- |
 | **[linecast](https://github.com/ashuttl/linecast)** | Weather, tides, sun, moon, and stars in the terminal, in a retro almanac style.<br><sub>Good for: Terminal sky charts · Also in: [ASCII & Terminal](../styles/ascii.en.md)</sub> | CLI<br><sub>MIT</sub> | 720 | 2026‑12 |
 | **[mote](https://github.com/3merillon/mote)** | A whole planet generated in the browser. Fly from orbit down to the pebbles at your feet, and drag the sun to set it.<br><sub>Good for: Planet flyovers · Backgrounds · Also in: [3D](../styles/3d.en.md), [Procedural Generation](../styles/procgen.en.md)</sub><br><sub>⚠️ Desktop Chrome or Edge 157+ only. Uses about 5 GB of GPU memory at 1080p.</sub> | TypeScript / WebGPU<br><sub>MIT</sub> | 351 | 2026‑12 |
+| **[Poetry Cloud](https://github.com/Cohenjikan/shiyun)** | Three thousand years of Chinese poetry as a galaxy you can fly through. Each of 33,000 poets is a star, linked by poems they wrote to each other.<br><sub>Good for: Data visualisation · Interactive scenes · Also in: [Data Animation](../styles/data.en.md)</sub><br><sub>⚠️ The licence does not allow commercial use.</sub> | TypeScript (three.js)<br><sub>See repo</sub> | 304 | 2026‑12 |
 | **[I, Voyager Planetarium](https://github.com/ivoyager/planetarium)** | Open-source solar system simulation built on Godot.<br><sub>Good for: Solar system · Also in: [3D](../styles/3d.en.md)</sub> | Godot<br><sub>Apache-2.0</sub> | 163 | 2026‑12 |
 | **[Galaxy Simulation](https://github.com/N0rvel/galaxy_sim)** | Simulates gravity between thousands of particles with three.js and shaders: a single galaxy, two colliding galaxies or an expanding universe.<br><sub>Good for: Galaxies · Particles · Also in: [Particles & Physics](../styles/particle.en.md)</sub> | JavaScript (three.js)<br><sub>MIT</sub> | 162 | 2026‑08 |
 | **[Black Hole](https://github.com/ibra-kdbra/black-hole)** | Black hole and accretion disk made with three.js and GLSL shaders.<br><sub>Good for: Space effects · Also in: [Shaders & Psychedelic](../styles/shader.en.md)</sub> | three.js / GLSL<br><sub>MIT</sub> | 115 | 2026‑12 |
 | **[Galaxy Shader](https://github.com/AmitDigga/threejs-galaxy-shader)** | High-performance three.js galaxy shader with adjustable colors, spiral arms, and black hole effects.<br><sub>Good for: Galaxy effects · Also in: [Shaders & Psychedelic](../styles/shader.en.md), [Particles & Physics](../styles/particle.en.md)</sub> | three.js<br><sub>MIT</sub> | 73 | 2026‑03 |
+| **[NASA-Punk: Observatory](https://github.com/flowersauce/NASA-Punk_Observatory)** | A solar system observatory with planets made from point clouds and noise, framed by retro space-agency instruments. Works as a live wallpaper.<br><sub>Good for: Backgrounds · Interactive scenes · Also in: [Sci-fi HUD](../styles/scifi.en.md)</sub> | JavaScript (three.js)<br><sub>MIT</sub> | 32 | 2026‑05 |
 
 <sub>"See repo" means GitHub couldn't detect the license, so check the repository before commercial use.</sub>
 

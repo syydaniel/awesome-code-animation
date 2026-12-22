@@ -6,7 +6,7 @@
 
 > Isometric blocks, voxel terrain and little figures
 
-12 active projects · [Filter this style on the web version](https://syydaniel.github.io/awesome-code-animation/?lang=en&style=iso#table-sec) · Close to: [Motion Graphics](mg.en.md), [3D](3d.en.md), [Pixel & Retro](pixel.en.md)
+14 active projects · [Filter this style on the web version](https://syydaniel.github.io/awesome-code-animation/?lang=en&style=iso#table-sec) · Close to: [Pixel & Retro](pixel.en.md), [Motion Graphics](mg.en.md), [3D](3d.en.md)
 
 ## Core: start with these
 
@@ -17,15 +17,16 @@
 | **[Bonsai](https://github.com/scallyw4g/bonsai)** | Procedurally generated voxel engine. Terrain and buildings are grown from code.<br><sub>Good for: Procedural voxels · Also in: [Procedural Generation](../styles/procgen.en.md), [3D](../styles/3d.en.md)</sub> | C<br><sub>WTFPL</sub> | 1.5k | 2026‑12 |
 | **[isometric](https://github.com/elchininet/isometric)** | A lightweight library for isometric projections in SVG: rectangles, circles, paths and text on isometric planes, with SVG animation support.<br><sub>Good for: Isometric art · SVG animation</sub> | TypeScript<br><sub>Apache-2.0</sub> | 258 | 2026‑12 |
 
-## Other active tools · 3
+## Other active tools · 4
 
 | Project | What it does | Written in, license | Stars | Updated |
 | --- | --- | --- | ---: | --- |
 | **[MarkovJunior](https://github.com/mxgmn/MarkovJunior)** | From the same author: a procedural generation language that uses rewrite rules to grow mazes, cities, and voxel buildings step by step. Comes with 153 example animations.<br><sub>Good for: Procedural generation · Also in: [Procedural Generation](../styles/procgen.en.md), [Pixel & Retro](../styles/pixel.en.md)</sub> | C#<br><sub>MIT</sub> | 8.7k | 2026‑03 |
 | **[ply2d](https://github.com/danielwh2/ply2d)** | Turns 3D models or stacked slices into pixel cars and houses you can spin, drawn on a plain web canvas.<br><sub>Good for: Pixel props · Web · Also in: [Pixel & Retro](../styles/pixel.en.md)</sub> | TypeScript<br><sub>MIT</sub> | 3k | 2026‑12 |
 | **[Pixel VFX Codex](https://github.com/888wing/pixel-vfx-codex)** | 138 pixel-art effects: fireballs, lightning, slashes, summons and ultimate moves. Switch between three cameras, tune the settings, export sprite sheets, or copy a prompt for your AI to rebuild one.<br><sub>Good for: Pixel effects · Also in: [Pixel & Retro](../styles/pixel.en.md), [Particles & Physics](../styles/particle.en.md)</sub><br><sub>⚠️ One of the prompt options targets image models and can be ignored; the effects themselves are all drawn in code.</sub> | JavaScript<br><sub>MIT</sub> | 216 | 2026‑11 |
+| **[Noxe Pixel Engine](https://github.com/danieljan-design/noxe-pixel-engine)** | Draws small 3D scenes as pixel art in real time, with day and night, rain and snow, synthesised sound and 60 fps video export.<br><sub>Good for: Shorts · Backgrounds · Also in: [Pixel & Retro](../styles/pixel.en.md)</sub> | JavaScript (three.js)<br><sub>MIT</sub> | 81 | 2026‑11 |
 
-## Skills and films where AI writes the code · 5
+## Skills and films where AI writes the code · 6
 
 | Project | What it does | Written in, license | Stars | Updated |
 | --- | --- | --- | ---: | --- |
@@ -34,6 +35,7 @@
 | **[iso-figure](https://github.com/MrBongoC/ai-iso-skill)** | A Claude skill: name an object and get one HTML file with a hairline isometric drawing whose parts move, count or play notes when pressed.<br><sub>Good for: Isometric figures · Interactive animation · Also in: [Motion Graphics](../styles/mg.en.md)</sub> | SVG / skill<br><sub>MIT</sub> | 409 | 2026‑10 |
 | **[Xiaoer WeChat SVG](https://github.com/Jane-xiaoer/xiaoer-wx-svg)** | Makes WeChat articles move: line art that draws itself, rolling numbers, and small isometric scenes that assemble piece by piece.<br><sub>Good for: WeChat articles · Also in: [Motion Graphics](../styles/mg.en.md)</sub> | Python / SVG<br><sub>MIT</sub> | 273 | 2026‑11 |
 | **[Cool Particles / Fun Isometric](https://github.com/kelvinkn17/skills)** | Two agent skills: one turns objects, text or logos into glowing particle loops, the other makes animated isometric icons. Both export video with a transparent background.<br><sub>Good for: Particle animation · Animated icons · Also in: [Particles & Physics](../styles/particle.en.md)</sub> | TypeScript<br><sub>MIT</sub> | 140 | 2026‑12 |
+| **[Diorama](https://github.com/educlopez/diorama)** | Describe a place and your coding agent builds a small moving diorama with cars and cranes, in vector, 3D, pixel or dithered style.<br><sub>Good for: Web animation · Illustration · Also in: [Dither & 1-bit](../styles/dither.en.md), [Pixel & Retro](../styles/pixel.en.md)</sub> | JavaScript (SVG, three.js, Canvas)<br><sub>MIT</sub> | 75 | 2026‑12 |
 
 <sub>"See repo" means GitHub couldn't detect the license, so check the repository before commercial use.</sub>
 

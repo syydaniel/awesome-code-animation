@@ -6,7 +6,7 @@
 
 > 公式、坐标系、几何变换，3B1B 式的蓝黑画面
 
-22 个在更新的项目 · [在网页版里筛选这种画风](https://syydaniel.github.io/awesome-code-animation/?lang=zh&style=math#table-sec) · 相近的画风：[代码演示风](code.md)、[数据可视化动画](data.md)、[分形 · 混沌 · 数学艺术](fractal.md)
+23 个在更新的项目 · [在网页版里筛选这种画风](https://syydaniel.github.io/awesome-code-animation/?lang=zh&style=math#table-sec) · 相近的画风：[代码演示风](code.md)、[数据可视化动画](data.md)、[分形 · 混沌 · 数学艺术](fractal.md)
 
 ## 核心：先用这几个
 
@@ -18,7 +18,7 @@
 | **[Mafs](https://github.com/stevenpetryk/mafs)** | React 数学交互组件：坐标系、函数图像、向量，能做可拖动的数学讲解动画。<br><sub>适合：数学交互</sub> | React<br><sub>MIT</sub> | 3.5k | 2026‑11 |
 | **[Code2Video](https://github.com/showlab/Code2Video)** | 学术项目：让大模型编写 Manim 代码，自动生成教学讲解视频，画面全部由代码渲染。<br><sub>适合：讲解视频</sub> | Python<br><sub>MIT</sub> | 2.6k | 2026‑11 |
 
-## 其他在更新的工具 · 10
+## 其他在更新的工具 · 11
 
 | 项目 | 能做什么 | 写法和许可证 | 星数 | 更新 |
 | --- | --- | --- | ---: | --- |
@@ -31,6 +31,7 @@
 | **[manim-physics](https://github.com/Matheart/manim-physics)** | Manim 的物理模拟扩展：刚体、电磁场、波动、单摆等物理动画。<br><sub>适合：讲解视频 · 也在：[粒子 · 流体 · 物理](../styles/particle.md)</sub> | Python<br><sub>MIT</sub> | 416 | 2026‑10 |
 | **[manim-voiceover](https://github.com/ManimCommunity/manim-voiceover)** | 给 Manim 动画加配音，按语音时间自动对齐动画节奏。<br><sub>适合：讲解视频</sub> | Python<br><sub>MIT</sub> | 337 | 2026‑06 |
 | **[Fractal Garden](https://github.com/trebeljahr/fractal-garden)** | 浏览器里的 62 种分形：缩放曼德博集合、穿越门格海绵、自己写 L 系统，每种都附构造讲解。<br><sub>适合：分形 · 数学艺术 · 也在：[分形 · 混沌 · 数学艺术](../styles/fractal.md)</sub> | TypeScript<br><sub>MIT</sub> | 170 | 2026‑11 |
+| **[spectrometry.mp4](https://github.com/ec175/spectrometry_public)** | 一个科普视频号的全套画面代码：风洞、电场线、示波器、分子轨道，每个都能单独跑出一段视频。<br><sub>适合：科普短片 · 学习 · 也在：[示波器 · 矢量光线](../styles/scope.md)、[流场 · 风场](../styles/flow.md)</sub> | Python<br><sub>MIT</sub> | 62 | 2026‑11 |
 | **[Fractalshades](https://github.com/GBillotey/Fractalshades)** | 用 Python 脚本做分形深度放大，能放大到 10 的 2000 次方以上，自带推进和平移镜头的影片接口。<br><sub>适合：分形放大影片 · 也在：[分形 · 混沌 · 数学艺术](../styles/fractal.md)</sub> | Python<br><sub>MIT</sub> | 37 | 2026‑08 |
 
 ## 让 AI 写代码的技能和作品 · 7

@@ -6,7 +6,7 @@
 
 > Flat shapes, springy easing and shape morphs
 
-108 active projects · [Filter this style on the web version](https://syydaniel.github.io/awesome-code-animation/?lang=en&style=mg#table-sec) · Close to: [Kinetic Type & Lyrics](type.en.md), [Shorts, Captions & Editing](short.en.md), [3D](3d.en.md)
+109 active projects · [Filter this style on the web version](https://syydaniel.github.io/awesome-code-animation/?lang=en&style=mg#table-sec) · Close to: [Kinetic Type & Lyrics](type.en.md), [Shorts, Captions & Editing](short.en.md), [3D](3d.en.md)
 
 ## Core: start with these
 
@@ -56,7 +56,7 @@
 | **[drawsvg](https://github.com/cduck/drawsvg)** | Generate SVG graphics and animations from Python, with interactive preview in Jupyter.<br><sub>Good for: SVG animation · Also in: [Data Animation](../styles/data.en.md)</sub> | Python<br><sub>MIT</sub> | 704 | 2026‑11 |
 | **[Remotion Bits](https://github.com/av/remotion-bits)** | Ready-made animation components for Remotion: text effects, gradient transitions, particles, 3D scenes, charts and more; pull in only what you need.<br><sub>Good for: MG components · Short videos · Also in: [Kinetic Type & Lyrics](../styles/type.en.md), [Particles & Physics](../styles/particle.en.md)</sub><br><sub>⚠️ Not affiliated with the Remotion team.</sub> | TypeScript (Remotion)<br><sub>MIT</sub> | 531 | 2026‑09 |
 
-## Skills and films where AI writes the code · 70
+## Skills and films where AI writes the code · 71
 
 | Project | What it does | Written in, license | Stars | Updated |
 | --- | --- | --- | ---: | --- |
@@ -99,6 +99,7 @@
 | **[Claude Motion Design](https://github.com/howseen-ai/claude-motion-design)** | Skill for pure-code motion videos: HTML + Playwright + ffmpeg, with no AI-generated imagery.<br><sub>Good for: Motion graphics video</sub> | Python<br><sub>MIT</sub> | 976 | 2026‑10 |
 | **[motion-web](https://github.com/feitangyuan/motion-web)** | Another skill set from the onetake author: motion-first creative websites built on vanilla three.js, Canvas, and WebGL.<br><sub>Good for: Motion websites · Also in: [3D](../styles/3d.en.md)</sub> | HTML / JS<br><sub>See repo</sub> | 911 | 2026‑11 |
 | **[Content Studio (design-agent)](https://github.com/langchain-ai/design-agent)** | LangChain's open-source design agent: ask in a chat thread and get on-brand stills, decks, diagrams, charts and motion graphics back. Video is built in HyperFrames; code renders, checks and delivers.<br><sub>Good for: Brand assets · Launch films · Also in: [Data Animation](../styles/data.en.md)</sub><br><sub>⚠️ Built on Deep Agents; full deployment runs in Slack, and it can be tried locally without keys. Image generation is optional and needs your own OpenAI or Google key.</sub> | JavaScript / Python (HyperFrames)<br><sub>Apache-2.0</sub> | 841 | 2026‑12 |
+| **[motlab](https://github.com/staryone/motlab)** | Give a coding agent your assets and a direction. It writes each shot as a canvas page, which you review frame by frame before exporting video.<br><sub>Good for: Product videos · Shorts · Also in: [Shorts, Captions & Editing](../styles/short.en.md)</sub><br><sub>⚠️ Blender can be used for 3D assets but is optional.</sub> | JavaScript (Canvas)<br><sub>Apache-2.0</sub> | 822 | 2026‑12 |
 | **[MotionClone](https://github.com/blixvip/MotionClone)** | Rebuilds a reference video as an editable HyperFrames project and compares it with the original frame by frame.<br><sub>Good for: Motion recreation</sub> | Python<br><sub>See repo</sub> | 757 | 2026‑12 |
 | **[ff-tracking](https://github.com/mrsarac/ff-tracking)** | Short film where a virtual camera films an AI agent's screen and tracks every glyph. Uses fframes two-pass rendering and SkSL shaders; the sound effects are also synthesized in code.<br><sub>Good for: Motion shorts · Also in: [Glitch & Post FX](../styles/glitch.en.md)</sub> | Rust<br><sub>MIT</sub> | 682 | 2026‑10 |
 | **[Opus Video Skills](https://github.com/tuzhechen2005/opus-video-skills)** | Video-making skills for Claude Opus, where every frame and every note is generated in code.<br><sub>Good for: Short films · MV · Also in: [Music Visualization](../styles/audio.en.md)</sub> | JavaScript<br><sub>See repo</sub> | 652 | 2026‑11 |

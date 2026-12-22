@@ -6,7 +6,7 @@
 
 > Real-time shorts from a few KB of code, sine scrollers and rainbow bars
 
-7 active projects · [Filter this style on the web version](https://syydaniel.github.io/awesome-code-animation/?lang=en&style=demoscene#table-sec) · Close to: [Shaders & Psychedelic](shader.en.md), [Live Coding & VJ](live.en.md), [Pixel & Retro](pixel.en.md)
+9 active projects · [Filter this style on the web version](https://syydaniel.github.io/awesome-code-animation/?lang=en&style=demoscene#table-sec) · Close to: [Shaders & Psychedelic](shader.en.md), [Live Coding & VJ](live.en.md), [Pixel & Retro](pixel.en.md)
 
 ## Core: start with these
 
@@ -16,7 +16,7 @@
 | **[Shader Minifier](https://github.com/laurentlb/shader-minifier)** | Shrinks GLSL / HLSL code to the minimum. A must for 4KB and 64KB demos.<br><sub>Good for: Demoscene · Also in: [Shaders & Psychedelic](../styles/shader.en.md)</sub> | F#<br><sub>Apache-2.0</sub> | 589 | 2026‑12 |
 | **[Open Cubic Player](https://github.com/mywave82/opencubicplayer)** | Unix version of the classic DOS player. Plays tracker music such as MOD and S3M, with retro visualizations.<br><sub>Good for: Retro music visualizer · Also in: [Music Visualization](../styles/audio.en.md), [ASCII & Terminal](../styles/ascii.en.md)</sub> | C<br><sub>GPL-2.0</sub> | 458 | 2026‑08 |
 
-## Other active tools · 4
+## Other active tools · 6
 
 | Project | What it does | Written in, license | Stars | Updated |
 | --- | --- | --- | ---: | --- |
@@ -24,6 +24,8 @@
 | **[Rocket (sync tracker)](https://github.com/rocket/rocket)** | The demoscene's sync tool: set keyframes in a tracker-style grid, and cameras, colors and effects follow the music.<br><sub>Good for: Audio-visual sync · Also in: [Live Coding & VJ](../styles/live.en.md)</sub><br><sub>⚠️ It handles only the timeline and parameters; you write the visuals yourself.</sub> | C++ / C / JavaScript<br><sub>Zlib</sub> | 395 | 2026‑11 |
 | **[MinimalGL](https://github.com/yosshin4004/minimal_gl)** | A tool for making 4 KB intros: write one shader for picture and one for sound, see changes live, then pack them into a single exe. Can also save an image sequence.<br><sub>Good for: 4K intros · Also in: [Shaders & Psychedelic](../styles/shader.en.md)</sub><br><sub>⚠️ Windows only; packing needs Visual Studio. The docs are in Japanese.</sub> | C / GLSL (Windows)<br><sub>Apache-2.0</sub> | 83 | 2026‑12 |
 | **[Second Reality (JavaScript port)](https://github.com/covalichou/second-reality-js)** | A browser rewrite of the 1993 DOS demo Second Reality. Open it and watch; comments in the source explain the main effects.<br><sub>Good for: Classic remake · Learning effects · Also in: [Pixel & Retro](../styles/pixel.en.md)</sub><br><sub>⚠️ No license in the repo: fine to learn from, but don't copy the code.</sub> | JavaScript<br><sub>See repo</sub> | 70 | 2026‑02 |
+| **[retro-demoeffects](https://github.com/johangardhage/retro-demoeffects)** | Classic demo effects, each its own small program drawn pixel by pixel on the CPU, so you can study them one at a time.<br><sub>Good for: Learning · Backgrounds</sub> | C++ (SDL3)<br><sub>MIT</sub> | 42 | 2026‑10 |
+| **[Aleph Null](https://github.com/MindlapseDemos/aleph0)** | A DOS demo for Pentium PCs that took second place in the oldskool compo at Assembly 2025. Full source, and it builds on modern machines too.<br><sub>Good for: Finished works · Learning</sub> | C<br><sub>GPL-3.0</sub> | 26 | 2026‑12 |
 
 <sub>"See repo" means GitHub couldn't detect the license, so check the repository before commercial use.</sub>
 

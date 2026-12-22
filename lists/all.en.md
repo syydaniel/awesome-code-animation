@@ -1,6 +1,6 @@
 [← Back to the list](../README.en.md#index) · [Chinese version](all.md)
 
-# All active projects · 461
+# All active projects · 490
 
 Everything updated in the last year, sorted by stars. **Bold** marks core projects. To filter or search, use the [table on the web version](https://syydaniel.github.io/awesome-code-animation/?lang=en#table-sec). Anything older is in the [archive](archive.en.md).
 
@@ -166,6 +166,7 @@ Everything updated in the last year, sorted by stars. **Bold** marks core projec
 | **[GL Transitions](https://github.com/gl-transitions/gl-transitions)** | 2.3k | 2026‑12 | [Shorts, Captions & Editing](../styles/short.en.md), [Glitch & Post FX](../styles/glitch.en.md) | GLSL | See repo |
 | [GLSL Studies](https://github.com/gokayfem/glsl-studies) | 2.3k | 2026‑12 | [Shaders & Psychedelic](../styles/shader.en.md), [Procedural Generation](../styles/procgen.en.md) | GLSL | MIT |
 | [remocn](https://github.com/Remocn/remocn) | 2.3k | 2026‑12 | [Motion Graphics](../styles/mg.en.md), [Shorts, Captions & Editing](../styles/short.en.md) | React / TS | MIT |
+| [THREE.js PathTracing Renderer](https://github.com/erichlof/THREE.js-PathTracing-Renderer) | 2.3k | 2026‑11 | [Path Tracing](../styles/raytrace.en.md), [3D](../styles/3d.en.md) | GLSL (three.js) | CC0-1.0 |
 | [Kubai Icons](https://github.com/kubai087/kubai-icons) | 2.3k | 2026‑12 | [Motion Graphics](../styles/mg.en.md) | JavaScript / TypeScript (SVG) | See repo |
 | **[AMLL](https://github.com/amll-dev/applemusic-like-lyrics)** | 2.3k | 2026‑12 | [Kinetic Type & Lyrics](../styles/type.en.md), [Music Visualization](../styles/audio.en.md) | React / Vue | AGPL-3.0 |
 | **[three-gpu-pathtracer](https://github.com/gkjohnson/three-gpu-pathtracer)** | 2.2k | 2026‑12 | [Path Tracing](../styles/raytrace.en.md), [3D](../styles/3d.en.md) | JavaScript | MIT |
@@ -259,6 +260,7 @@ Everything updated in the last year, sorted by stars. **Bold** marks core projec
 | [Shader Park](https://github.com/shader-park/shader-park-core) | 834 | 2026‑10 | [Shaders & Psychedelic](../styles/shader.en.md), [3D](../styles/3d.en.md) | JavaScript | MIT |
 | [Diorama](https://github.com/sloemo01/diorama) | 833 | 2026‑11 | [3D](../styles/3d.en.md), [Pixel & Retro](../styles/pixel.en.md), [Dither & 1-bit](../styles/dither.en.md) | JavaScript (three.js) | MIT |
 | [GodotRetro](https://github.com/ahopness/GodotRetro) | 831 | 2026‑07 | [Shaders & Psychedelic](../styles/shader.en.md), [Pixel & Retro](../styles/pixel.en.md), [VHS & Analog](../styles/vhs.en.md) | Godot Shader | See repo |
+| [motlab](https://github.com/staryone/motlab) | 822 | 2026‑12 | [Motion Graphics](../styles/mg.en.md), [Shorts, Captions & Editing](../styles/short.en.md) | JavaScript (Canvas) | Apache-2.0 |
 | [party-mode](https://github.com/preziotte/party-mode) | 811 | 2026‑08 | [Music Visualization](../styles/audio.en.md), [Data Animation](../styles/data.en.md) | JavaScript | See repo |
 | [snapcn](https://github.com/shadcn-labs/snapcn) | 807 | 2026‑12 | [Shorts, Captions & Editing](../styles/short.en.md), [Motion Graphics](../styles/mg.en.md), [Code & Terminal Demo](../styles/code.en.md) | TypeScript (Remotion) | MIT |
 | [Dwitter](https://github.com/lionleaf/dwitter) | 805 | 2026‑12 | [Demoscene](../styles/demoscene.en.md), [Generative Art](../styles/gen.en.md) | JavaScript / Python | Apache-2.0 |
@@ -310,6 +312,7 @@ Everything updated in the last year, sorted by stars. **Bold** marks core projec
 | **[play.core](https://github.com/ertdfgcvb/play.core)** | 553 | 2026‑12 | [ASCII & Terminal](../styles/ascii.en.md), [Generative Art](../styles/gen.en.md) | JavaScript | Apache-2.0 |
 | [fy-code-animation](https://github.com/Akillll-DuoHe/fy-code-animation) | 542 | 2026‑10 | [Motion Graphics](../styles/mg.en.md) | TypeScript | See repo |
 | [Dashi Style Explainers](https://github.com/chuspeeism/dashi-animationstyle) | 539 | 2026‑10 | [Hand-drawn & Whiteboard](../styles/hand.en.md) | HTML | See repo |
+| [fable51-worlds](https://github.com/PhiloLabs/fable51-worlds) | 539 | 2026‑09 | [Procedural Generation](../styles/procgen.en.md), [3D](../styles/3d.en.md) | JavaScript (three.js) | MIT |
 | [manim-web](https://github.com/maloyan/manim-web) | 538 | 2026‑11 | [Math Explainer](../styles/math.en.md), [Data Animation](../styles/data.en.md) | TypeScript | MIT |
 | [Universal Transition Shader](https://github.com/cashew-olddew/Universal-Transition-Shader) | 536 | 2026‑03 | [Shaders & Psychedelic](../styles/shader.en.md), [Shorts, Captions & Editing](../styles/short.en.md) | Godot Shader | CC0-1.0 |
 | [Remotion Bits](https://github.com/av/remotion-bits) | 531 | 2026‑09 | [Motion Graphics](../styles/mg.en.md), [Kinetic Type & Lyrics](../styles/type.en.md), [Particles & Physics](../styles/particle.en.md) | TypeScript (Remotion) | MIT |
@@ -334,7 +337,9 @@ Everything updated in the last year, sorted by stars. **Bold** marks core projec
 | [Svader](https://github.com/sockmaster27/svader) | 467 | 2026‑12 | [Shaders & Psychedelic](../styles/shader.en.md) | Svelte | MIT |
 | [DrawBot](https://github.com/typemytype/drawbot) | 458 | 2026‑12 | [Kinetic Type & Lyrics](../styles/type.en.md), [Generative Art](../styles/gen.en.md) | Python | See repo |
 | **[Open Cubic Player](https://github.com/mywave82/opencubicplayer)** | 458 | 2026‑08 | [Music Visualization](../styles/audio.en.md), [Demoscene](../styles/demoscene.en.md), [ASCII & Terminal](../styles/ascii.en.md) | C | GPL-2.0 |
+| [The Golden Line](https://github.com/StarKnightt/golden-line) | 432 | 2026‑12 | [Procedural Generation](../styles/procgen.en.md), [3D](../styles/3d.en.md) | HTML (three.js, WebGPU) | MIT |
 | **[algovivo](https://github.com/juniorrojas/algovivo)** | 423 | 2026‑12 | [Artificial Life & Growth](../styles/alife.en.md) | JavaScript / WASM | MIT |
+| [Supermosh](https://github.com/supermosh/supermosh.github.io) | 420 | 2026‑12 | [Glitch & Post FX](../styles/glitch.en.md) | TypeScript | GPL-3.0 |
 | [manim-physics](https://github.com/Matheart/manim-physics) | 416 | 2026‑10 | [Math Explainer](../styles/math.en.md), [Particles & Physics](../styles/particle.en.md) | Python | MIT |
 | [Agentic Product Demo](https://github.com/Alexwtlf/agentic-product-demo) | 412 | 2026‑08 | [Shorts, Captions & Editing](../styles/short.en.md) | TypeScript | See repo |
 | [iso-figure](https://github.com/MrBongoC/ai-iso-skill) | 409 | 2026‑10 | [Isometric & Voxel](../styles/iso.en.md), [Motion Graphics](../styles/mg.en.md) | SVG / skill | MIT |
@@ -345,6 +350,7 @@ Everything updated in the last year, sorted by stars. **Bold** marks core projec
 | [shipvideo](https://github.com/diggerhq/shipvideo) | 388 | 2026‑10 | [Motion Graphics](../styles/mg.en.md) | TypeScript | See repo |
 | **[AquaInkGL](https://github.com/WishMelz/AquaInkGL)** | 387 | 2025‑12 | [Ink & Watercolor](../styles/ink.en.md), [Shaders & Psychedelic](../styles/shader.en.md) | WebGL | See repo |
 | [motion2code](https://github.com/lovisdotio/motion2code) | 384 | 2026‑10 | [Motion Graphics](../styles/mg.en.md) | HTML | MIT |
+| [eian-riso-broll](https://github.com/YIAN6557/eian-riso-broll) | 381 | 2026‑10 | [Riso & Paper Collage](../styles/riso.en.md), [Shorts, Captions & Editing](../styles/short.en.md) | JavaScript | See repo |
 | **[p5.riso](https://github.com/antiboredom/p5.riso)** | 379 | 2026‑11 | [Riso & Paper Collage](../styles/riso.en.md), [Generative Art](../styles/gen.en.md) | JavaScript | See repo |
 | [LUMEN](https://github.com/Leonxlnx/lumenshaders) | 376 | 2026‑06 | [Shaders & Psychedelic](../styles/shader.en.md), [Generative Art](../styles/gen.en.md) | WebGL2 | MIT |
 | [Infinite](https://github.com/n1m21n/Infinite) | 369 | 2026‑12 | [Live Coding & VJ](../styles/live.en.md), [Music Visualization](../styles/audio.en.md), [3D](../styles/3d.en.md) | C++ / Node graph | See repo |
@@ -364,6 +370,7 @@ Everything updated in the last year, sorted by stars. **Bold** marks core projec
 | **[ORIPA](https://github.com/oripa/oripa)** | 343 | 2026‑12 | [Origami & Papercraft](../styles/origami.en.md) | Java | GPL-3.0 |
 | [Toaster](https://github.com/StopBanning/toaster) | 339 | 2026‑12 | [Live Coding & VJ](../styles/live.en.md), [Music Visualization](../styles/audio.en.md) | JavaScript | MIT |
 | [manim-voiceover](https://github.com/ManimCommunity/manim-voiceover) | 337 | 2026‑06 | [Math Explainer](../styles/math.en.md) | Python | MIT |
+| [Sketch](https://github.com/spite/sketch) | 337 | 2026‑08 | [Hand-drawn & Whiteboard](../styles/hand.en.md), [Shaders & Psychedelic](../styles/shader.en.md) | JavaScript (three.js) | MIT |
 | **[Riso Window Seat](https://github.com/sevenevesai/riso-windowseat)** | 332 | 2026‑10 | [Riso & Paper Collage](../styles/riso.en.md) | HTML | MIT |
 | [Poseidon](https://github.com/owenyuwono/poseidon) | 330 | 2026‑08 | [Shaders & Psychedelic](../styles/shader.en.md), [3D](../styles/3d.en.md) | three.js / TSL | MIT |
 | [weilanx Claude Videos](https://github.com/Azure12355/weilanx-claude-videos) | 329 | 2026‑11 | [Hand-drawn & Whiteboard](../styles/hand.en.md), [Pixel & Retro](../styles/pixel.en.md) | TypeScript | MIT |
@@ -379,10 +386,12 @@ Everything updated in the last year, sorted by stars. **Bold** marks core projec
 | [YouTube Motion Graphics](https://github.com/sirioberati/YouTube-AI-Motion-Graphics) | 310 | 2026‑10 | [Data Animation](../styles/data.en.md), [Motion Graphics](../styles/mg.en.md) | HTML | MIT |
 | [Claude MV Skill](https://github.com/Joker-chichi/claude-mv-skill) | 308 | 2026‑10 | [Hand-drawn & Whiteboard](../styles/hand.en.md), [Kinetic Type & Lyrics](../styles/type.en.md) | Skill | See repo |
 | [BB-Video](https://github.com/BubbleBrainBB/BB-Video) | 306 | 2026‑12 | [Motion Graphics](../styles/mg.en.md), [3D](../styles/3d.en.md) | JavaScript | MIT |
+| [Poetry Cloud](https://github.com/Cohenjikan/shiyun) | 304 | 2026‑12 | [Space & Stars](../styles/space.en.md), [Data Animation](../styles/data.en.md) | TypeScript (three.js) | See repo |
 | [OriSim3D](https://github.com/RemiKoutcherawy/OriSim3D-Android) | 303 | 2026‑09 | [Origami & Papercraft](../styles/origami.en.md), [3D](../styles/3d.en.md) | Kotlin (Android) | See repo |
 | **[Dithering Shader](https://github.com/niccolofanton/dithering-shader)** | 302 | 2026‑09 | [Dither & 1-bit](../styles/dither.en.md), [3D](../styles/3d.en.md), [Shaders & Psychedelic](../styles/shader.en.md) | React / TS | MIT |
 | [TSL Textures](https://github.com/boytchev/tsl-textures) | 299 | 2026‑12 | [Shaders & Psychedelic](../styles/shader.en.md), [Procedural Generation](../styles/procgen.en.md) | three.js / TSL | MIT |
 | [Single-line Fonts for p5.js](https://github.com/golanlevin/p5-single-line-font-resources) | 294 | 2026‑10 | [Plotter & Line Art](../styles/plotter.en.md), [Kinetic Type & Lyrics](../styles/type.en.md) | JavaScript (p5.js) | See repo |
+| [WebGPU Water](https://github.com/jeantimex/webgpu-water) | 291 | 2026‑06 | [Flow & Wind Fields](../styles/flow.en.md), [3D](../styles/3d.en.md) | TypeScript (WebGPU) | MIT |
 | [html-anime](https://github.com/blixvip/html-anime) | 290 | 2026‑12 | [Anime, MMD & VRM](../styles/anime.en.md), [Motion Graphics](../styles/mg.en.md) | JavaScript | MIT |
 | [Vibe Knowledge Shorts](https://github.com/xiazhuo123456789/vibe-knowledge-video) | 284 | 2026‑12 | [Kinetic Type & Lyrics](../styles/type.en.md), [Motion Graphics](../styles/mg.en.md) | Python | See repo |
 | [Geiss](https://github.com/geissomatik/geiss) | 284 | 2026‑10 | [Music Visualization](../styles/audio.en.md), [Shaders & Psychedelic](../styles/shader.en.md) | C++ | BSD-3-Clause |
@@ -392,6 +401,7 @@ Everything updated in the last year, sorted by stars. **Bold** marks core projec
 | **[babylon-mmd](https://github.com/noname0310/babylon-mmd)** | 277 | 2026‑10 | [Anime, MMD & VRM](../styles/anime.en.md), [3D](../styles/3d.en.md) | TypeScript | MIT |
 | [Xiaoer WeChat SVG](https://github.com/Jane-xiaoer/xiaoer-wx-svg) | 273 | 2026‑11 | [Motion Graphics](../styles/mg.en.md), [Isometric & Voxel](../styles/iso.en.md) | Python / SVG | MIT |
 | **[mutracer](https://github.com/pissang/mutracer)** | 272 | 2026‑12 | [Path Tracing](../styles/raytrace.en.md), [3D](../styles/3d.en.md) | TypeScript / WebGPU | MIT |
+| [csakura](https://github.com/realstrawhat/csakura) | 272 | 2026‑12 | [ASCII & Terminal](../styles/ascii.en.md), [Procedural Generation](../styles/procgen.en.md) | C | MIT |
 | **[hitherdither](https://github.com/hbldh/hitherdither)** | 261 | 2026‑12 | [Dither & 1-bit](../styles/dither.en.md), [Pixel & Retro](../styles/pixel.en.md) | Python | MIT |
 | **[isometric](https://github.com/elchininet/isometric)** | 258 | 2026‑12 | [Isometric & Voxel](../styles/iso.en.md) | TypeScript | Apache-2.0 |
 | [Krbn](https://github.com/vpalos/Krbn) | 255 | 2026‑07 | [Plotter & Line Art](../styles/plotter.en.md), [3D](../styles/3d.en.md) | TypeScript | MIT |
@@ -403,6 +413,7 @@ Everything updated in the last year, sorted by stars. **Bold** marks core projec
 | [code-brand-film](https://github.com/nutllwhy/code-brand-film) | 230 | 2026‑10 | [Motion Graphics](../styles/mg.en.md) | Python / JavaScript (HyperFrames + GSAP) | MIT |
 | [Papercraft World](https://github.com/andrewwoan/aimee-xus-papercraft-world) | 229 | 2026‑10 | [Origami & Papercraft](../styles/origami.en.md), [3D](../styles/3d.en.md) | three.js | MIT |
 | **[p5.plotSvg](https://github.com/golanlevin/p5.plotSvg)** | 225 | 2026‑10 | [Plotter & Line Art](../styles/plotter.en.md) | JavaScript | MIT |
+| [VHS Productions](https://github.com/dmitrykurash/vhs-productions) | 221 | 2026‑12 | [VHS & Analog](../styles/vhs.en.md), [Glitch & Post FX](../styles/glitch.en.md) | TypeScript (WebGL 2) | MIT |
 | [Patchies](https://github.com/heypoom/patchies) | 218 | 2026‑11 | [Live Coding & VJ](../styles/live.en.md), [Generative Art](../styles/gen.en.md) | TypeScript / Web | AGPL-3.0 |
 | [Pixel VFX Codex](https://github.com/888wing/pixel-vfx-codex) | 216 | 2026‑11 | [Pixel & Retro](../styles/pixel.en.md), [Particles & Physics](../styles/particle.en.md), [Isometric & Voxel](../styles/iso.en.md) | JavaScript | MIT |
 | [Sandbox Science](https://github.com/DicSo92/SandboxScience) | 212 | 2026‑06 | [Artificial Life & Growth](../styles/alife.en.md), [Particles & Physics](../styles/particle.en.md) | TypeScript (Vue / WebGPU) | AGPL-3.0 |
@@ -411,9 +422,13 @@ Everything updated in the last year, sorted by stars. **Bold** marks core projec
 | [genart](https://github.com/camilleroux/genart-skill) | 205 | 2026‑11 | [Generative Art](../styles/gen.en.md), [Plotter & Line Art](../styles/plotter.en.md) | JavaScript / skill | MIT |
 | **[retrace.gl](https://github.com/stasilo/retrace.gl)** | 197 | 2026‑10 | [Path Tracing](../styles/raytrace.en.md), [Shaders & Psychedelic](../styles/shader.en.md), [3D](../styles/3d.en.md) | JavaScript | GPL-3.0 |
 | **[WebGL CRT Shader](https://github.com/gingerbeardman/webgl-crt-shader)** | 186 | 2026‑01 | [VHS & Analog](../styles/vhs.en.md), [Shaders & Psychedelic](../styles/shader.en.md) | WebGL | MIT |
+| [khan-explainer](https://github.com/haiderfarooq3/khan-explainer) | 180 | 2026‑12 | [Hand-drawn & Whiteboard](../styles/hand.en.md) | JavaScript (Canvas) | MIT |
+| [World Orogen](https://github.com/raguilar011095/planet_heightmap_generation) | 173 | 2026‑11 | [Map & Route](../styles/map.en.md), [Procedural Generation](../styles/procgen.en.md) | JavaScript | GPL-3.0 |
 | **[Fractal Garden](https://github.com/trebeljahr/fractal-garden)** | 170 | 2026‑11 | [Fractals & Chaos](../styles/fractal.en.md), [Math Explainer](../styles/math.en.md) | TypeScript | MIT |
+| [Paper Vinyl](https://github.com/Rain-dust/paper-vinyl) | 165 | 2026‑12 | [Origami & Papercraft](../styles/origami.en.md), [3D](../styles/3d.en.md) | Python (three.js) | MIT |
 | [I, Voyager Planetarium](https://github.com/ivoyager/planetarium) | 163 | 2026‑12 | [Space & Stars](../styles/space.en.md), [3D](../styles/3d.en.md) | Godot | Apache-2.0 |
 | [Galaxy Simulation](https://github.com/N0rvel/galaxy_sim) | 162 | 2026‑08 | [Space & Stars](../styles/space.en.md), [Particles & Physics](../styles/particle.en.md) | JavaScript (three.js) | MIT |
+| [Bytebeat Composer](https://github.com/SthephanShinkufag/bytebeat-composer) | 162 | 2026‑11 | [Oscilloscope & Vector](../styles/scope.en.md), [Live Coding & VJ](../styles/live.en.md) | JavaScript | MIT |
 | **[map-motion](https://github.com/SpaceZephyr/map-motion)** | 155 | 2026‑10 | [Map & Route](../styles/map.en.md) | Python | See repo |
 | [persian-motion-director](https://github.com/atmirrr/persian-motion-director) | 154 | 2026‑10 | [Kinetic Type & Lyrics](../styles/type.en.md), [Motion Graphics](../styles/mg.en.md) | JavaScript (Remotion) | See repo |
 | [NeonBlade UI](https://github.com/vprix21/neonblade-ui) | 148 | 2026‑12 | [Sci-fi HUD](../styles/scifi.en.md) | TypeScript (React) | MIT |
@@ -421,16 +436,19 @@ Everything updated in the last year, sorted by stars. **Bold** marks core projec
 | [Sand Slide](https://github.com/kiwijuice56/sand-slide) | 145 | 2026‑09 | [Falling Sand](../styles/sand.en.md), [Pixel & Retro](../styles/pixel.en.md) | Godot / C++ | MIT |
 | [sy-style-100](https://github.com/xiaoxiong20xx-code/sy-style-100) | 140 | 2026‑11 | [Motion Graphics](../styles/mg.en.md) | HTML | MIT |
 | [Cool Particles / Fun Isometric](https://github.com/kelvinkn17/skills) | 140 | 2026‑12 | [Particles & Physics](../styles/particle.en.md), [Isometric & Voxel](../styles/iso.en.md) | TypeScript | MIT |
+| [WebGPU Fluid](https://github.com/jeantimex/fluid) | 140 | 2026‑04 | [Flow & Wind Fields](../styles/flow.en.md), [Particles & Physics](../styles/particle.en.md) | TypeScript (WebGPU) | MIT |
 | [Oriedita](https://github.com/oriedita/oriedita) | 139 | 2026‑12 | [Origami & Papercraft](../styles/origami.en.md) | Java | See repo |
 | [kami](https://github.com/maxwase/kami) | 135 | 2026‑11 | [Origami & Papercraft](../styles/origami.en.md) | Rust | MIT |
 | [Kalem](https://github.com/leodavincs/kalem) | 132 | 2026‑11 | [Motion Graphics](../styles/mg.en.md), [Hand-drawn & Whiteboard](../styles/hand.en.md) | Python / JavaScript | See repo |
 | [AI Visualizer](https://github.com/jaredrhod/ai-visualizer) | 131 | 2026‑08 | [Sci-fi HUD](../styles/scifi.en.md), [Music Visualization](../styles/audio.en.md) | HTML / Canvas | AGPL-3.0 |
+| [paint-mv-skills](https://github.com/lintsinghua/paint-mv-skills) | 116 | 2026‑09 | [Ink & Watercolor](../styles/ink.en.md) | JavaScript (p5.brush) | MIT |
 | [Black Hole](https://github.com/ibra-kdbra/black-hole) | 115 | 2026‑12 | [Space & Stars](../styles/space.en.md), [Shaders & Psychedelic](../styles/shader.en.md) | three.js / GLSL | MIT |
 | **[Watercolor Playground](https://github.com/msurguy/watercolor-playground)** | 114 | 2026‑10 | [Ink & Watercolor](../styles/ink.en.md), [Hand-drawn & Whiteboard](../styles/hand.en.md) | TypeScript | MIT |
 | [Stroke Order Animator](https://github.com/chill-chinese/stroke-order-animator) | 112 | 2026‑05 | [Handwriting & Strokes](../styles/hanzi.en.md) | Dart (Flutter) | BSD-3-Clause |
 | [IFSRenderer](https://github.com/bezo97/IFSRenderer) | 112 | 2026‑11 | [Fractals & Chaos](../styles/fractal.en.md), [3D](../styles/3d.en.md) | C# (Windows) | GPL-3.0 |
 | [DeepSeek Opus Motion](https://github.com/8533502-dev/deepseek-opus-motion-skill) | 111 | 2026‑10 | [Motion Graphics](../styles/mg.en.md) | TypeScript | MIT |
 | [Drawn by Code](https://github.com/illodev/drawn-by-code) | 111 | 2026‑12 | [Hand-drawn & Whiteboard](../styles/hand.en.md), [Riso & Paper Collage](../styles/riso.en.md), [Motion Graphics](../styles/mg.en.md) | JavaScript | MIT |
+| [NERV-UI](https://github.com/mdrbx/nerv-ui) | 111 | 2026‑12 | [Sci-fi HUD](../styles/scifi.en.md) | TypeScript (React) | MIT |
 | [Ditherer](https://github.com/gyng/ditherer) | 102 | 2026‑10 | [Dither & 1-bit](../styles/dither.en.md), [Glitch & Post FX](../styles/glitch.en.md), [VHS & Analog](../styles/vhs.en.md) | TypeScript (WebGL2 / WASM) | MIT |
 | **[L-System Explorer](https://github.com/anvaka/lsystem)** | 101 | 2026‑11 | [Artificial Life & Growth](../styles/alife.en.md), [Generative Art](../styles/gen.en.md) | JavaScript / WebGL | MIT |
 | **[triangler](https://github.com/tdh8316/triangler)** | 99 | 2026‑10 | [Geometric & Low-poly](../styles/geo.en.md) | Python | MIT |
@@ -443,14 +461,18 @@ Everything updated in the last year, sorted by stars. **Bold** marks core projec
 | [Functional Emotions](https://github.com/ledbetterljoshua/functional-emotions-video) | 84 | 2026‑09 | [Hand-drawn & Whiteboard](../styles/hand.en.md), [Kinetic Type & Lyrics](../styles/type.en.md) | JavaScript / WebGL2 | MIT |
 | [MinimalGL](https://github.com/yosshin4004/minimal_gl) | 83 | 2026‑12 | [Demoscene](../styles/demoscene.en.md), [Shaders & Psychedelic](../styles/shader.en.md) | C / GLSL (Windows) | Apache-2.0 |
 | **[Cyber Ocean](https://github.com/SahilK-027/Cyber-Ocean)** | 82 | 2026‑06 | [Flow & Wind Fields](../styles/flow.en.md), [3D](../styles/3d.en.md), [Particles & Physics](../styles/particle.en.md) | three.js | See repo |
+| [Noxe Pixel Engine](https://github.com/danieljan-design/noxe-pixel-engine) | 81 | 2026‑11 | [Isometric & Voxel](../styles/iso.en.md), [Pixel & Retro](../styles/pixel.en.md) | JavaScript (three.js) | MIT |
 | [FallingSandEngine](https://github.com/PieKing1215/FallingSandEngine) | 76 | 2026‑04 | [Falling Sand](../styles/sand.en.md), [Pixel & Retro](../styles/pixel.en.md) | Rust | BSD-3-Clause |
 | **[Delaunay Stippler](https://github.com/NHasan143/delaunay-stippler)** | 76 | 2026‑09 | [Geometric & Low-poly](../styles/geo.en.md), [Plotter & Line Art](../styles/plotter.en.md) | JavaScript | See repo |
+| [Globes](https://github.com/willwaltz/globes) | 76 | 2026‑10 | [Flow & Wind Fields](../styles/flow.en.md), [3D](../styles/3d.en.md) | TypeScript (three.js, WebGPU) | MIT |
+| [Diorama](https://github.com/educlopez/diorama) | 75 | 2026‑12 | [Isometric & Voxel](../styles/iso.en.md), [Dither & 1-bit](../styles/dither.en.md), [Pixel & Retro](../styles/pixel.en.md) | JavaScript (SVG, three.js, Canvas) | MIT |
 | [wet-paint-flow](https://github.com/simonxxooxxoo/wet-paint-flow) | 74 | 2026‑08 | [Flow & Wind Fields](../styles/flow.en.md), [Hand-drawn & Whiteboard](../styles/hand.en.md) | three.js | MIT |
 | [Galaxy Shader](https://github.com/AmitDigga/threejs-galaxy-shader) | 73 | 2026‑03 | [Space & Stars](../styles/space.en.md), [Shaders & Psychedelic](../styles/shader.en.md), [Particles & Physics](../styles/particle.en.md) | three.js | MIT |
 | [Second Reality (JavaScript port)](https://github.com/covalichou/second-reality-js) | 70 | 2026‑02 | [Demoscene](../styles/demoscene.en.md), [Pixel & Retro](../styles/pixel.en.md) | JavaScript | See repo |
 | **[code-poem-film](https://github.com/bangbuilds/code-poem-film)** | 68 | 2026‑10 | [Ink & Watercolor](../styles/ink.en.md) | JavaScript | MIT |
 | [CPU Path Tracing Course](https://github.com/HeaoYe/CPUPathTracing) | 68 | 2026‑08 | [Path Tracing](../styles/raytrace.en.md) | C++ | MIT |
 | [Creator Style Kit](https://github.com/threeaus/creator-style-kit) | 65 | 2026‑10 | [Shorts, Captions & Editing](../styles/short.en.md) | Python | MIT |
+| [spectrometry.mp4](https://github.com/ec175/spectrometry_public) | 62 | 2026‑11 | [Oscilloscope & Vector](../styles/scope.en.md), [Flow & Wind Fields](../styles/flow.en.md), [Math Explainer](../styles/math.en.md) | Python | MIT |
 | [gbro Collage Info Animation](https://github.com/pyang5166/gbro-collage-info) | 59 | 2026‑08 | [Riso & Paper Collage](../styles/riso.en.md), [Dither & 1-bit](../styles/dither.en.md) | HTML / CSS / GSAP | MIT |
 | [Motion Graphics MV (No Image)](https://github.com/makevoid/motion-graphics-music-video-skill-noimage) | 59 | 2026‑11 | [Kinetic Type & Lyrics](../styles/type.en.md), [Motion Graphics](../styles/mg.en.md), [Music Visualization](../styles/audio.en.md) | Swift / Ruby | MIT |
 | **[Oscillody](https://github.com/Akosmo/Oscillody)** | 57 | 2026‑12 | [Oscilloscope & Vector](../styles/scope.en.md), [Music Visualization](../styles/audio.en.md) | GDScript (Godot) | GPL-3.0 |
@@ -458,13 +480,20 @@ Everything updated in the last year, sorted by stars. **Bold** marks core projec
 | [Robot Vacuum POV](https://github.com/moritzkremb/robovac-pov) | 45 | 2026‑11 | [Path Tracing](../styles/raytrace.en.md), [3D](../styles/3d.en.md) | C++ / Metal | See repo |
 | [neon](https://github.com/Stanko/neon) | 44 | 2026‑01 | [Flow & Wind Fields](../styles/flow.en.md), [Generative Art](../styles/gen.en.md) | JavaScript | See repo |
 | [Hopalong Attractor](https://github.com/ratwolfzero/hopalong_python) | 42 | 2026‑12 | [Fractals & Chaos](../styles/fractal.en.md) | Python | MIT |
+| [retro-demoeffects](https://github.com/johangardhage/retro-demoeffects) | 42 | 2026‑10 | [Demoscene](../styles/demoscene.en.md) | C++ (SDL3) | MIT |
 | [Plottimation](https://github.com/golanlevin/plottimation) | 40 | 2026‑05 | [Plotter & Line Art](../styles/plotter.en.md), [Riso & Paper Collage](../styles/riso.en.md) | JavaScript | MIT |
 | [Chinese-Style Paper Animation](https://github.com/AllenAI2014/remotion-guofeng-starter) | 39 | 2026‑09 | [Ink & Watercolor](../styles/ink.en.md), [Riso & Paper Collage](../styles/riso.en.md) | React / Remotion | See repo |
 | [Fractalshades](https://github.com/GBillotey/Fractalshades) | 37 | 2026‑08 | [Fractals & Chaos](../styles/fractal.en.md), [Math Explainer](../styles/math.en.md) | Python | MIT |
+| [Moyun](https://github.com/axtonliu/moyun) | 34 | 2026‑09 | [Ink & Watercolor](../styles/ink.en.md), [Flow & Wind Fields](../styles/flow.en.md) | HTML (WebGL2) | MIT |
 | [proof-engine](https://github.com/Mattbusel/proof-engine) | 33 | 2026‑12 | [Fractals & Chaos](../styles/fractal.en.md), [ASCII & Terminal](../styles/ascii.en.md) | Rust | MIT |
+| [NASA-Punk: Observatory](https://github.com/flowersauce/NASA-Punk_Observatory) | 32 | 2026‑05 | [Space & Stars](../styles/space.en.md), [Sci-fi HUD](../styles/scifi.en.md) | JavaScript (three.js) | MIT |
 | [VSand](https://github.com/Ealrann/VSand) | 31 | 2026‑07 | [Falling Sand](../styles/sand.en.md) | Vulkan / C++ | GPL-3.0 |
+| [Higgsfield Video Engineer](https://github.com/higgsfield-ai/higgsfield-video-engineer) | 31 | 2026‑12 | [Path Tracing](../styles/raytrace.en.md), [3D](../styles/3d.en.md) | JavaScript (WebGPU) | MIT |
+| [Sakura Realm](https://github.com/Leonxlnx/sakura-realm) | 30 | 2026‑08 | [Procedural Generation](../styles/procgen.en.md), [3D](../styles/3d.en.md) | JavaScript (three.js) | MIT |
 | [LSaO Visualizer](https://github.com/aaronfbianchi/LSaO-visualizer) | 29 | 2026‑11 | [Oscilloscope & Vector](../styles/scope.en.md), [Music Visualization](../styles/audio.en.md) | Python | GPL-3.0 |
 | [Vector Space Adventure](https://github.com/anvaka/vector-space-adventure) | 29 | 2026‑11 | [Flow & Wind Fields](../styles/flow.en.md), [3D](../styles/3d.en.md) | JavaScript (WebGPU) | MIT |
+| [TripTrail](https://github.com/Fangyuan025/triptrail) | 27 | 2026‑10 | [Map & Route](../styles/map.en.md) | JavaScript (MapLibre) | MIT |
+| [Aleph Null](https://github.com/MindlapseDemos/aleph0) | 26 | 2026‑12 | [Demoscene](../styles/demoscene.en.md) | C | GPL-3.0 |
 | [attractors](https://github.com/vdesmond/attractors) | 23 | 2026‑02 | [Fractals & Chaos](../styles/fractal.en.md) | Python | MIT |
 | [TermiSand](https://github.com/BobdaProgrammer/TermiSand) | 22 | 2026‑04 | [Falling Sand](../styles/sand.en.md), [ASCII & Terminal](../styles/ascii.en.md) | CLI | MIT |
 

@@ -6,7 +6,7 @@
 
 > RGB 偏移、扭曲、辉光、像素排序、合成
 
-17 个在更新的项目 · [在网页版里筛选这种画风](https://syydaniel.github.io/awesome-code-animation/?lang=zh&style=glitch#table-sec) · 相近的画风：[着色器 · 迷幻光影](shader.md)、[VHS · 模拟信号](vhs.md)、[扁平 MG 动效](mg.md)
+19 个在更新的项目 · [在网页版里筛选这种画风](https://syydaniel.github.io/awesome-code-animation/?lang=zh&style=glitch#table-sec) · 相近的画风：[着色器 · 迷幻光影](shader.md)、[VHS · 模拟信号](vhs.md)、[扁平 MG 动效](mg.md)
 
 ## 核心：先用这几个
 
@@ -18,7 +18,7 @@
 | **[PixiJS Filters](https://github.com/pixijs/filters)** | PixiJS 社区滤镜合集：故障、辉光、像素化、CRT 等几十种效果。<br><sub>适合：2D 特效 · 也在：[着色器 · 迷幻光影](../styles/shader.md)</sub> | TypeScript<br><sub>MIT</sub> | 1.2k | 2026‑12 |
 | **[ntsc-rs](https://github.com/ntsc-rs/ntsc-rs)** | 开源 VHS 效果：模拟 NTSC 信号和录像带的色渗、抖动、雪花，可单独用，也是 AE、PR、OFX 插件。<br><sub>适合：VHS 后期 · 也在：[VHS · 模拟信号](../styles/vhs.md)</sub> | Rust<br><sub>见仓库</sub> | 2.8k | 2026‑12 |
 
-## 其他在更新的工具 · 11
+## 其他在更新的工具 · 13
 
 | 项目 | 能做什么 | 写法和许可证 | 星数 | 更新 |
 | --- | --- | --- | ---: | --- |
@@ -30,7 +30,9 @@
 | **[Inferno](https://github.com/twostraws/Inferno)** | 给 SwiftUI 用的 Metal 着色器合集：火焰、水波、像素化、光泽扫过等，手机 App 直接可用。<br><sub>适合：App 动效 · 也在：[着色器 · 迷幻光影](../styles/shader.md)</sub> | Swift / Metal（iOS）<br><sub>见仓库</sub> | 2.9k | 2026‑05 |
 | **[Hydra](https://github.com/hydra-synth/hydra)** | 浏览器里的实时视频合成器，模仿模拟信号合成器，几行代码就能出反馈、扭曲、色彩迷幻的画面。<br><sub>适合：现场 VJ · MV · 也在：[Live Coding · VJ](../styles/live.md)、[着色器 · 迷幻光影](../styles/shader.md)</sub><br><sub>⚠️ AGPL-3.0：用在对外提供的网络服务里时，需要公开修改后的源码。</sub> | JavaScript<br><sub>AGPL-3.0</sub> | 2.8k | 2026‑04 |
 | **[GL Transitions](https://github.com/gl-transitions/gl-transitions)** | 开源 GLSL 转场合集，可以接进 editly 等剪辑工具使用。<br><sub>适合：转场 · 也在：[短视频 · 字幕 · 快剪](../styles/short.md)</sub> | GLSL<br><sub>见仓库</sub> | 2.3k | 2026‑12 |
+| **[Supermosh](https://github.com/supermosh/supermosh.github.io)** | 网页版的视频「融化」工具：让上一个镜头的画面被下一个镜头的动作拖着走，做那种糊掉的故障转场。<br><sub>适合：视频特效 · 转场</sub><br><sub>⚠️ 处理的是你自己的视频和图片，不会凭空生成画面。</sub> | TypeScript<br><sub>GPL-3.0</sub> | 420 | 2026‑12 |
 | **[SwiftUI Shaders](https://github.com/krispuckett/SwiftUIShaders)** | 41 个可直接用在 SwiftUI 里的 Metal 着色器：全息箔、万花筒、磁力扭曲等，适合手机 App 动效。<br><sub>适合：App 动效 · 也在：[着色器 · 迷幻光影](../styles/shader.md)</sub> | Swift（iOS）<br><sub>MIT</sub> | 356 | 2026‑09 |
+| **[VHS Productions](https://github.com/dmitrykurash/vhs-productions)** | 69 种老电视、录像带、显像管滤镜，按真机器的毛病一样样仿的，在网页里叠好就能导出视频。<br><sub>适合：视频特效 · 背景素材 · 也在：[VHS · 模拟信号](../styles/vhs.md)</sub><br><sub>⚠️ 处理的是你自己的视频，不会凭空生成画面。</sub> | TypeScript（WebGL 2）<br><sub>MIT</sub> | 221 | 2026‑12 |
 | **[Ditherer](https://github.com/gyng/ditherer)** | 网页里的滤镜台：抖动、限色、故障、VHS、印刷质感随意叠加，参数能跟着音乐动，可导出 GIF 和视频。<br><sub>适合：图片视频滤镜 · VJ · 也在：[抖动 · 1-bit](../styles/dither.md)、[VHS · 模拟信号](../styles/vhs.md)</sub> | TypeScript（WebGL2 / WASM）<br><sub>MIT</sub> | 102 | 2026‑10 |
 | **[VhsFx](https://github.com/NullTale/VhsFx)** | Unity URP 的 VHS 后期效果。<br><sub>适合：VHS 后期 · 也在：[VHS · 模拟信号](../styles/vhs.md)</sub> | Unity<br><sub>见仓库</sub> | 90 | 2026‑03 |
 

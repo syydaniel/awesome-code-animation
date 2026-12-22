@@ -2688,6 +2688,42 @@
     {
       "repo": "FrostNovaOrg/world-execute-web",
       "reason": "同一首歌的 MV 已收一个"
+    },
+    {
+      "repo": "transitive-bullshit/primitive",
+      "reason": "代码停在 2018 年，近期只改表情"
+    },
+    {
+      "repo": "wang-bool/Travel-Story",
+      "reason": "主体是行程规划，动画是附带"
+    },
+    {
+      "repo": "7PH/powerglitch",
+      "reason": "快一年没更新，马上要进归档"
+    },
+    {
+      "repo": "paullabs/espaco-em-codigo",
+      "reason": "自定义许可，出片强制带水印"
+    },
+    {
+      "repo": "BubbleBrainBB/afternoon-light",
+      "reason": "只有一张静态图，也没有许可证"
+    },
+    {
+      "repo": "JimGHTB12/cincinnati-1848",
+      "reason": "只有一次提交，没许可证和成片"
+    },
+    {
+      "repo": "sadekxD/cardstock-diorama-myth",
+      "reason": "画面用 Seedance 等模型生成"
+    },
+    {
+      "repo": "iart-ai/map-animation-skills",
+      "reason": "主要靠 AE 和谷歌地球，代码少"
+    },
+    {
+      "repo": "youraipulse/Form",
+      "reason": "没许可证，和已收的重复"
     }
   ]
 }

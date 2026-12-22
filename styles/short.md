@@ -6,7 +6,7 @@
 
 > 自动字幕、转场、用代码批量剪辑出片
 
-33 个在更新的项目 · [在网页版里筛选这种画风](https://syydaniel.github.io/awesome-code-animation/?lang=zh&style=short#table-sec) · 相近的画风：[扁平 MG 动效](mg.md)、[动态文字 · 歌词](type.md)、[3D 渲染](3d.md)
+35 个在更新的项目 · [在网页版里筛选这种画风](https://syydaniel.github.io/awesome-code-animation/?lang=zh&style=short#table-sec) · 相近的画风：[扁平 MG 动效](mg.md)、[动态文字 · 歌词](type.md)、[3D 渲染](3d.md)
 
 ## 核心：先用这几个
 
@@ -33,7 +33,7 @@
 | **[Remotion TikTok 模板](https://github.com/remotion-dev/template-tiktok)** | Remotion 官方模板：语音自动识别，生成逐字跳动的短视频字幕。<br><sub>适合：短视频 · 也在：[动态文字 · 歌词](../styles/type.md)</sub><br><sub>⚠️ 授权条款同 Remotion。</sub> | React / TS<br><sub>Remotion 许可</sub> | 319 | 2026‑11 |
 | **[Remotion 音频图模板](https://github.com/remotion-dev/template-audiogram)** | Remotion 官方模板：把播客音频做成带波形和字幕的短视频。<br><sub>适合：短视频 · 播客 · 也在：[音乐可视化](../styles/audio.md)</sub><br><sub>⚠️ 授权条款同 Remotion。</sub> | React / TS<br><sub>Remotion 许可</sub> | 283 | 2026‑11 |
 
-## 让 AI 写代码的技能和作品 · 18
+## 让 AI 写代码的技能和作品 · 20
 
 | 项目 | 能做什么 | 写法和许可证 | 星数 | 更新 |
 | --- | --- | --- | ---: | --- |
@@ -47,12 +47,14 @@
 | **[adu-motion-video](https://github.com/adunext/adu-motion-video)** | 国人作品：AI 剪辑技能，模板采用 MotionGit .motion 开放格式。<br><sub>适合：剪辑 · 短视频</sub> | JavaScript<br><sub>MIT</sub> | 1.3k | 2026‑11 |
 | **[video-spec-builder](https://github.com/feicaiclub/video-spec-builder)** | 国人作品：把「我想做个视频」逼成精确到秒的分镜脚本，再交给 HyperFrames 渲染。<br><sub>适合：分镜脚本</sub> | JavaScript<br><sub>MIT</sub> | 1.1k | 2026‑05 |
 | **[shorts-studio-skills](https://github.com/fahniazz/shorts-studio-skills)** | 做竖屏 3D 小故事和方块世界短片，字幕逐字跟着念，附方块场景的渲染引擎。<br><sub>适合：竖屏短视频 · 也在：[3D 渲染](../styles/3d.md)、[等距 · 体素](../styles/iso.md)</sub><br><sub>⚠️ Minecraft 是微软的商标和 IP，商用前先看它的使用规定。</sub> | three.js / Remotion<br><sub>MIT</sub> | 1k | 2026‑12 |
+| **[motlab](https://github.com/staryone/motlab)** | 给一包素材和一个方向，AI 编程助手把每个镜头写成画布页面，在播放器里逐帧看、提意见，再导出视频。<br><sub>适合：产品视频 · 短片 · 也在：[扁平 MG 动效](../styles/mg.md)</sub><br><sub>⚠️ 做三维素材时可以选用 Blender，默认不需要。</sub> | JavaScript（Canvas）<br><sub>Apache-2.0</sub> | 822 | 2026‑12 |
 | **[FredTalk](https://github.com/njrhts2kvv-star/FredTalk)** | 国人作品：口播视频制作技能、可检索的动效库和 Remotion 审看流程。<br><sub>适合：口播视频 · 也在：[动态文字 · 歌词](../styles/type.md)</sub> | TypeScript<br><sub>MIT</sub> | 628 | 2026‑11 |
 | **[Kinetograph](https://github.com/0xS4N4TG/kinetograph)** | 给 AI 编程助手用的高速代码视频引擎。<br><sub>适合：批量出片 · 也在：[扁平 MG 动效](../styles/mg.md)</sub><br><sub>⚠️ PolyForm Small Business 许可：个人和小公司免费，较大公司需要商业授权。</sub> | TypeScript<br><sub>PolyForm Small Business</sub> | 583 | 2026‑12 |
 | **[LiveCanvas 实况画布](https://github.com/pengchujin/livecanvas)** | 国人作品：一句话做成带封面和动画的苹果 Live 图，分镜、Remotion 动画、导出一条龙。<br><sub>适合：Live 图</sub> | Python<br><sub>MIT</sub> | 571 | 2026‑10 |
 | **[HyperFrames Motion Director](https://github.com/geekjourneyx/hyperframes-motion-director)** | 国人作品：把文章、产品、网站或 README 做成中文优先的竖屏 HyperFrames 动效视频，交付前带检查。<br><sub>适合：竖屏宣传片 · 也在：[动态文字 · 歌词](../styles/type.md)</sub> | 技能<br><sub>AGPL-3.0</sub> | 491 | 2026‑07 |
 | **[lemo-wake](https://github.com/lemomo-ai/lemo-wake)** | 给 Claude Code 一张图，它把文字、物体和人物拆开用代码重建，做成约 5 秒、首尾无缝的循环动图。<br><sub>适合：照片动图 · Logo 动效 · 也在：[扁平 MG 动效](../styles/mg.md)</sub><br><sub>⚠️ 代码和文档用 CC BY-NC 4.0，不能商用。可选的本地小模型负责抠图、估深度和补背景（LaMa），下载前会先询问；不用图像生成。</sub> | Python / HTML<br><sub>见仓库</sub> | 473 | 2026‑10 |
 | **[Agentic Product Demo](https://github.com/Alexwtlf/agentic-product-demo)** | 让 AI 编程助手用 Remotion 做产品演示视频，界面是用代码重建的，不是录屏。<br><sub>适合：产品演示视频</sub> | TypeScript<br><sub>见仓库</sub> | 412 | 2026‑08 |
+| **[eian-riso-broll](https://github.com/YIAN6557/eian-riso-broll)** | 把口播稿交给 AI 编程助手，它挑出该配画面的句子，做成双色孔版印刷风格的竖屏动画。<br><sub>适合：口播配图动画 · 也在：[Riso · 剪纸拼贴](../styles/riso.md)</sub><br><sub>⚠️ 许可证只允许个人非商业使用。</sub> | JavaScript<br><sub>见仓库</sub> | 381 | 2026‑10 |
 | **[Papercut Explainer](https://github.com/0xS4N4TG/papercut-explainer)** | 剪纸风竖屏讲解短视频，9 个技能加 Remotion 模板，背景和音效都在仓库里。<br><sub>适合：竖屏讲解 · 也在：[Riso · 剪纸拼贴](../styles/riso.md)</sub> | TypeScript<br><sub>MIT</sub> | 321 | 2026‑12 |
 | **[Creator Style Kit](https://github.com/threeaus/creator-style-kit)** | 18 套竖屏 HyperFrames 视频风格（字体、配色、动效、音效、构图）。<br><sub>适合：竖屏短视频</sub> | Python<br><sub>MIT</sub> | 65 | 2026‑10 |
 

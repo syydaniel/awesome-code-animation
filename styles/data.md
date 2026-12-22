@@ -6,7 +6,7 @@
 
 > 图表生长、条形图竞赛、Git 历史动画
 
-26 个在更新的项目 · [在网页版里筛选这种画风](https://syydaniel.github.io/awesome-code-animation/?lang=zh&style=data#table-sec) · 相近的画风：[扁平 MG 动效](mg.md)、[数学讲解风](math.md)、[代码演示风](code.md)
+27 个在更新的项目 · [在网页版里筛选这种画风](https://syydaniel.github.io/awesome-code-animation/?lang=zh&style=data#table-sec) · 相近的画风：[扁平 MG 动效](mg.md)、[数学讲解风](math.md)、[代码演示风](code.md)
 
 ## 核心：先用这几个
 
@@ -18,7 +18,7 @@
 | **[Vizzu](https://github.com/vizzuhq/vizzu-lib)** | 专门做数据动画的图表库，图表之间可以平滑变形过渡，适合讲数据故事。<br><sub>适合：数据故事动画</sub> | JavaScript<br><sub>Apache-2.0</sub> | 2.1k | 2026‑04 |
 | **[deck.gl](https://github.com/visgl/deck.gl)** | 大规模地理数据可视化：轨迹动画、3D 柱状地图等。<br><sub>适合：地图动画 · 也在：[3D 渲染](../styles/3d.md)、[地图 · 路线动画](../styles/map.md)</sub> | TypeScript<br><sub>MIT</sub> | 14.9k | 2026‑12 |
 
-## 其他在更新的工具 · 17
+## 其他在更新的工具 · 18
 
 | 项目 | 能做什么 | 写法和许可证 | 星数 | 更新 |
 | --- | --- | --- | ---: | --- |
@@ -38,6 +38,7 @@
 | **[party-mode](https://github.com/preziotte/party-mode)** | 基于 D3 的实验性音乐可视化，多种几何律动图案。<br><sub>适合：音乐可视化 · 也在：[音乐可视化](../styles/audio.md)</sub> | JavaScript<br><sub>见仓库</sub> | 811 | 2026‑08 |
 | **[drawsvg](https://github.com/cduck/drawsvg)** | 用 Python 生成 SVG 图形和动画，可以在 Jupyter 里交互预览。<br><sub>适合：SVG 动画 · 也在：[扁平 MG 动效](../styles/mg.md)</sub> | Python<br><sub>MIT</sub> | 704 | 2026‑11 |
 | **[manim-web](https://github.com/maloyan/manim-web)** | 3Blue1Brown Manim 的 TypeScript 移植，在浏览器 canvas 里渲染，另带分子、化学和地图模块。<br><sub>适合：数学动画 · 网页 · 也在：[数学讲解风](../styles/math.md)</sub> | TypeScript<br><sub>MIT</sub> | 538 | 2026‑11 |
+| **[诗云](https://github.com/Cohenjikan/shiyun)** | 把三千年的诗放进一片能飞进去的星系：三万多位诗人各是一颗星，点开就是诗，还能看谁给谁赠过诗。<br><sub>适合：数据可视化 · 互动场景 · 也在：[星空 · 宇宙](../styles/space.md)</sub><br><sub>⚠️ 许可证不允许商用。</sub> | TypeScript（three.js）<br><sub>见仓库</sub> | 304 | 2026‑12 |
 | **[sjvisualizer](https://github.com/SjoerdTilmans/sjvisualizer)** | 用表格数据做条形图赛跑、会动的折线、饼图和地图，边播边录成视频。<br><sub>适合：数据视频</sub><br><sub>⚠️ 录制靠截屏，录的时候窗口不能被挡住。</sub> | Python<br><sub>MIT</sub> | 241 | 2026‑09 |
 
 ## 让 AI 写代码的技能和作品 · 4

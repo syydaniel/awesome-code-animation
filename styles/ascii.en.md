@@ -6,7 +6,7 @@
 
 > Text art, Braille dots and text effects in the terminal
 
-24 active projects · [Filter this style on the web version](https://syydaniel.github.io/awesome-code-animation/?lang=en&style=ascii#table-sec) · Close to: [Code & Terminal Demo](code.en.md), [Music Visualization](audio.en.md), [Pixel & Retro](pixel.en.md)
+25 active projects · [Filter this style on the web version](https://syydaniel.github.io/awesome-code-animation/?lang=en&style=ascii#table-sec) · Close to: [Code & Terminal Demo](code.en.md), [Music Visualization](audio.en.md), [Pixel & Retro](pixel.en.md)
 
 ## Core: start with these
 
@@ -18,7 +18,7 @@
 | **[asciimatics](https://github.com/peterbrittain/asciimatics)** | Python library for terminal animation and text UIs. Can build ASCII-art effect scenes.<br><sub>Good for: Terminal animation</sub> | Python<br><sub>Apache-2.0</sub> | 4.3k | 2026‑12 |
 | **[play.core](https://github.com/ertdfgcvb/play.core)** | Experimental platform for ASCII character animation in JS. Each character is a "pixel".<br><sub>Good for: Generative art · Also in: [Generative Art](../styles/gen.en.md)</sub> | JavaScript<br><sub>Apache-2.0</sub> | 553 | 2026‑12 |
 
-## Other active tools · 19
+## Other active tools · 20
 
 | Project | What it does | Written in, license | Stars | Updated |
 | --- | --- | --- | ---: | --- |
@@ -38,6 +38,7 @@
 | **[Open Cubic Player](https://github.com/mywave82/opencubicplayer)** | Unix version of the classic DOS player. Plays tracker music such as MOD and S3M, with retro visualizations.<br><sub>Good for: Retro music visualizer · Also in: [Music Visualization](../styles/audio.en.md), [Demoscene](../styles/demoscene.en.md)</sub> | C<br><sub>GPL-2.0</sub> | 458 | 2026‑08 |
 | **[cbirds](https://github.com/clainstone/cbirds)** | A flock of birds in your terminal: the Boids flocking algorithm drawn with braille dots, also exportable as sprites.<br><sub>Good for: Terminal animation · Also in: [Particles & Physics](../styles/particle.en.md)</sub> | C (CLI)<br><sub>MIT</sub> | 344 | 2026‑12 |
 | **[termsand](https://github.com/cgsdev0/termsand)** | Falling sand simulation that runs in tmux. Click with the mouse and sand falls from the top of the terminal.<br><sub>Good for: Terminal animation · Also in: [Falling Sand](../styles/sand.en.md)</sub> | Shell / tmux<br><sub>MIT</sub> | 322 | 2026‑11 |
+| **[csakura](https://github.com/realstrawhat/csakura)** | Grows a different cherry tree in your terminal each time, with petals drifting down on the wind, settling and fading.<br><sub>Good for: Terminal animation · Backgrounds · Also in: [Procedural Generation](../styles/procgen.en.md)</sub> | C<br><sub>MIT</sub> | 272 | 2026‑12 |
 | **[trmt](https://github.com/cenonym/trmt)** | A souped-up Langton's ant for the terminal: up to 256 heads crawl at once and weave denser and denser color patterns. Rules can be randomized.<br><sub>Good for: Terminal animation · Also in: [Artificial Life & Growth](../styles/alife.en.md)</sub> | Rust<br><sub>GPL-3.0</sub> | 85 | 2026‑07 |
 | **[proof-engine](https://github.com/Mattbusel/proof-engine)** | Rendering engine where every visual is math: glyphs and particles driven by strange attractors.<br><sub>Good for: Math visuals · Also in: [Fractals & Chaos](../styles/fractal.en.md)</sub> | Rust<br><sub>MIT</sub> | 33 | 2026‑12 |
 | **[TermiSand](https://github.com/BobdaProgrammer/TermiSand)** | Falling-sand simulator in your terminal, drawing sand and water with characters.<br><sub>Good for: Terminal animation · Also in: [Falling Sand](../styles/sand.en.md)</sub> | CLI<br><sub>MIT</sub> | 22 | 2026‑04 |

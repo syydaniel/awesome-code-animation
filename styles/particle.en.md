@@ -6,7 +6,7 @@
 
 > Smoke, fluid, fireworks and collision simulations
 
-25 active projects · [Filter this style on the web version](https://syydaniel.github.io/awesome-code-animation/?lang=en&style=particle#table-sec) · Close to: [3D](3d.en.md), [Shaders & Psychedelic](shader.en.md), [Generative Art](gen.en.md)
+26 active projects · [Filter this style on the web version](https://syydaniel.github.io/awesome-code-animation/?lang=en&style=particle#table-sec) · Close to: [3D](3d.en.md), [Shaders & Psychedelic](shader.en.md), [Generative Art](gen.en.md)
 
 ## Core: start with these
 
@@ -18,7 +18,7 @@
 | **[three.quarks](https://github.com/Alchemist0823/three.quarks)** | Particle effects system for three.js: fire, explosions, magic, and other VFX.<br><sub>Good for: 3D effects · Also in: [3D](../styles/3d.en.md)</sub> | TypeScript<br><sub>MIT</sub> | 1.5k | 2026‑11 |
 | **[The Nature of Code](https://github.com/nature-of-code/noc-book-2)** | 2024 edition of The Nature of Code: simulate forces, particles, flocking, and cellular automata with p5.js. Essential reading for generative art beginners.<br><sub>Good for: Tutorials · Also in: [Generative Art](../styles/gen.en.md), [Artificial Life & Growth](../styles/alife.en.md)</sub> | p5.js<br><sub>See repo</sub> | 2k | 2026‑05 |
 
-## Other active tools · 19
+## Other active tools · 20
 
 | Project | What it does | Written in, license | Stars | Updated |
 | --- | --- | --- | ---: | --- |
@@ -39,6 +39,7 @@
 | **[Pixel VFX Codex](https://github.com/888wing/pixel-vfx-codex)** | 138 pixel-art effects: fireballs, lightning, slashes, summons and ultimate moves. Switch between three cameras, tune the settings, export sprite sheets, or copy a prompt for your AI to rebuild one.<br><sub>Good for: Pixel effects · Also in: [Pixel & Retro](../styles/pixel.en.md), [Isometric & Voxel](../styles/iso.en.md)</sub><br><sub>⚠️ One of the prompt options targets image models and can be ignored; the effects themselves are all drawn in code.</sub> | JavaScript<br><sub>MIT</sub> | 216 | 2026‑11 |
 | **[Sandbox Science](https://github.com/DicSo92/SandboxScience)** | An emergence lab in the browser: a Game of Life with editable rules, and particle life in 2D and 3D. Open it and watch particles clump and chase each other.<br><sub>Good for: Artificial life · Also in: [Artificial Life & Growth](../styles/alife.en.md)</sub><br><sub>⚠️ AGPL-3.0.</sub> | TypeScript (Vue / WebGPU)<br><sub>AGPL-3.0</sub> | 212 | 2026‑06 |
 | **[Galaxy Simulation](https://github.com/N0rvel/galaxy_sim)** | Simulates gravity between thousands of particles with three.js and shaders: a single galaxy, two colliding galaxies or an expanding universe.<br><sub>Good for: Galaxies · Particles · Also in: [Space & Stars](../styles/space.en.md)</sub> | JavaScript (three.js)<br><sub>MIT</sub> | 162 | 2026‑08 |
+| **[WebGPU Fluid](https://github.com/jeantimex/fluid)** | Tens of thousands of particles behave as water you can push, pull and block, drawn as balls, clear liquid or a lit volume.<br><sub>Good for: Interactive scenes · Learning · Also in: [Flow & Wind Fields](../styles/flow.en.md)</sub> | TypeScript (WebGPU)<br><sub>MIT</sub> | 140 | 2026‑04 |
 | **[Cyber Ocean](https://github.com/SahilK-027/Cyber-Ocean)** | 3D flow-field particle ocean built with three.js, with custom post-processing.<br><sub>Good for: 3D particles · Also in: [Flow & Wind Fields](../styles/flow.en.md), [3D](../styles/3d.en.md)</sub> | three.js<br><sub>See repo</sub> | 82 | 2026‑06 |
 | **[Galaxy Shader](https://github.com/AmitDigga/threejs-galaxy-shader)** | High-performance three.js galaxy shader with adjustable colors, spiral arms, and black hole effects.<br><sub>Good for: Galaxy effects · Also in: [Space & Stars](../styles/space.en.md), [Shaders & Psychedelic](../styles/shader.en.md)</sub> | three.js<br><sub>MIT</sub> | 73 | 2026‑03 |
 

@@ -6,7 +6,7 @@
 
 > Tape color bleed, signal jitter, scanlines and old TV texture
 
-12 active projects · [Filter this style on the web version](https://syydaniel.github.io/awesome-code-animation/?lang=en&style=vhs#table-sec) · Close to: [Pixel & Retro](pixel.en.md), [Shaders & Psychedelic](shader.en.md), [Glitch & Post FX](glitch.en.md)
+13 active projects · [Filter this style on the web version](https://syydaniel.github.io/awesome-code-animation/?lang=en&style=vhs#table-sec) · Close to: [Pixel & Retro](pixel.en.md), [Glitch & Post FX](glitch.en.md), [Shaders & Psychedelic](shader.en.md)
 
 ## Core: start with these
 
@@ -17,7 +17,7 @@
 | **[WebGL CRT Shader](https://github.com/gingerbeardman/webgl-crt-shader)** | Adjustable CRT shader for web canvas: scanlines, screen curvature, phosphor ghosting.<br><sub>Good for: CRT post-processing · Also in: [Shaders & Psychedelic](../styles/shader.en.md)</sub> | WebGL<br><sub>MIT</sub> | 186 | 2026‑01 |
 | **[ShaderGlass](https://github.com/mausimus/ShaderGlass)** | Overlays retro shaders (CRT, pixel, and others) on the Windows desktop; screen-record to get a retro look.<br><sub>Good for: Retro post-processing · Also in: [Pixel & Retro](../styles/pixel.en.md), [Glitch & Post FX](../styles/glitch.en.md)</sub> | C++ (Windows)<br><sub>GPL-3.0</sub> | 4.5k | 2026‑12 |
 
-## Other active tools · 8
+## Other active tools · 9
 
 | Project | What it does | Written in, license | Stars | Updated |
 | --- | --- | --- | ---: | --- |
@@ -26,6 +26,7 @@
 | **[NTSCRT](https://github.com/finnmckenty/NTSCRT)** | Retro TV / VHS image tool for macOS: ntsc-rs signal emulation plus RetroArch CRT shaders.<br><sub>Good for: Old TV look</sub> | Swift (macOS)<br><sub>GPL-3.0</sub> | 924 | 2026‑12 |
 | **[GodotRetro](https://github.com/ahopness/GodotRetro)** | Retro post-processing effects pack for Godot: CRT, VHS, dithering, pixelation.<br><sub>Good for: Retro post-processing · Also in: [Shaders & Psychedelic](../styles/shader.en.md), [Pixel & Retro](../styles/pixel.en.md)</sub> | Godot Shader<br><sub>See repo</sub> | 831 | 2026‑07 |
 | **[Retro Crisis Shaders](https://github.com/RetroCrisis/Retro-Crisis-GDV-NTSC)** | Collection of CRT shader presets for RetroArch, based on Guest Advanced NTSC. Recreates the look of various old TVs.<br><sub>Good for: CRT post-processing · Also in: [Pixel & Retro](../styles/pixel.en.md), [Shaders & Psychedelic](../styles/shader.en.md)</sub> | Slang Shader<br><sub>GPL-3.0</sub> | 487 | 2026‑09 |
+| **[VHS Productions](https://github.com/dmitrykurash/vhs-productions)** | 69 filters modelled on the faults of real tape decks, picture tubes and video synths. Stack them in the browser and export an MP4.<br><sub>Good for: Video effects · Backgrounds · Also in: [Glitch & Post FX](../styles/glitch.en.md)</sub><br><sub>⚠️ It processes your own video rather than creating footage.</sub> | TypeScript (WebGL 2)<br><sub>MIT</sub> | 221 | 2026‑12 |
 | **[NTSCplayer](https://github.com/ferropop/NTSCplayer)** | Media player that adds an NTSC / VHS look to video in real time during playback.<br><sub>Good for: Retro players</sub> | C++<br><sub>See repo</sub> | 145 | 2026‑10 |
 | **[Ditherer](https://github.com/gyng/ditherer)** | A filter bench in the browser: stack dithering, palette reduction, glitch, VHS and print looks, let music drive the settings, and export GIF or video.<br><sub>Good for: Image and video filters · VJ · Also in: [Dither & 1-bit](../styles/dither.en.md), [Glitch & Post FX](../styles/glitch.en.md)</sub> | TypeScript (WebGL2 / WASM)<br><sub>MIT</sub> | 102 | 2026‑10 |
 | **[VhsFx](https://github.com/NullTale/VhsFx)** | VHS post-processing effect for Unity URP.<br><sub>Good for: VHS post-processing · Also in: [Glitch & Post FX](../styles/glitch.en.md)</sub> | Unity<br><sub>See repo</sub> | 90 | 2026‑03 |

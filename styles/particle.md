@@ -6,7 +6,7 @@
 
 > 烟雾、流体、烟花、碰撞模拟
 
-25 个在更新的项目 · [在网页版里筛选这种画风](https://syydaniel.github.io/awesome-code-animation/?lang=zh&style=particle#table-sec) · 相近的画风：[3D 渲染](3d.md)、[着色器 · 迷幻光影](shader.md)、[生成艺术 · 几何](gen.md)
+26 个在更新的项目 · [在网页版里筛选这种画风](https://syydaniel.github.io/awesome-code-animation/?lang=zh&style=particle#table-sec) · 相近的画风：[3D 渲染](3d.md)、[着色器 · 迷幻光影](shader.md)、[生成艺术 · 几何](gen.md)
 
 ## 核心：先用这几个
 
@@ -18,7 +18,7 @@
 | **[three.quarks](https://github.com/Alchemist0823/three.quarks)** | three.js 的粒子特效系统：火焰、爆炸、魔法等 VFX。<br><sub>适合：3D 特效 · 也在：[3D 渲染](../styles/3d.md)</sub> | TypeScript<br><sub>MIT</sub> | 1.5k | 2026‑11 |
 | **[The Nature of Code](https://github.com/nature-of-code/noc-book-2)** | 《代码本色》2024 新版：用 p5.js 模拟力、粒子、群集、元胞自动机，生成艺术入门必读。<br><sub>适合：教程 · 也在：[生成艺术 · 几何](../styles/gen.md)、[人工生命 · 生长形态](../styles/alife.md)</sub> | p5.js<br><sub>见仓库</sub> | 2k | 2026‑05 |
 
-## 其他在更新的工具 · 19
+## 其他在更新的工具 · 20
 
 | 项目 | 能做什么 | 写法和许可证 | 星数 | 更新 |
 | --- | --- | --- | ---: | --- |
@@ -39,6 +39,7 @@
 | **[Pixel VFX Codex](https://github.com/888wing/pixel-vfx-codex)** | 138 个像素风特效：火球、闪电、斩击、召唤、必杀技，能切三种镜头、调参数、导出序列图，也能复制提示词让 AI 重做。<br><sub>适合：像素特效 · 也在：[像素 · 复古](../styles/pixel.md)、[等距 · 体素](../styles/iso.md)</sub><br><sub>⚠️ 复制的提示词里有一种是给生图模型用的，可以不管；特效本身全是代码画的。</sub> | JavaScript<br><sub>MIT</sub> | 216 | 2026‑11 |
 | **[Sandbox Science](https://github.com/DicSo92/SandboxScience)** | 网页里的涌现实验室：生命游戏可以改规则，粒子生命有平面和立体两种，打开就能看它们聚成团、互相追逐。<br><sub>适合：人工生命 · 也在：[人工生命 · 生长形态](../styles/alife.md)</sub><br><sub>⚠️ AGPL-3.0。</sub> | TypeScript（Vue / WebGPU）<br><sub>AGPL-3.0</sub> | 212 | 2026‑06 |
 | **[Galaxy Simulation](https://github.com/N0rvel/galaxy_sim)** | 用 three.js 和着色器模拟成千上万颗粒子的引力，能做单个星系、两个星系相撞和膨胀的宇宙。<br><sub>适合：星系 · 粒子 · 也在：[星空 · 宇宙](../styles/space.md)</sub> | JavaScript（three.js）<br><sub>MIT</sub> | 162 | 2026‑08 |
+| **[WebGPU Fluid](https://github.com/jeantimex/fluid)** | 几万个粒子当水来算，能推能拉能放障碍物，同一份水有小球、透明水体、体积渲染几种画法。<br><sub>适合：互动场景 · 学习 · 也在：[流场 · 风场](../styles/flow.md)</sub> | TypeScript（WebGPU）<br><sub>MIT</sub> | 140 | 2026‑04 |
 | **[Cyber Ocean](https://github.com/SahilK-027/Cyber-Ocean)** | three.js 做的 3D 流场粒子海洋，配自定义后期效果。<br><sub>适合：3D 粒子 · 也在：[流场 · 风场](../styles/flow.md)、[3D 渲染](../styles/3d.md)</sub> | three.js<br><sub>见仓库</sub> | 82 | 2026‑06 |
 | **[Galaxy Shader](https://github.com/AmitDigga/threejs-galaxy-shader)** | 高性能的 three.js 星系着色器，可调颜色、旋臂和黑洞效果。<br><sub>适合：星系特效 · 也在：[星空 · 宇宙](../styles/space.md)、[着色器 · 迷幻光影](../styles/shader.md)</sub> | three.js<br><sub>MIT</sub> | 73 | 2026‑03 |
 

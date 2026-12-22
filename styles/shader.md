@@ -6,7 +6,7 @@
 
 > 程序化光影、噪声、流体渐变、抽象造型
 
-92 个在更新的项目 · [在网页版里筛选这种画风](https://syydaniel.github.io/awesome-code-animation/?lang=zh&style=shader#table-sec) · 相近的画风：[3D 渲染](3d.md)、[液态玻璃 · 玻璃拟态](liquid.md)、[Live Coding · VJ](live.md)
+93 个在更新的项目 · [在网页版里筛选这种画风](https://syydaniel.github.io/awesome-code-animation/?lang=zh&style=shader#table-sec) · 相近的画风：[3D 渲染](3d.md)、[液态玻璃 · 玻璃拟态](liquid.md)、[Live Coding · VJ](live.md)
 
 ## 核心：先用这几个
 
@@ -19,7 +19,7 @@
 | **[TypeGPU](https://github.com/software-mansion/TypeGPU)** | 用 TypeScript 写 WebGPU 着色器的工具包，类型安全，网页和 React Native 都能用。<br><sub>适合：WebGPU 着色器</sub> | TypeScript / WebGPU<br><sub>MIT</sub> | 3.4k | 2026‑12 |
 | **[Shaders](https://github.com/shader-effects-inc/shaders)** | WebGPU 特效组件，支持 React、Vue、Svelte、Solid 等框架。<br><sub>适合：网页特效</sub> | TypeScript<br><sub>MIT</sub> | 6.2k | 2026‑12 |
 
-## 其他在更新的工具 · 82
+## 其他在更新的工具 · 83
 
 | 项目 | 能做什么 | 写法和许可证 | 星数 | 更新 |
 | --- | --- | --- | ---: | --- |
@@ -89,6 +89,7 @@
 | **[Plasma UI](https://github.com/CruxGarden/plasma-ui)** | 像液体一样的 React 面板：WebGL 渲染，碰到一起会像水滴一样融合，并折射背后的内容。<br><sub>适合：液态玻璃 · 交互界面 · 也在：[液态玻璃 · 玻璃拟态](../styles/liquid.md)</sub><br><sub>⚠️ 1.0 之前的版本，很吃 GPU，手机上表现一般。</sub> | TypeScript（React / WebGL）<br><sub>MIT</sub> | 352 | 2026‑12 |
 | **[ShaderMania](https://github.com/markusmoenig/ShaderMania)** | macOS 和 iPadOS 上的 Metal 片元着色器编辑器。<br><sub>适合：着色器编辑器</sub> | Swift（macOS / iPad）<br><sub>MIT</sub> | 350 | 2026‑05 |
 | **[Ultimate Retro Shaders](https://github.com/Zorochase/ultimate-retro-shader-collection)** | Godot 4 的复古着色器合集，做出 PS1、N64 时代的抖动、低多边形、贴图摇晃质感。<br><sub>适合：PS1 复古 3D · 也在：[像素 · 复古](../styles/pixel.md)、[3D 渲染](../styles/3d.md)</sub> | Godot Shader<br><sub>MIT</sub> | 349 | 2026‑08 |
+| **[Sketch](https://github.com/spite/sketch)** | 一组把三维模型画成素描的实验：交叉排线、铜版雕刻这一类，都是着色器实时画出来的。<br><sub>适合：着色器素材 · 学习 · 也在：[手绘 · 白板 · 水彩](../styles/hand.md)</sub> | JavaScript（three.js）<br><sub>MIT</sub> | 337 | 2026‑08 |
 | **[Poseidon](https://github.com/owenyuwono/poseidon)** | GPU 驱动的实时 FFT 海洋，three.js + WebGPU。<br><sub>适合：海洋 · 也在：[3D 渲染](../styles/3d.md)</sub> | three.js / TSL<br><sub>MIT</sub> | 330 | 2026‑08 |
 | **[Singularity](https://github.com/MisterPrada/singularity)** | 用 three.js 着色语言 TSL 写的黑洞，WebGPU / WebGL 都能跑。<br><sub>适合：宇宙特效 · 也在：[星空 · 宇宙](../styles/space.md)</sub> | three.js / TSL<br><sub>见仓库</sub> | 324 | 2026‑02 |
 | **[Natural Disasters](https://github.com/Token-Gremlin/natural-disasters)** | 浏览器里全程序化的电影感海洋和极端天气模拟：风暴、海浪、龙卷风。<br><sub>适合：天气特效 · 也在：[粒子 · 流体 · 物理](../styles/particle.md)、[3D 渲染](../styles/3d.md)</sub> | WebGPU<br><sub>MIT</sub> | 319 | 2026‑09 |

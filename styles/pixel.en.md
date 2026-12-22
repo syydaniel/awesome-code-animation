@@ -6,7 +6,7 @@
 
 > Low resolution, limited palettes, CRT scanlines, PS1 texture
 
-34 active projects · [Filter this style on the web version](https://syydaniel.github.io/awesome-code-animation/?lang=en&style=pixel#table-sec) · Close to: [VHS & Analog](vhs.en.md), [Shaders & Psychedelic](shader.en.md), [3D](3d.en.md)
+36 active projects · [Filter this style on the web version](https://syydaniel.github.io/awesome-code-animation/?lang=en&style=pixel#table-sec) · Close to: [VHS & Analog](vhs.en.md), [Shaders & Psychedelic](shader.en.md), [3D](3d.en.md)
 
 ## Core: start with these
 
@@ -18,7 +18,7 @@
 | **[libretro GLSL Shaders](https://github.com/libretro/glsl-shaders)** | RetroArch shader collection: CRT scanlines, pixel upscaling, and other retro display effects.<br><sub>Good for: Retro post-processing · Also in: [Shaders & Psychedelic](../styles/shader.en.md), [VHS & Analog](../styles/vhs.en.md)</sub> | GLSL<br><sub>See repo</sub> | 1.3k | 2026‑12 |
 | **[pixelfx](https://github.com/patch-gg/pixelfx)** | 244 pixel effect animations written in code: fire, explosions, magic, weather, and more. Exports sprite sheets. Includes an AI coding agent skill.<br><sub>Good for: Pixel effect assets</sub> | JavaScript<br><sub>MIT</sub> | 13.5k | 2026‑11 |
 
-## Other active tools · 23
+## Other active tools · 24
 
 | Project | What it does | Written in, license | Stars | Updated |
 | --- | --- | --- | ---: | --- |
@@ -43,10 +43,11 @@
 | **[Pixel VFX Codex](https://github.com/888wing/pixel-vfx-codex)** | 138 pixel-art effects: fireballs, lightning, slashes, summons and ultimate moves. Switch between three cameras, tune the settings, export sprite sheets, or copy a prompt for your AI to rebuild one.<br><sub>Good for: Pixel effects · Also in: [Particles & Physics](../styles/particle.en.md), [Isometric & Voxel](../styles/iso.en.md)</sub><br><sub>⚠️ One of the prompt options targets image models and can be ignored; the effects themselves are all drawn in code.</sub> | JavaScript<br><sub>MIT</sub> | 216 | 2026‑11 |
 | **[Pixel-art Gaussian Splats](https://github.com/cobanov/pixelart-gaussiansplat)** | 3D pixel art you can orbit, with outlines, few colors and clean edges. Write a scene in a few dozen lines, or convert an existing 3D model.<br><sub>Good for: 3D pixel art · Also in: [3D](../styles/3d.en.md), [Dither & 1-bit](../styles/dither.en.md)</sub><br><sub>⚠️ The creature models in the examples come from a game and are not covered by the MIT license.</sub> | JavaScript (three.js)<br><sub>MIT</sub> | 208 | 2026‑11 |
 | **[Sand Slide](https://github.com/kiwijuice56/sand-slide)** | Fast falling sand game built with Godot and GDExtension, with many element types.<br><sub>Good for: Falling sand visuals · Also in: [Falling Sand](../styles/sand.en.md)</sub> | Godot / C++<br><sub>MIT</sub> | 145 | 2026‑09 |
+| **[Noxe Pixel Engine](https://github.com/danieljan-design/noxe-pixel-engine)** | Draws small 3D scenes as pixel art in real time, with day and night, rain and snow, synthesised sound and 60 fps video export.<br><sub>Good for: Shorts · Backgrounds · Also in: [Isometric & Voxel](../styles/iso.en.md)</sub> | JavaScript (three.js)<br><sub>MIT</sub> | 81 | 2026‑11 |
 | **[FallingSandEngine](https://github.com/PieKing1215/FallingSandEngine)** | Experimental 2D falling sand engine in Rust, where every pixel takes part in physics like in Noita.<br><sub>Good for: Falling sand engines · Also in: [Falling Sand](../styles/sand.en.md)</sub> | Rust<br><sub>BSD-3-Clause</sub> | 76 | 2026‑04 |
 | **[Second Reality (JavaScript port)](https://github.com/covalichou/second-reality-js)** | A browser rewrite of the 1993 DOS demo Second Reality. Open it and watch; comments in the source explain the main effects.<br><sub>Good for: Classic remake · Learning effects · Also in: [Demoscene](../styles/demoscene.en.md)</sub><br><sub>⚠️ No license in the repo: fine to learn from, but don't copy the code.</sub> | JavaScript<br><sub>See repo</sub> | 70 | 2026‑02 |
 
-## Skills and films where AI writes the code · 6
+## Skills and films where AI writes the code · 7
 
 | Project | What it does | Written in, license | Stars | Updated |
 | --- | --- | --- | ---: | --- |
@@ -56,6 +57,7 @@
 | **[Codixel](https://github.com/mankidev/codixel)** | Teaches Claude Code to make pixel animation in code: assemble a character from reference images, rig it, then pixelate it; also covers fire, smoke and beam effects.<br><sub>Good for: Pixel sprites · Game effects</sub><br><sub>⚠️ You supply the reference images (your own or suitably licensed); no image generation is used.</sub> | JavaScript / skill<br><sub>MIT</sub> | 523 | 2026‑11 |
 | **[animation-styles](https://github.com/deenukhan/animation-styles)** | One tea-pouring clip redrawn in 39 styles, including chalkboard, blueprint, watercolour and ukiyo-e. Swap in your own story.<br><sub>Good for: Style comparison · Short videos · Also in: [Motion Graphics](../styles/mg.en.md), [Hand-drawn & Whiteboard](../styles/hand.en.md)</sub> | TypeScript (Remotion)<br><sub>MIT</sub> | 473 | 2026‑12 |
 | **[weilanx Claude Videos](https://github.com/Azure12355/weilanx-claude-videos)** | Made by a Chinese developer: hand-drawn and pixel-art explainer videos written purely in code with Remotion + React + SVG.<br><sub>Good for: Explainer videos · Also in: [Hand-drawn & Whiteboard](../styles/hand.en.md)</sub><br><sub>⚠️ One skill's cover image used text-to-image generation; it can be swapped for a code-rendered frame.</sub> | TypeScript<br><sub>MIT</sub> | 329 | 2026‑11 |
+| **[Diorama](https://github.com/educlopez/diorama)** | Describe a place and your coding agent builds a small moving diorama with cars and cranes, in vector, 3D, pixel or dithered style.<br><sub>Good for: Web animation · Illustration · Also in: [Isometric & Voxel](../styles/iso.en.md), [Dither & 1-bit](../styles/dither.en.md)</sub> | JavaScript (SVG, three.js, Canvas)<br><sub>MIT</sub> | 75 | 2026‑12 |
 
 <sub>"See repo" means GitHub couldn't detect the license, so check the repository before commercial use.</sub>
 

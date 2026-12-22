@@ -6,7 +6,7 @@
 
 > Black-and-white dither dots, with an old Mac and Return of the Obra Dinn feel
 
-8 active projects · [Filter this style on the web version](https://syydaniel.github.io/awesome-code-animation/?lang=en&style=dither#table-sec) · Close to: [Pixel & Retro](pixel.en.md), [3D](3d.en.md), [Shaders & Psychedelic](shader.en.md)
+9 active projects · [Filter this style on the web version](https://syydaniel.github.io/awesome-code-animation/?lang=en&style=dither#table-sec) · Close to: [Pixel & Retro](pixel.en.md), [3D](3d.en.md), [Shaders & Psychedelic](shader.en.md)
 
 ## Core: start with these
 
@@ -24,11 +24,12 @@
 | **[Pixel-art Gaussian Splats](https://github.com/cobanov/pixelart-gaussiansplat)** | 3D pixel art you can orbit, with outlines, few colors and clean edges. Write a scene in a few dozen lines, or convert an existing 3D model.<br><sub>Good for: 3D pixel art · Also in: [Pixel & Retro](../styles/pixel.en.md), [3D](../styles/3d.en.md)</sub><br><sub>⚠️ The creature models in the examples come from a game and are not covered by the MIT license.</sub> | JavaScript (three.js)<br><sub>MIT</sub> | 208 | 2026‑11 |
 | **[Ditherer](https://github.com/gyng/ditherer)** | A filter bench in the browser: stack dithering, palette reduction, glitch, VHS and print looks, let music drive the settings, and export GIF or video.<br><sub>Good for: Image and video filters · VJ · Also in: [Glitch & Post FX](../styles/glitch.en.md), [VHS & Analog](../styles/vhs.en.md)</sub> | TypeScript (WebGL2 / WASM)<br><sub>MIT</sub> | 102 | 2026‑10 |
 
-## Skills and films where AI writes the code · 2
+## Skills and films where AI writes the code · 3
 
 | Project | What it does | Written in, license | Stars | Updated |
 | --- | --- | --- | ---: | --- |
 | **[Diorama](https://github.com/sloemo01/diorama)** | A playbook for AI coding agents to build three.js dioramas: tiny people with joint animation, a 64-colour ordered-dither pixel look by default, or stroked toon.<br><sub>Good for: Miniature scene clips · Also in: [3D](../styles/3d.en.md), [Pixel & Retro](../styles/pixel.en.md)</sub><br><sub>⚠️ By default mixes commercially licensed 3D assets with hand-built geometry; sources are recorded in the repo.</sub> | JavaScript (three.js)<br><sub>MIT</sub> | 833 | 2026‑11 |
+| **[Diorama](https://github.com/educlopez/diorama)** | Describe a place and your coding agent builds a small moving diorama with cars and cranes, in vector, 3D, pixel or dithered style.<br><sub>Good for: Web animation · Illustration · Also in: [Isometric & Voxel](../styles/iso.en.md), [Pixel & Retro](../styles/pixel.en.md)</sub> | JavaScript (SVG, three.js, Canvas)<br><sub>MIT</sub> | 75 | 2026‑12 |
 | **[gbro Collage Info Animation](https://github.com/pyang5166/gbro-collage-info)** | Skill for halftone paper-collage infographic animations, generated segment by segment from a talking-head script. No image models.<br><sub>Good for: Infographic animation · Also in: [Riso & Paper Collage](../styles/riso.en.md)</sub> | HTML / CSS / GSAP<br><sub>MIT</sub> | 59 | 2026‑08 |
 
 <sub>"See repo" means GitHub couldn't detect the license, so check the repository before commercial use.</sub>

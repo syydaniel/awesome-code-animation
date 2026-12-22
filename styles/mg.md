@@ -6,7 +6,7 @@
 
 > 扁平图形、弹性缓动、形状变换
 
-108 个在更新的项目 · [在网页版里筛选这种画风](https://syydaniel.github.io/awesome-code-animation/?lang=zh&style=mg#table-sec) · 相近的画风：[动态文字 · 歌词](type.md)、[短视频 · 字幕 · 快剪](short.md)、[3D 渲染](3d.md)
+109 个在更新的项目 · [在网页版里筛选这种画风](https://syydaniel.github.io/awesome-code-animation/?lang=zh&style=mg#table-sec) · 相近的画风：[动态文字 · 歌词](type.md)、[短视频 · 字幕 · 快剪](short.md)、[3D 渲染](3d.md)
 
 ## 核心：先用这几个
 
@@ -56,7 +56,7 @@
 | **[drawsvg](https://github.com/cduck/drawsvg)** | 用 Python 生成 SVG 图形和动画，可以在 Jupyter 里交互预览。<br><sub>适合：SVG 动画 · 也在：[数据可视化动画](../styles/data.md)</sub> | Python<br><sub>MIT</sub> | 704 | 2026‑11 |
 | **[Remotion Bits](https://github.com/av/remotion-bits)** | Remotion 的现成动画组件：文字特效、渐变转场、粒子、3D 场景、图表等，可以按需拷进项目。<br><sub>适合：MG 组件 · 短视频 · 也在：[动态文字 · 歌词](../styles/type.md)、[粒子 · 流体 · 物理](../styles/particle.md)</sub><br><sub>⚠️ 非 Remotion 官方项目。</sub> | TypeScript（Remotion）<br><sub>MIT</sub> | 531 | 2026‑09 |
 
-## 让 AI 写代码的技能和作品 · 70
+## 让 AI 写代码的技能和作品 · 71
 
 | 项目 | 能做什么 | 写法和许可证 | 星数 | 更新 |
 | --- | --- | --- | ---: | --- |
@@ -99,6 +99,7 @@
 | **[Claude Motion Design](https://github.com/howseen-ai/claude-motion-design)** | 纯代码动效视频技能：HTML + Playwright + ffmpeg，全程不用 AI 生成画面。<br><sub>适合：MG 视频</sub> | Python<br><sub>MIT</sub> | 976 | 2026‑10 |
 | **[motion-web](https://github.com/feitangyuan/motion-web)** | onetake 作者的另一套技能：用原生 three.js、Canvas、WebGL 做动效优先的创意网站。<br><sub>适合：动效网站 · 也在：[3D 渲染](../styles/3d.md)</sub> | HTML / JS<br><sub>见仓库</sub> | 911 | 2026‑11 |
 | **[Content Studio（design-agent）](https://github.com/langchain-ai/design-agent)** | LangChain 开源的设计 agent：在聊天里提需求，产出符合品牌规范的静图、幻灯片、图表和动效短片；视频用 HyperFrames 搭，由代码渲染、检查和交付。<br><sub>适合：品牌物料 · 发布片 · 也在：[数据可视化动画](../styles/data.md)</sub><br><sub>⚠️ 基于 Deep Agents，完整部署要接 Slack，本地可以不带 key 试用。图片生成是可选功能，需要自己的 OpenAI 或 Google key。</sub> | JavaScript / Python（HyperFrames）<br><sub>Apache-2.0</sub> | 841 | 2026‑12 |
+| **[motlab](https://github.com/staryone/motlab)** | 给一包素材和一个方向，AI 编程助手把每个镜头写成画布页面，在播放器里逐帧看、提意见，再导出视频。<br><sub>适合：产品视频 · 短片 · 也在：[短视频 · 字幕 · 快剪](../styles/short.md)</sub><br><sub>⚠️ 做三维素材时可以选用 Blender，默认不需要。</sub> | JavaScript（Canvas）<br><sub>Apache-2.0</sub> | 822 | 2026‑12 |
 | **[MotionClone](https://github.com/blixvip/MotionClone)** | 把参考视频重建成可编辑的 HyperFrames 项目，并和原片逐帧比对。<br><sub>适合：复刻动效</sub> | Python<br><sub>见仓库</sub> | 757 | 2026‑12 |
 | **[ff-tracking](https://github.com/mrsarac/ff-tracking)** | 虚拟镜头拍摄 AI 助手的屏幕、追踪每个字形的短片，用 fframes 两遍渲染加 SkSL 着色器，音效也是代码合成。<br><sub>适合：动效短片 · 也在：[故障 · 后期特效](../styles/glitch.md)</sub> | Rust<br><sub>MIT</sub> | 682 | 2026‑10 |
 | **[Opus Video Skills](https://github.com/tuzhechen2005/opus-video-skills)** | 给 Claude Opus 用的做视频技能，每一帧画面和每一个音符都用代码生成。<br><sub>适合：短片 · MV · 也在：[音乐可视化](../styles/audio.md)</sub> | JavaScript<br><sub>见仓库</sub> | 652 | 2026‑11 |

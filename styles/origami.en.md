@@ -6,7 +6,7 @@
 
 > A sheet of paper folding along its creases, plus paper models and papercraft-style 3D
 
-9 active projects · [Filter this style on the web version](https://syydaniel.github.io/awesome-code-animation/?lang=en&style=origami#table-sec) · Close to: [3D](3d.en.md)
+10 active projects · [Filter this style on the web version](https://syydaniel.github.io/awesome-code-animation/?lang=en&style=origami#table-sec) · Close to: [3D](3d.en.md)
 
 ## Core: start with these
 
@@ -26,11 +26,12 @@
 | **[Oriedita](https://github.com/oriedita/oriedita)** | Origami crease pattern editor and folding simulator (a fork of Orihime).<br><sub>Good for: Origami design</sub><br><sub>⚠️ Mostly GUI-based.</sub> | Java<br><sub>See repo</sub> | 139 | 2026‑12 |
 | **[kami](https://github.com/maxwase/kami)** | Origami simulator driven by physical hinges.<br><sub>Good for: Origami simulation</sub> | Rust<br><sub>MIT</sub> | 135 | 2026‑11 |
 
-## Skills and films where AI writes the code · 1
+## Skills and films where AI writes the code · 2
 
 | Project | What it does | Written in, license | Stars | Updated |
 | --- | --- | --- | ---: | --- |
 | **[Papercraft](https://github.com/xikhar/papercraft)** | Has your coding agent build pop-up-book scenes: paper pieces hinge up off the page, with cut edges, soft shadows and a macro lens. Exports landscape or vertical video.<br><sub>Good for: Shorts · Interactive scenes · Also in: [3D](../styles/3d.en.md)</sub><br><sub>⚠️ Can take assets from image or video generators, but that is optional; it works with code alone.</sub> | JavaScript (three.js)<br><sub>MIT</sub> | 5.1k | 2026‑12 |
+| **[Paper Vinyl](https://github.com/Rain-dust/paper-vinyl)** | When the needle drops, hills, houses and props fold up from a spinning record on the beat. Exports frame by frame.<br><sub>Good for: Music shorts · Also in: [3D](../styles/3d.en.md)</sub><br><sub>⚠️ The repo tagline mentions Blender, but the current version uses three.js only.</sub> | Python (three.js)<br><sub>MIT</sub> | 165 | 2026‑12 |
 
 <sub>"See repo" means GitHub couldn't detect the license, so check the repository before commercial use.</sub>
 

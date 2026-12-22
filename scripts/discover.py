@@ -94,7 +94,6 @@ QUERIES = [
     ("topic:map-animation", "map", "niche"),
     ("topic:demoscene -topic:emulator -topic:music-player", "demoscene", "niche"),
     ("topic:watercolor", "ink", "niche"),
-    ("chinese painting procedural", "ink", "niche"),
     ("水墨 动画", "ink", "niche"),
     ("stroke order animation", "hanzi", "niche"),
     ("topic:handwriting topic:animation", "hanzi", "niche"),
@@ -154,7 +153,7 @@ def main():
             items = []
         for it in items:
             key = it["full_name"].lower()
-            if key in known:
+            if key in known or key.split("/")[0] == REPO.split("/")[0].lower():  # 自己的仓库不用推荐
                 continue
             entry = found.setdefault(key, {"repo": it["full_name"], "stars": it["stargazers_count"],
                                            "pushed": it["pushed_at"][:10], "desc": (it.get("description") or "").strip(),
@@ -194,7 +193,7 @@ def main():
         warn += " ⚠️ 星数过百但没有 fork，先核对一下" if e["fake"] else ""
         desc = e["desc"].replace("|", "\\|")[:140]
         # 画风后面带上是哪条搜索词找到的，哪条词总搜出不对口的，一眼能看出来
-        style = "、".join(sorted(e["styles"])) + f"<br>`{e['queries'][0]}`" + (f" 等 {len(e['queries'])} 条" if len(e["queries"]) > 1 else "")
+        style = "、".join(sorted(e["styles"])) + f"<br>`{re.sub(r' -[^ ]+', '', e['queries'][0])}`" + (f" 等 {len(e['queries'])} 条" if len(e["queries"]) > 1 else "")
         lines.append(f"| ☐ | [{e['repo']}](https://github.com/{e['repo']}) | {e['stars']} | {e['pushed']} | {style} | {desc}{warn} |")
     body = "\n".join(lines)
 
