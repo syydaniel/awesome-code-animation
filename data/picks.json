@@ -6,6 +6,10 @@
       "ManimCommunity/manim",
       "motion-canvas/motion-canvas",
       "cth9191/animate"
+    ],
+    "more": [
+      "math",
+      "hand"
     ]
   },
   {
@@ -15,6 +19,10 @@
       "remotion-dev/remotion",
       "heygen-com/hyperframes",
       "mrdoob/three.js"
+    ],
+    "more": [
+      "short",
+      "type"
     ]
   },
   {
@@ -24,15 +32,22 @@
       "lemomo-ai/lemo-opuscar",
       "remotion-dev/skills",
       "XiaoyeCodes/code-animation-prompts"
+    ],
+    "more": [
+      "ai"
     ]
   },
   {
     "goal": "中国风：水墨、汉字、诗词",
     "goal_en": "Chinese style: ink wash, characters, poetry",
     "projects": [
-      "LingDong-/shan-shui-inf",
+      "alchaincyf/huashu-art-motion",
       "chanind/hanzi-writer",
       "bangbuilds/code-poem-film"
+    ],
+    "more": [
+      "ink",
+      "hanzi"
     ]
   },
   {
@@ -42,6 +57,10 @@
       "hydra-synth/hydra",
       "tixl3d/tixl",
       "cables-gl/cables"
+    ],
+    "more": [
+      "live",
+      "shader"
     ]
   },
   {
@@ -51,6 +70,10 @@
       "jberg/butterchurn",
       "projectM-visualizer/projectm",
       "astrofox-io/astrofox"
+    ],
+    "more": [
+      "audio",
+      "scope"
     ]
   },
   {
@@ -60,6 +83,10 @@
       "slidevjs/slidev",
       "charmbracelet/vhs",
       "acaudwell/Gource"
+    ],
+    "more": [
+      "code",
+      "data"
     ]
   },
   {
@@ -67,8 +94,11 @@
     "goal_en": "Explore niche styles",
     "projects": [
       "jameshball/osci-render",
-      "Chakazul/Lenia",
+      "chrxh/alien",
       "mxgmn/WaveFunctionCollapse"
+    ],
+    "more": [
+      "niche"
     ]
   }
 ]

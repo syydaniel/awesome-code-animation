@@ -7,10 +7,16 @@ Thanks for suggesting a project! This list exists to help people find the right 
 ## What gets listed
 
 1. **Frames are drawn or rendered by code.** Projects that make their pictures with video or image generation models aren't listed, and neither are ones that render through Blender or other 3D apps. Skills and films where AI coding agents like Claude or Opus write the code are welcome. They're filed by style as usual, with an extra `"agent": true`.
-2. **Main styles:** 1,000+ GitHub stars, or 200+ stars with a push in the last year.
-3. **Niche styles:** 20+ stars with a push in the last year. Small and interesting projects are welcome.
-4. **Projects marked `"agent": true`:** 50+ stars with a push in the last year.
-5. **The repository isn't archived.**
+2. **It was updated within the last year and the repository isn't archived.** However many stars a project has, we no longer add ones that have stopped.
+3. **It has enough stars:** 200+ for main styles, 50+ for projects marked `"agent": true`, and 20+ for niche styles. Small and interesting projects are welcome.
+
+## Three tiers: core, active, archive
+
+- **Core:** named in [`data/featured.json`](data/featured.json) and updated within the last year. These come first.
+- **Active:** everything else updated within the last year, listed after the core.
+- **Archive:** no update in over a year, or archived by its author. These only appear in [`lists/archive.en.md`](lists/archive.en.md) and the relationship graph.
+
+Nobody moves projects to the archive by hand. The weekly refresh works it out, and a project that starts moving again comes back by itself, so please don't delete older projects from `data/projects.json`.
 
 The exact checks are in [`scripts/rules.py`](scripts/rules.py) and run every week when the data refreshes.
 
@@ -63,15 +69,15 @@ Every Monday an automatic "weekly candidates" issue lists projects that were fou
    python scripts/build.py
    ```
 
-4. Commit your changes under `data/`, plus `README.md`, `README.en.md` and `docs/index.html`.
+4. Commit your changes under `data/`, plus the regenerated `README.md`, `README.en.md`, `styles/`, `lists/` and `docs/index.html`.
 
-Please don't edit `README.md`, `README.en.md` or `docs/index.html` by hand. They're generated, and the next build overwrites them.
+Please don't edit the READMEs, `styles/`, `lists/` or `docs/index.html` by hand. They're generated, and the next build overwrites them. The README is only the way in: each style's table is in `styles/<style>.en.md`, and the topic lists (all projects, AI writes the code, three.js, relationships) are in `lists/`.
 
 Projects we looked at and decided against go in [`data/excluded.json`](data/excluded.json) with a reason, so automatic discovery stops suggesting them.
 
 ## Picks for each style
 
-The 3D style gateway at the top of the web page has a gallery for every style that shows its best projects, and the "Picks" line at the start of each style in the README uses the same list. It lives in [`data/featured.json`](data/featured.json): list 3 to 5 projects per style, best first. Each one must already be listed and carry that style's tag, or the build skips it with a warning. Styles without a list get their most-starred active projects.
+The 3D style gateway at the top of the web page has a gallery for every style that shows its core projects, and the names under each picture in the README and the "Core" table on each style page use the same list. It lives in [`data/featured.json`](data/featured.json): list 3 to 6 projects per style, best first. Each one must already be listed and carry that style's tag, or the build skips it with a warning. Projects that move to the archive drop out by themselves, and if fewer than 3 are left, the most-starred active ones fill in.
 
 The gateway's code is in [`site/gateway.js`](site/gateway.js) and is inlined into the page at build time.
 

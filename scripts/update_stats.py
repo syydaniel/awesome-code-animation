@@ -14,7 +14,7 @@ import urllib.request
 from pathlib import Path
 
 sys.path.insert(0, str(Path(__file__).resolve().parent))
-from rules import qualifies  # noqa: E402
+from rules import is_archive, min_stars  # noqa: E402
 
 ROOT = Path(__file__).resolve().parent.parent
 PROJECTS = ROOT / "data" / "projects.json"
@@ -35,8 +35,10 @@ def fetch(repo):
 def main():
     projects = json.loads(PROJECTS.read_text(encoding="utf-8"))
     today = datetime.date.today()
-    problems = []
+    last = datetime.date.fromisoformat(json.loads(META.read_text(encoding="utf-8"))["updated"])  # 上次刷新的日期
+    problems, moved = [], []
     for p in projects:
+        before = is_archive(p, last)
         # 新加进来、还没写收录日期的项目，记成这次刷新的日期（网页「最新更新」窗口按它排）
         p.setdefault("added", today.isoformat())
         try:
@@ -52,15 +54,19 @@ def main():
         p["archived"] = info["archived"]
         p["license"] = (info.get("license") or {}).get("spdx_id")
         p["gh_desc"] = (info.get("description") or "").strip()
-        ok, why = qualifies(p["stars"], p["pushed_at"], p["archived"], p["tags"], p.get("agent", False), today)
-        if not ok:
-            problems.append(f"{p['repo']} 不再满足收录标准（{why}）")
+        after = is_archive(p, today)
+        if after != before:
+            moved.append(f"{p['repo']} {'超过一年没更新，移进归档' if after else '恢复更新，从归档回来'}")
+        if not after and p["stars"] < min_stars(p["tags"], p.get("agent", False)):
+            problems.append(f"{p['repo']} 不再满足收录标准（{p['stars']} 星，低于门槛）")
         time.sleep(0.1 if TOKEN else 1.0)
 
     projects.sort(key=lambda p: -p["stars"])
     PROJECTS.write_text(json.dumps(projects, ensure_ascii=False, indent=2) + "\n", encoding="utf-8")
     META.write_text(json.dumps({"updated": today.isoformat()}, ensure_ascii=False, indent=2) + "\n", encoding="utf-8")
     print(f"已刷新 {len(projects)} 个项目。")
+    for line in moved:
+        print("分层变化：" + line)
     for line in problems:
         print("注意：" + line)
 

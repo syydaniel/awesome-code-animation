@@ -1,5 +1,5 @@
 #!/usr/bin/env python3
-"""根据 data/ 里的数据生成 README.md、README.en.md 和 docs/index.html。
+"""根据 data/ 里的数据生成 README、styles/、lists/（中英两版）和 docs/index.html。
 
 用法：
     python scripts/build.py            # 生成文件
@@ -7,11 +7,15 @@
     python scripts/build.py --artifact # 把网页正文输出到标准输出
 """
 import datetime
+import html
 import json
 import re
 import sys
 from pathlib import Path
 from urllib.parse import quote
+
+sys.path.insert(0, str(Path(__file__).resolve().parent))
+from rules import is_archive  # noqa: E402
 
 ROOT = Path(__file__).resolve().parent.parent
 DATA = ROOT / "data"
@@ -45,6 +49,10 @@ MAIN = [s for s in styles if s.get("zone") != "niche"]
 NICHE = [s for s in styles if s.get("zone") == "niche"]
 BYREPO = {p["repo"]: p for p in projects}
 RTYPES = {t["key"]: t for t in rel_data["types"]}
+# 分层（规则在 rules.py）：LIVE 近一年有更新，ARCHIVE 超过一年没更新。以上次刷新数据的日期为准，这样同一份数据每次生成结果都一样。
+LIVE = [p for p in projects if not is_archive(p, SNAP)]
+ARCHIVE = [p for p in projects if is_archive(p, SNAP)]
+OLD = {p["repo"] for p in ARCHIVE}
 
 for p in projects:
     for t in p["tags"]:
@@ -62,8 +70,11 @@ if dropped and "--quiet" not in sys.argv:
         print(f"跳过关系 {r['from']} → {r['to']}：项目不在列表里或类型未定义", file=sys.stderr)
 
 
+CORE_MAX = 6
+
+
 def resolve_featured():
-    """每种画风的精品：先用 data/featured.json 的名单，不在收录里或没有这个画风标签的跳过；没写或不足 3 个的，用星数最高的活跃项目补齐。"""
+    """每种画风的核心：先用 data/featured.json 的名单，进了归档、不在收录里或没有这个画风标签的跳过；不足 3 个的，用星数最高的在更新项目补齐。"""
     out, bad = {}, []
     for st in styles:
         key = st["key"]
@@ -72,14 +83,12 @@ def resolve_featured():
             p = BYREPO.get(repo)
             if not p or key not in p["tags"]:
                 bad.append(f"{key}: {repo}")
-                continue
-            if repo not in picked:
+            elif repo not in picked and repo not in OLD:
                 picked.append(repo)
         if len(picked) < 3:
-            pool = sorted((p for p in projects if key in p["tags"] and not p.get("archived") and p["repo"] not in picked),
-                          key=lambda p: (status(p)[2] != "active", -p["stars"]))
-            picked += [p["repo"] for p in pool[:4 - len(picked)]]
-        out[key] = picked[:5]
+            pool = by_stars([p for p in LIVE if key in p["tags"] and p["repo"] not in picked])
+            picked += [p["repo"] for p in pool[:3 - len(picked)]]
+        out[key] = picked[:CORE_MAX]
     return out, bad
 
 
@@ -96,15 +105,13 @@ def fmt_stars(n):
     return str(n)
 
 
-def status(p):
-    if p.get("archived"):
-        return "⚪", "已归档", "archived"
-    days = (SNAP - datetime.date.fromisoformat(p["pushed_at"])).days
-    if days <= 183:
-        return "🟢", "活跃", "active"
-    if days <= 730:
-        return "🟡", "放缓", "slowing"
-    return "⚪", "停更", "dormant"
+def month(p):
+    """最近更新的年月。中间用不换行的连字符，窄表格里不会折成两行。"""
+    return p["pushed_at"][:7].replace("-", "\u2011")
+
+
+def by_stars(items):
+    return sorted(items, key=lambda p: -p["stars"])
 
 
 def resolve_latest():
@@ -115,7 +122,7 @@ def resolve_latest():
     for p in projects:
         p.setdefault("added", UPDATED)
     first_day = min(p["added"] for p in projects)
-    pool = sorted((p for p in projects if p["added"] > first_day), key=lambda p: (p["added"], p["stars"]), reverse=True)
+    pool = sorted((p for p in LIVE if p["added"] > first_day), key=lambda p: (p["added"], p["stars"]), reverse=True)
     new, batches = [], []
     for day in sorted({p["added"] for p in pool}, reverse=True):
         if len(new) >= 24:
@@ -123,17 +130,17 @@ def resolve_latest():
         batch = [p for p in pool if p["added"] == day]
         batches.append({"date": day, "n": len(batch)})
         new += batch
-    recent = sorted((p for p in projects if not p.get("archived")), key=lambda p: (p["pushed_at"], p["stars"]), reverse=True)[:30]
+    recent = sorted(LIVE, key=lambda p: (p["pushed_at"], p["stars"]), reverse=True)[:30]
     return {"date": UPDATED, "batches": batches, "new": [p["repo"] for p in new[:40]], "recent": [p["repo"] for p in recent]}
 
 
 def resolve_channels():
-    """特别通道（data/channels.json）：去掉没收录的项目，空的分组和通道不显示。"""
+    """特别通道（data/channels.json）：去掉没收录的和进了归档的项目，空的分组和通道不显示。"""
     out, bad = [], []
     for ch in channels_raw:
         groups = []
         for g in ch["groups"]:
-            items = [it for it in g["items"] if it["repo"] in BYREPO]
+            items = [it for it in g["items"] if it["repo"] in BYREPO and it["repo"] not in OLD]
             bad += [f"{ch['key']}: {it['repo']}" for it in g["items"] if it["repo"] not in BYREPO]
             if items:
                 groups.append({**g, "items": items})
@@ -143,6 +150,10 @@ def resolve_channels():
 
 
 FEATURED, featured_bad = resolve_featured()
+CORE = {r for v in FEATURED.values() for r in v} | {r for pk in picks for r in pk["projects"] if r in BYREPO and r not in OLD}
+stale_picks = [r for pk in picks for r in pk["projects"] if r in OLD]
+if stale_picks and "--quiet" not in sys.argv:
+    print("data/picks.json 里这些项目已进归档，不再显示，请换成还在更新的：" + "、".join(stale_picks), file=sys.stderr)
 LATEST = resolve_latest()
 CHANNELS, channels_bad = resolve_channels()
 if channels_bad and "--quiet" not in sys.argv:
@@ -164,34 +175,14 @@ def badge(label, value, color):
     return f"![{label}](https://img.shields.io/badge/{quote(label)}-{quote(str(value).replace('-', '--'))}-{color})"
 
 
-def by_stars(items):
-    return sorted(items, key=lambda p: -p["stars"])
-
-
 def in_style(key):
-    return by_stars([p for p in projects if key in p["tags"]])
+    """这种画风里还在更新的项目，按星数排。归档的不算在内。"""
+    return by_stars([p for p in LIVE if key in p["tags"]])
 
 
 def style_title(s):
     words = [w for w in s["en"].replace(",", " ").replace("&", " ").lower().split() if len(w) > 1]
     return s["name"] if any(w in s["name"].lower() for w in words) else f"{s['name']} · {s['en']}"
-
-
-# ---------------------------------------------------------------- README (中文)
-
-def style_table(key):
-    rows = ["| 项目 | 星数 | 状态 | 写法 | 说明 |", "| --- | ---: | :---: | --- | --- |"]
-    for p in in_style(key):
-        emoji, label, _ = status(p)
-        others = [SMAP[t]["name"] for t in p["tags"] if t != key]
-        extra = f"适合：{p['use']}"
-        if others:
-            extra += " · 也在：" + "、".join(others)
-        desc = cell(p["desc"]) + f"<br><sub>{cell(extra)}</sub>"
-        if p.get("note"):
-            desc += f"<br><sub>⚠️ {cell(p['note'])}</sub>"
-        rows.append(f"| {link(p)} | {fmt_stars(p['stars'])} | {emoji} {label} | {cell(p['lang'])} | {desc} |")
-    return "\n".join(rows)
 
 
 def swatch(key, en=False):
@@ -201,460 +192,393 @@ def swatch(key, en=False):
     return f"assets/styles/{key}.png"
 
 
-def index_grid(group, en=False, cols=3):
-    cells = []
-    for s in group:
-        n = len(in_style(s["key"]))
-        title = s["en"] if en else s["name"]
-        sub = f"{n} projects" if en else f"{s['en']} · {n} 个项目"
-        cells.append(
-            f'<td align="center" width="33%"><a href="#{s["key"]}">'
-            f'<img src="{swatch(s["key"], en)}" alt="{title}" width="260"></a><br>'
-            f'<b><a href="#{s["key"]}">{title}</a></b><br><sub>{sub}</sub></td>'
-        )
-    rows = ["<table>"]
-    for i in range(0, len(cells), cols):
-        rows.append("<tr>" + "".join(cells[i:i + cols]) + "</tr>")
-    rows.append("</table>")
-    return "\n".join(rows)
+# ---------------------------------------------------------------- README 和分页（中英共用一套结构）
+#
+# README 只当入口：按目的挑、按画风挑、几张专题清单。项目表放在分页里，一页只讲一件事：
+#   styles/<画风>.md      每种画风一页：核心 → 其他在更新的 → 让 AI 写代码的 → 能互相替换的
+#   lists/*.md            专题清单：在更新的全部项目、AI 写代码出片、three.js 出片通道、项目关系、归档
+# 超过一年没更新的项目只出现在 lists/archive.md 和关系图谱里（谁从谁演化而来，离不开老项目）。
+# 英文版是同名的 .en.md。这两个目录整个由本脚本生成，不要手改。
+
+PAGE_DIRS = ("styles", "lists")
 
 
-def picks_table(en=False):
-    rows = ["| Goal | Start with |" if en else "| 想做什么 | 先看这几个 |", "| --- | --- |"]
-    for pk in picks:
-        links = [link(BYREPO[r], en) for r in pk["projects"] if r in BYREPO]
-        rows.append(f"| {pk.get('goal_en', pk['goal']) if en else pk['goal']} | {' · '.join(links)} |")
-    return "\n".join(rows)
+class Lang:
+    """一种语言的取词：T(中文, 英文)，以及按语言取项目字段。"""
+
+    def __init__(self, en):
+        self.en = en
+        self.ext = ".en.md" if en else ".md"
+        self.readme = "README.en.md" if en else "README.md"
+        self.colon = ": " if en else "："
+        self.sep = ", " if en else "、"
+
+    def T(self, zh, en):
+        return en if self.en else zh
+
+    def style(self, key):
+        return SMAP[key]["en" if self.en else "name"]
+
+    def field(self, p, key):
+        return (p.get(f"{key}_en") or p.get(key) or "") if self.en else (p.get(key) or "")
+
+    def desc(self, p):
+        return (p.get("desc_en") or p.get("gh_desc") or p["desc"]) if self.en else p["desc"]
 
 
-def relations_section():
-    parts = [
-        f"[![关系图谱](assets/graph.png)]({page_url('graph-sec')})",
-        "",
-        f"<sub>点图打开[可交互的关系图谱]({page_url('graph-sec')})：箭头从源头指向从它演化出来的项目，点线是同类、常搭配和同一作者；可以拖动、缩放、切换「演化树」卡片视图，点项目看完整演化链。</sub>",
-        "",
-        f"共 {len(relations)} 条关系。想换工具时先看「同类可替换」，想扩展功能时看「插件 / 扩展」和「基于」。",
-        "",
-    ]
-    for t in rel_data["types"]:
-        rows = [r for r in relations if r["type"] == t["key"]]
+ZH, EN_ = Lang(False), Lang(True)
+
+
+def license_of(p, g):
+    shown = g.field(p, "license_display") or p.get("license")
+    return shown if shown and shown != "NOASSERTION" else g.T("见仓库", "See repo")
+
+
+def project_rows(items, g, here=None, up="../"):
+    """项目表。here 是当前画风，说明里只列它之外的画风。"""
+    rows = [g.T("| 项目 | 能做什么 | 写法和许可证 | 星数 | 更新 |", "| Project | What it does | Written in, license | Stars | Updated |"),
+            "| --- | --- | --- | ---: | --- |"]
+    for p in items:
+        sub = g.T("适合：", "Good for: ") + cell(g.field(p, "use"))
+        others = [f"[{g.style(t)}]({up}styles/{t}{g.ext})" for t in p["tags"] if t != here]
+        if others:
+            sub += (g.T(" · 也在：", " · Also in: ") if here else g.T(" · 画风：", " · Styles: ")) + g.sep.join(others)
+        desc = f"{cell(g.desc(p))}<br><sub>{sub}</sub>"
+        if p.get("note"):
+            desc += f"<br><sub>⚠️ {cell(g.field(p, 'note'))}</sub>"
+        rows.append(f"| **{link(p, g.en)}** | {desc} | {cell(g.field(p, 'lang'))}<br><sub>{cell(license_of(p, g))}</sub> | {fmt_stars(p['stars'])} | {month(p)} |")
+    return rows
+
+
+def license_tip(g):
+    return g.T("<sub>许可证写「见仓库」的，是 GitHub 没能自动识别，商用前请到仓库里核对原文。</sub>",
+               "<sub>\"See repo\" means GitHub couldn't detect the license, so check the repository before commercial use.</sub>")
+
+
+def crumbs(g, name):
+    """分页顶部的导航：回图鉴、切语言。"""
+    other = f"{name}{'.md' if g.en else '.en.md'}"
+    return [f"[← {g.T('回到图鉴首页', 'Back to the list')}](../{g.readme}#index) · [{g.T('English', 'Chinese version')}]({other})", ""]
+
+
+def neighbours(key):
+    """相近的画风：和这种画风共用项目最多的三种。"""
+    n = {}
+    for p in in_style(key):
+        for t in p["tags"]:
+            if t != key:
+                n[t] = n.get(t, 0) + 1
+    order = [s["key"] for s in styles]
+    return sorted(n, key=lambda t: (-n[t], order.index(t)))[:3]
+
+
+def swaps_md(key, g):
+    """这种画风里能互相替换、常一起用的项目，从 relations.json 里取。"""
+    mine = {p["repo"] for p in in_style(key)}
+    out = []
+    for kind, title in (("alt", g.T("想换工具：这些可以互相替换", "Swapping tools: these can stand in for each other")),
+                        ("pair", g.T("常放在一起用", "Often used together"))):
+        rows = [r for r in relations if r["type"] == kind and r["from"] in mine and r["to"] in mine]  # mine 里只有在更新的
         if not rows:
             continue
-        parts += [f"### {t['name']}", "", f"<sub>{t['desc']}</sub>", "",
-                  "| 项目 | 关系 | 项目 | 说明 |", "| --- | :---: | --- | --- |"]
+        out += [f"## {title}", ""]
         for r in rows:
-            parts.append(f"| {link(BYREPO[r['from']])} | {t['name']} | {link(BYREPO[r['to']])} | {cell(r.get('note', ''))} |")
-        parts.append("")
-    return "\n".join(parts)
+            note = g.field(r, "note")
+            out.append(f"- {link(BYREPO[r['from']], g.en)} {'↔' if kind == 'alt' else '+'} {link(BYREPO[r['to']], g.en)}" + (f"{g.colon}{note}" if note else ""))
+        out.append("")
+    return out
 
 
-def all_table():
-    rows = ["| 项目 | 星数 | 画风 | 状态 |", "| --- | ---: | --- | :---: |"]
-    for p in by_stars(projects):
-        tags = "、".join(f"[{SMAP[t]['name']}](#{t})" for t in p["tags"])
-        rows.append(f"| {link(p)} | {fmt_stars(p['stars'])} | {tags} | {status(p)[0]} |")
+def style_page(s, g):
+    key, items = s["key"], in_style(s["key"])
+    group = NICHE if s.get("zone") == "niche" else MAIN
+    i = group.index(s)
+    prev, nxt = group[i - 1], group[(i + 1) % len(group)]
+    core = [BYREPO[r] for r in FEATURED[key]]
+    rest = [p for p in items if p["repo"] not in FEATURED[key]]
+    tools = [p for p in rest if not p.get("agent")]
+    agents = [p for p in rest if p.get("agent")]
+    old = [p for p in ARCHIVE if key in p["tags"]]
+    near = neighbours(key)
+    out = crumbs(g, key) + [
+        f"# {s['en'] if g.en else style_title(s)}", "",
+        f'<img src="../{swatch(key, g.en)}" alt="{g.style(key)}" width="420">', "",
+        f"> {g.field(s, 'look')}", "",
+        g.T(f"{len(items)} 个在更新的项目", f"{len(items)} active projects")
+        + f" · [{g.T('在网页版里筛选这种画风', 'Filter this style on the web version')}]({PAGES_URL}?lang={'en' if g.en else 'zh'}&style={key}#table-sec)"
+        + (g.T(" · 相近的画风：", " · Close to: ") + g.sep.join(f"[{g.style(t)}]({t}{g.ext})" for t in near) if near else ""), "",
+        f"## {g.T('核心：先用这几个', 'Core: start with these')}", "", *project_rows(core, g, key), "",
+    ]
+    if tools:
+        out += [f"## {g.T('其他在更新的工具', 'Other active tools')} · {len(tools)}", "", *project_rows(tools, g, key), ""]
+    if agents:
+        out += [f"## {g.T('让 AI 写代码的技能和作品', 'Skills and films where AI writes the code')} · {len(agents)}", "", *project_rows(agents, g, key), ""]
+    out += [license_tip(g), ""] + swaps_md(key, g)
+    if old:
+        out += [f"## {g.T('归档', 'Archive')}", "",
+                g.T(f"另有 {len(old)} 个超过一年没更新的，放在[归档](../lists/archive.md)里：", f"{len(old)} more with no update in over a year, kept in the [archive](../lists/archive.en.md): ")
+                + g.sep.join(link(p, g.en) for p in by_stars(old)) + g.T("。", "."), ""]
+    out += ["---", "",
+            f"← [{g.style(prev['key'])}]({prev['key']}{g.ext}) · [{g.T('画风索引', 'Style index')}](../{g.readme}#index) · [{g.style(nxt['key'])}]({nxt['key']}{g.ext}) →", ""]
+    return "\n".join(out)
+
+
+def stand_ins(p):
+    """归档项目的替代：关系数据里标了「同类」的、还在更新的项目，加上从它分出来或建在它上面的。"""
+    out = []
+    for r in relations:
+        if r["type"] == "alt" and p["repo"] in (r["from"], r["to"]):
+            out.append(r["to"] if r["from"] == p["repo"] else r["from"])
+        elif r["type"] == "fork" and r["to"] == p["repo"]:
+            out.append(r["from"])
+    return [BYREPO[x] for x in dict.fromkeys(out) if x not in OLD][:3]
+
+
+def archive_page(g):
+    out = crumbs(g, "archive") + [
+        f"# {g.T('归档', 'Archive')} · {len(ARCHIVE)}", "",
+        g.T(f"这些项目超过一年没有新提交。归档只说明没人在维护，不代表不能用：有的早就写完了，有的是绕不开的经典。新开工建议先看[各画风的核心](../{g.readme}#index)，这里的留着查和学。",
+            f"No commits here in over a year. That says nobody is maintaining them, not that they stopped working: some were simply finished, some are classics. For new work start with [each style's core](../{g.readme}#index), and keep this page for reference and study."), "",
+        g.T("每周刷新时自动判断，哪个恢复更新了就会自动回到画风页。每个项目只列在它最主要的画风下面。",
+            "This is worked out at every weekly refresh, and a project that starts moving again goes back to its style page by itself. Each project appears once, under its main style."), ""]
+    for s in styles:
+        items = by_stars([p for p in ARCHIVE if p["tags"][0] == s["key"]])
+        if not items:
+            continue
+        out += [f"## {g.style(s['key'])}", "",
+                g.T("| 项目 | 能做什么 | 星数 | 最后更新 | 还在更新的同类 |", "| Project | What it does | Stars | Last update | Active alternatives |"), "| --- | --- | ---: | --- | --- |"]
+        for p in items:
+            alt = g.sep.join(link(x, g.en) for x in stand_ins(p)) or f"[{g.T('看核心', 'See core')}](../styles/{s['key']}{g.ext})"
+            out.append(f"| {link(p, g.en)} | {cell(g.desc(p))} | {fmt_stars(p['stars'])} | {month(p)} | {alt} |")
+        out.append("")
+    return "\n".join(out)
+
+
+def all_page(g):
+    out = crumbs(g, "all") + [
+        f"# {g.T('在更新的全部项目', 'All active projects')} · {len(LIVE)}", "",
+        g.T("近一年有更新的都在这里，按星数排序，**加粗**的是核心。想筛选、搜索，用", "Everything updated in the last year, sorted by stars. **Bold** marks core projects. To filter or search, use the ")
+        + f"[{g.T('网页版的项目总表', 'table on the web version')}]({page_url('table-sec', g.en)})" + g.T("更方便。超过一年没更新的在[归档](archive.md)。", ". Anything older is in the [archive](archive.en.md)."), "",
+        g.T("| 项目 | 星数 | 更新 | 画风 | 写法 | 许可证 |", "| Project | Stars | Updated | Styles | Written in | License |"),
+        "| --- | ---: | --- | --- | --- | --- |"]
+    for p in by_stars(LIVE):
+        tags = g.sep.join(f"[{g.style(t)}](../styles/{t}{g.ext})" for t in p["tags"])
+        name = f"**{link(p, g.en)}**" if p["repo"] in CORE else link(p, g.en)
+        out.append(f"| {name} | {fmt_stars(p['stars'])} | {month(p)} | {tags} | {cell(g.field(p, 'lang'))} | {cell(license_of(p, g))} |")
+    return "\n".join(out + ["", license_tip(g), ""])
+
+
+def ai_page(g):
+    items = by_stars([p for p in LIVE if p.get("agent")])
+    core = [p for p in items if p["repo"] in CORE]
+    rest = [p for p in items if p["repo"] not in CORE]
+    return "\n".join(crumbs(g, "ai") + [
+        f"# {g.T('让 AI 写代码出片', 'Films where AI writes the code')} · {len(items)}", "",
+        g.T("这里的项目都是让 Claude、Opus 等 AI 编程助手写代码来出画面的：有装上就能用的技能，也有公开了源码的作品。画面仍然由代码渲染，不用视频或图像生成模型。",
+            "Everything here has an AI coding agent such as Claude or Opus write the code that draws the picture. Some are skills you install, some are finished films with source. Frames are still rendered by code, without video or image generation models."), "",
+        f"## {g.T('核心：先用这几个', 'Core: start with these')}", "", *project_rows(core, g), "",
+        f"## {g.T('其他在更新的', 'Other active projects')} · {len(rest)}", "", *project_rows(rest, g), "", license_tip(g), ""])
+
+
+def channels_page(g):
+    out = crumbs(g, "threejs")
+    for ch in CHANNELS:
+        n = sum(len(gr["items"]) for gr in ch["groups"])
+        out += [f"# ◆ {ch['en'] if g.en else ch['name']} · {n}", "", ch["look_en"] if g.en else ch["look"], "",
+                g.T(f"网页版的 3D 转盘里有一扇对应的门，[点进去]({page_url(ch['key'])})是一条排着 {n} 张卡片的通道。",
+                    f"On the web version this is a gate in the 3D carousel that opens into a tunnel of [{n} cards]({page_url(ch['key'], True)})."), ""]
+        for gr in ch["groups"]:
+            out += [f"## {gr['en'] if g.en else gr['name']}", "", gr["desc_en"] if g.en else gr["desc"], ""]
+            for it in gr["items"]:
+                p = BYREPO[it["repo"]]
+                out.append(f"- **{link(p, g.en)}** ★ {fmt_stars(p['stars'])}{g.colon}{it['why_en'] if g.en else it['why']}")
+            out.append("")
+    return "\n".join(out)
+
+
+def relations_page(g):
+    graph = "assets/graph.en.png" if g.en and (ROOT / "assets" / "graph.en.png").exists() else "assets/graph.png"
+    url = page_url("graph-sec", g.en)
+    out = crumbs(g, "relations") + [
+        f"# {g.T('关系图谱', 'Relationships')} · {len(relations)}", "",
+        g.T("谁从谁演化而来，谁能替换谁，谁给谁加功能。", "What grew out of what, what can replace what, and what extends what."), "",
+        f"[![{g.T('关系图谱', 'Relationship graph')}](../{graph})]({url})", "",
+        f"<sub>{g.T('标着「归档」的超过一年没更新，留在图里是因为后来的项目从它们长出来。点图打开可以拖动、缩放的图谱：箭头从源头指向从它演化出来的项目，点线是同类、常搭配和同一作者。', 'Projects marked archived have had no update in over a year; they stay because later ones grew out of them. Click for the interactive graph. Arrows point from a source to what grew out of it, and dotted lines mean similar, often paired, or same author.')}</sub>", "",
+        g.T("| 我想…… | 看这一节 |", "| I want to… | Go to |"), "| --- | --- |"]
+    wants = {"alt": g.T("换一个差不多的工具", "swap in a similar tool"), "plugin": g.T("给手上的工具加功能", "add features to a tool"),
+             "uses": g.T("知道某个工具底下用什么渲染", "see what a tool renders with"), "pair": g.T("找能搭在一起用的", "find tools that work together"),
+             "built_on": g.T("找建立在某个库上面的项目", "find projects built on a library")}
+    used = [t for t in rel_data["types"] if any(r["type"] == t["key"] for r in relations)]
+    name = lambda t: (t.get("name_en") if g.en else None) or t["name"]
+    out += [f"| {wants[t['key']]} | [{name(t)}](#{t['key']}) |" for t in used if t["key"] in wants] + [""]
+    for t in used:
+        rows = [r for r in relations if r["type"] == t["key"]]
+        out += [f'<a name="{t["key"]}"></a>', "", f"## {name(t)} · {len(rows)}", "", g.field(t, "desc"), "",
+                g.T("| 项目 | 和谁 | 说明 |", "| Project | With | Note |"), "| --- | --- | --- |"]
+        named = lambda repo: link(BYREPO[repo], g.en) + (g.T(" <sub>归档</sub>", " <sub>archived</sub>") if repo in OLD else "")
+        out += [f"| {named(r['from'])} | {named(r['to'])} | {cell(g.field(r, 'note'))} |" for r in rows]
+        out.append("")
+    return "\n".join(out)
+
+
+# ---- README
+
+def index_cells(group, g, cols=3, names=3):
+    """画风格子：样图、名字、最先看的几个核心项目。旧链接 README#math 会落到对应的格子上。"""
+    def one(key, href, img, name, n, repos):
+        first = " · ".join(f'<a href="https://github.com/{r}">{html.escape(g.field(BYREPO[r], "name"))}</a>' for r in repos[:names])
+        return (f'<td align="center" valign="top" width="{100 // cols}%"><a name="{key}"></a><a href="{href}"><img src="{img}" alt="{html.escape(name)}" width="{810 // cols}"></a><br>'
+                f'<b><a href="{href}">{html.escape(name)}</a></b> · {n}<br><sub>{first}</sub></td>')
+
+    cells = [one(s["key"], f"styles/{s['key']}{g.ext}", swatch(s["key"], g.en), g.style(s["key"]), len(in_style(s["key"])), FEATURED[s["key"]]) for s in group]
+    if group is MAIN:
+        for ch in CHANNELS:  # 特别通道也占一格
+            repos = [it["repo"] for gr in ch["groups"] for it in gr["items"]]
+            cells.append(one(ch["key"], f"lists/{ch['key']}{g.ext}", f"assets/styles/{ch['key']}.png", "◆ " + (ch["en"] if g.en else ch["name"]), len(repos), repos))
+    rows = ["<tr>" + "".join(cells[i:i + cols]) + "</tr>" for i in range(0, len(cells), cols)]
+    return "\n".join(["<table>", *rows, "</table>"])
+
+
+def picks_md(g):
+    rows = [g.T("| 目的 | 先看这几个 | 完整清单 |", "| Goal | Start with | Full list |"), "| --- | --- | --- |"]
+    for pk in picks:
+        repos = [r for r in pk["projects"] if r in BYREPO and r not in OLD]
+        named = {"ai": (g.T("AI 写代码出片", "AI writes the code"), f"lists/ai{g.ext}"), "niche": (g.T("小众画风", "Niche styles"), "#niche")}
+        more = " · ".join(f"[{g.style(t)}](styles/{t}{g.ext})" if t in SMAP else "[{}]({})".format(*named[t]) for t in pk.get("more", []))
+        rows.append(f"| **{g.field(pk, 'goal')}** | {' · '.join(link(BYREPO[r], g.en) for r in repos)} | {more} |")
     return "\n".join(rows)
 
 
-def style_section(s, en=False):
-    n = len(in_style(s["key"]))
-    if en:
-        head = [f'<a name="{s["key"]}"></a>', "", f"### {s['en']}", "", f"> {s['name']} · {n} projects", "", en_style_table(s["key"]), "",
-                "<sub>[↑ Back to the style index](#index)</sub>", ""]
-        return head
-    return [
-        f'<a name="{s["key"]}"></a>', "",
-        f"### {style_title(s)}", "",
-        f'<img src="assets/styles/{s["key"]}.png" alt="{s["name"]}样图" width="240" align="right">', "",
-        f"> {s['look']}", "",
-        f"**精选：**{featured_line(s['key'])}", "",
-        f"共 {n} 个项目，按星数排序。", "",
-        '<br clear="right">', "",
-        style_table(s["key"]), "",
-        "<sub>[↑ 回到画风索引](#index)</sub>", "",
-    ]
-
-
-def featured_line(key, en=False):
-    return " · ".join(link(BYREPO[r], en) for r in FEATURED[key])
-
-
-def latest_md(en=False):
-    """README 里的「最新收录」：最近几批新收录的项目，一批一行，按星数排。"""
-    if not LATEST["new"]:
+def newest_md(g):
+    """最近一批新收录。更早的在网页版的「最新更新」窗口里。"""
+    if not LATEST["batches"]:
         return []
-    out = ['<a name="latest"></a>', "", "## Latest additions" if en else "## 最新收录", ""]
-    for b in LATEST["batches"]:
-        ps = [BYREPO[r] for r in LATEST["new"] if BYREPO[r]["added"] == b["date"]]
-        if not ps:
-            continue
-        rest = b["n"] - len(ps)
-        head = f"**{b['date']} · {b['n']} new:** " if en else f"**{b['date']} 新收录 {b['n']} 个：**"
-        tail = (" and more" if en else " 等") if rest else ""
-        out += [head + " · ".join(link(p, en) for p in ps) + tail, ""]
-    out += [f"Flip through them as cards in the [✦ Latest window]({page_url('latest', True)}) on the web version, which also lists projects with recent commits." if en
-            else f"网页版的[「✦ 最新更新」窗口]({page_url('latest')})里可以一张张翻这些项目，也能看最近有提交的项目。", ""]
-    out += [f"⭐ New projects land every week. [Star the repo]({REPO_URL}) to come back and see what's new." if en
-            else f"⭐ 每周都有新项目，[点个 Star]({REPO_URL}) 收藏起来，下次回来看看又多了什么。", ""]
-    return out
+    b = LATEST["batches"][0]
+    ps = [BYREPO[r] for r in LATEST["new"] if BYREPO[r]["added"] == b["date"]]
+    shown = ps[:8]
+    tail = g.T(f"，等 {b['n']} 个", f", {b['n']} in all") if b["n"] > len(shown) else ""
+    return ['<a name="latest"></a>', "", g.T("## 最新收录", "## Latest additions"), "",
+            f"**{b['date']}**{g.colon}" + " · ".join(link(p, g.en) for p in shown) + tail
+            + f"。[更早的和最近有更新的]({page_url('latest')})" * (not g.en) + f". [Earlier additions and recent updates]({page_url('latest', True)})" * g.en, ""]
 
 
-def channels_md(en=False):
-    """README 里每条特别通道一节：按分组列项目和放进通道的理由。"""
-    out = []
-    for ch in CHANNELS:
-        n = sum(len(g["items"]) for g in ch["groups"])
-        out += [f'<a name="{ch["key"]}"></a>', "", f"## ◆ {ch['en'] if en else ch['name']}", "",
-                (ch["look_en"] if en else ch["look"]) + (" " if en else "") + (f"In the web version this is a gate in the 3D carousel that opens into a tunnel of [{n} cards]({page_url(ch['key'], True)})." if en
-                                                             else f"网页版的 3D 转盘里有一扇对应的门，[点进去]({page_url(ch['key'])})是一条排着 {n} 张卡片的通道。"), ""]
-        for g in ch["groups"]:
-            out += [f"**{g['en'] if en else g['name']}**: {g['desc_en']}" if en else f"**{g['name']}**：{g['desc']}", ""]
-            out += [f"- {link(BYREPO[it['repo']], en)} ★ {fmt_stars(BYREPO[it['repo']]['stars'])}{': ' if en else '：'}{it['why_en'] if en else it['why']}" for it in g["items"]]
-            out += [""]
-    return out
-
-
-def counts():
-    active = sum(1 for p in projects if status(p)[2] == "active")
-    agent = sum(1 for p in projects if p.get("agent"))
-    niche = len({p["repo"] for s in NICHE for p in in_style(s["key"])})
-    return active, agent, niche
-
-
-def showcase_tool_link(r, it, en=False):
-    return link(BYREPO[r], en) if r in BYREPO else f"[{it.get('names', {}).get(r, r)}](https://github.com/{r})"
-
-
-def showcase_tools(it):
-    """作品用到的工具：优先用 tools，否则从 breakdown 里按出现顺序去重。"""
-    if it.get("tools"):
-        return it["tools"]
-    return list(dict.fromkeys(r for row in it.get("breakdown", []) for r in row["tools"]))
-
-
-def showcase_style_cell(row, en=False):
-    s = row.get("style")
-    if s in SMAP:
-        return f"[{SMAP[s]['en' if en else 'name']}](#{s})"
-    return row.get("style_name_en" if en else "style_name", "")
-
-
-def showcase_breakdown_md(it, en=False):
-    rows = it.get("breakdown")
-    if not rows:
-        return []
-    title = it.get("breakdown_title_en" if en else "breakdown_title") or ("Tools used" if en else "用到的工具")
-    head = "| Style | Tools | At | How it's used |" if en else "| 画风 | 工具 | 片中位置 | 这段怎么做的 |"
-    out = [f"<details><summary>{title}</summary>", "", head, "| --- | --- | --- | --- |"]
-    prev = None
-    for row in rows:
-        key = row.get("style") or row.get("style_name")
-        style = showcase_style_cell(row, en) if key != prev else ""
-        prev = key
-        at = "Throughout" if en else "全片"
-        if row.get("t") is not None:
-            at = f"{int(row['t'] // 60):02d}:{int(row['t'] % 60):02d}"
-            if it.get("bilibili"):
-                at = f"[{at}](https://www.bilibili.com/video/{it['bilibili']}/?t={int(row['t'])})"
-        tools = " · ".join(showcase_tool_link(r, it, en) for r in row["tools"])
-        out.append(f"| {style} | {tools} | {at} | {cell(row['what_en' if en else 'what'])} |")
-    return out + ["", "</details>", ""]
-
-
-def showcase_md(en=False):
+def showcase_short(g):
     if not showcase:
         return []
-    out = ['<a name="showcase"></a>', "", "## 🎬 Showcase" if en else "## 🎬 作品展示", ""]
+    out = ['<a name="showcase"></a>', "", g.T("## 用图鉴里的工具做的片子", "## Made with tools from this list"), ""]
     for it in showcase:
-        cover = (it.get("readme_cover_en") or it.get("poster_en")) if en else None
-        cover = cover or it.get("readme_cover") or it.get("poster")
-        watch = page_url("showcase", en)
-        title = it.get("title_en", it["title"]) if en else it["title"]
+        cover = (it.get("readme_cover_en") if g.en else None) or it.get("readme_cover") or it.get("poster")
+        watch = page_url("showcase", g.en)
         if cover:
-            out += [f'[![{title}]({cover})]({watch})', ""]
-        head = f"**{title}**"
-        if it.get("author"):
-            head += f" · {('by ' if en else '作者：')}" + (f"[{it['author']}]({it['author_url']})" if it.get("author_url") else it["author"])
-        out += [head, ""]
-        links = [f"[▶ {'Watch the full film, with sound' if en else '在网页版看完整 MV（有声音）'}]({watch})"] + [f"[{l.get('label_en', l['label']) if en else l['label']}]({l['url']})" for l in it.get("links", [])]
-        out += [" · ".join(links), ""]
-        for key in ("desc", "credits", "note"):
-            if it.get(f"{key}_en" if en else key):
-                out += [it[f"{key}_en" if en else key], ""]
-        tools = [showcase_tool_link(r, it, en) for r in showcase_tools(it)]
-        if tools:
-            out += [("Built with: " if en else "用到的工具：") + " · ".join(tools), ""]
-        if it.get("styles"):
-            out += [("Styles: " if en else "画风：") + "、".join(f"[{SMAP[s]['en' if en else 'name']}](#{s})" for s in it["styles"] if s in SMAP), ""]
-        out += showcase_breakdown_md(it, en)
+            out += [f'<a href="{watch}"><img src="{cover}" alt="{html.escape(g.field(it, "title"))}" width="640"></a>', ""]
+        links = [f"[▶ {g.T('看完整 MV（有声音）', 'Watch the full film, with sound')}]({watch})"] + [f"[{g.field(l, 'label')}]({l['url']})" for l in it.get("links", [])]
+        out += [f"**{g.field(it, 'title')}**{g.colon}{g.field(it, 'desc')}", "", " · ".join(links), ""]
     return out
 
 
-def readme():
-    active, agent, niche = counts()
-    parts = [
+RELATED = [
+    ("创意编程", "Creative coding", [
+        ("terkelg/awesome-creative-coding", "创意编程资源大全，覆盖教程、书籍和工具（英文）", "tutorials, books and tools for creative coding"),
+        ("beardicus/awesome-plotters", "绘图仪相关的代码和资源", "code and resources for pen plotters"),
+        ("jasonwebb/morphogenesis-resources", "用代码「长出」形态的资料大全：反应扩散、差异生长、黏菌、L 系统", "growing forms with code: reaction-diffusion, differential growth, slime molds, L-systems"),
+        ("psykon/awesome-demoscene", "Demoscene 的工具、代码和资料", "demoscene tools, code and reading"),
+        ("vanrez-nez/awesome-glsl", "学习 GLSL 着色器的资源合集", "resources for learning GLSL shaders"),
+        ("QianMo/Awesome-Unity-Shader", "浅墨整理的炫酷 Unity 着色器合集（中文）", "a collection of striking Unity shaders, in Chinese")]),
+    ("Claude / Opus 作品和提示词（少数作品用了 Blender 或生成模型，请自行甄别）", "Claude / Opus films and prompts (a few use Blender or generation models, so check first)", [
+        ("yihui-dev/awesome-opus5-5-videos", "用 Claude Opus 5.5 做出的视频和背后的提示词", "videos made with Claude Opus 5.5 and the prompts behind them"),
+        ("joeseesun/opus-video-prompts", "中文整理的 Opus 5.5 代码视频案例和可复制的提示词", "Opus 5.5 code-video examples and copyable prompts, in Chinese"),
+        ("athemeroy/awesome-claude-5-5-videos", "标注了来源和模型的 Claude 5.5 视频工作流", "Claude 5.5 video workflows with source and model noted"),
+        ("zhuyansen/awesome-opus-5.5-video", "Opus 5.5 做的视频、动态图形、3D 场景和游戏", "videos, motion graphics, 3D scenes and games made with Opus 5.5"),
+        ("opusvideo/awesome-claude-video", "Claude Opus 5.5 视频和动画合集", "Claude Opus 5.5 videos and animation")]),
+    ("AI 做视频的技能（部分会调用生成模型，和这里的收录标准不同）", "AI video skills (some call generation models, so their rules differ)", [
+        ("zhuyansen/awesome-claude-video-skills", "让编程助手做视频的技能合集", "skills that let coding agents make videos"),
+        ("frankxai/awesome-motion-design-agent-skills", "动效设计方向的 AI 技能合集", "AI skills for motion design")]),
+]
+
+
+def readme_md(g):
+    T = g.T
+    agent = sum(1 for p in LIVE if p.get("agent"))
+    banner = "assets/banner.en.png" if g.en and (ROOT / "assets" / "banner.en.png").exists() else "assets/banner.png"
+    channel_n = sum(len(gr["items"]) for ch in CHANNELS for gr in ch["groups"])
+    title = T("代码画风图鉴 · Awesome Code Animation", "Awesome Code Animation")
+    out = [
         '<div align="center">', "",
-        '<img src="assets/banner.png" alt="代码画风图鉴 · Awesome Code Animation" width="100%">', "",
-        "# 代码画风图鉴 · Awesome Code Animation", "",
-        "**用代码画动画、做 MV 的开源项目合集，按画风索引。**", "",
-        "A curated list of open-source tools for making animations and music videos **with code**, indexed by visual style. [English](README.en.md)", "",
+        f'<a href="{page_url(en=g.en)}"><img src="{banner}" alt="{title}" width="100%"></a>', "",
+        f"# {title}", "",
+        T("**想要什么画风，就找得到用什么代码做。**", "**Pick the look you want. Find the code that makes it.**"), "",
+        T(f"用代码做动画、做 MV 的开源工具，按 {len(styles)} 种画风整理。只把还在更新的好项目放在前面，停更的放进归档。",
+          f"Open-source tools for making animation and music videos with code, sorted into {len(styles)} visual styles. Good projects that are still being updated come first, and the rest go to the archive."), "",
         " ".join([
             "[![Awesome](https://awesome.re/badge.svg)](https://awesome.re)",
             f"[![GitHub Stars](https://img.shields.io/github/stars/{REPO}?style=social)]({REPO_URL})",
-            badge("项目", len(projects), "2E49D4"),
-            badge("画风", f"{len(MAIN)}+{len(NICHE)}", "9265D9"),
-            badge("活跃项目", active, "1E8A4B"),
-            badge("数据更新", UPDATED, "5B6273"),
+            badge(T("核心", "core"), len(CORE), "BD3620"),
+            badge(T("近一年有更新", "active"), len(LIVE), "1E8A4B"),
+            badge(T("归档", "archive"), len(ARCHIVE), "8A8F98"),
+            badge(T("数据更新", "updated"), UPDATED, "5B6273"),
         ]), "",
-        f"**[🌌 3D 画风入口]({page_url()})**<sub>（转动画风转盘，点进去看每种画风的精品）</sub> · **[🌐 网页版]({page_url('table-sec')})**<sub>（按画风筛选、搜索、排序）</sub> · **[🕸️ 关系图谱]({page_url('graph-sec')})** · **[🎨 画风索引](#index)**", "",
-        " · ".join([
-            "[最新收录](#latest)", "[three.js 出片通道](#threejs)", "[画风索引](#index)", "[小众画风区](#niche)", "[关系图谱](#relations)",
-            "[收录标准](#rules)", "[全部项目](#all)",
-            f"[推荐项目]({REPO_URL}/issues/new/choose)",
-        ]), "",
-        f"⭐ **觉得有用就[点个 Star]({REPO_URL})**：每周都有新项目，收藏起来方便回来看，也能让更多人找到这份合集。", "",
+        f"**[{T('打开网页版', 'Open the web version')}]({page_url(en=g.en)})** · [{T('English', 'Chinese version')}]({'README.md' if g.en else 'README.en.md'}) · [{T('推荐项目', 'Suggest a project')}]({REPO_URL}/issues/new/choose)", "",
         "</div>", "",
-        *showcase_md(),
-        "## 这是什么", "",
-        "想用代码做一支 MV、一段讲解动画、一个片头，第一个问题往往是「我想要的那种画风，该用什么工具做」。"
-        "这里把 GitHub 上用代码做动画、做视频的开源项目按**画风**归类：3B1B 式数学讲解、扁平 MG、着色器迷幻光影、像素复古、ASCII 终端、音乐可视化、二次元 MMD……"
-        "先挑画风，再挑工具。一个项目常能做好几种画风，所以会同时出现在几个画风里。", "",
-        f"除了 {len(MAIN)} 种主流画风，还有收录小众画风的[小众画风区](#niche)（水墨山水、汉字笔顺、示波器、绘图仪、人工生命……），"
-        f"其中 {agent} 个是让 Claude、Opus 等 AI 编程助手写代码出片的技能和作品，也都按画风归在各自的分类里。[关系图谱](#relations)把有关系的项目连在一起，看得出谁从谁演化而来、谁能替换谁。", "",
-        *latest_md(),
-        *channels_md(),
-        '<a name="rules"></a>', "",
-        "## 收录标准", "",
-        "- **画面必须由代码绘制或渲染。** 用视频生成、图像生成模型出画面的项目不收，用 Blender 等 3D 软件出画面的也不收。个别项目带有可选的生成功能或 Blender 选项，会在说明里注明。",
-        "- **主流画风：** GitHub 星数 1000 以上，或近一年内有更新且星数 200 以上。",
-        "- **小众画风区：** 门槛放宽到近一年内有更新、星数 20 以上，星数不高但有意思的项目也能被看到。",
-        "- **让 Claude / Opus 等 AI 编程助手写代码出片的技能和作品：** 照样按画风归类，门槛放宽到近一年内有更新、星数 50 以上。",
-        "- **已归档（只读）的仓库不收。** 看过但没收的项目和原因记在 [`data/excluded.json`](data/excluded.json)。",
-        "- 状态按仓库最近一次推送计算：🟢 活跃（半年内）· 🟡 放缓（两年内）· ⚪ 停更（超过两年，多数仍能用，只是不再加新功能）。",
-        f"- 星数和状态每周一由 GitHub Actions 自动刷新，新项目候选每周自动整理成 Issue，当前数据更新于 {UPDATED}。", "",
-        '<a name="picks"></a>', "",
-        "## 按目的先挑", "",
-        picks_table(), "",
-        '<a name="index"></a>', "",
-        "## 画风索引", "",
-        "点图片跳到对应画风的项目表。每张小样图都是用代码画出来的，代码在 [`site/template.html`](site/template.html) 里。", "",
-        index_grid(MAIN), "",
-        "### 小众画风区", "",
-        index_grid(NICHE), "",
-        "## 主流画风", "",
+        '<a name="picks"></a>', "", T("## 按目的挑", "## Start from your goal"), "", picks_md(g), "",
+        T(f"有关键词想直接搜、想按语言筛，用[网页版的项目总表]({page_url('table-sec')})。", f"To search by keyword or filter by language, use the [table on the web version]({page_url('table-sec', True)})."), "",
+        '<a name="index"></a>', "", T("## 看图挑画风", "## Browse styles by picture"), "",
+        T("说不出叫什么，就看图。点进去先是这种画风的核心项目，再是其他在更新的。名字后面的数字是在更新的项目数，样图都是用代码画的。",
+          "Can't name it? Go by the picture. Each page opens with that style's core projects, then the other active ones. The number counts active projects, and every thumbnail is drawn with code."), "",
+        T(f"### 主流画风 · {len(MAIN)} 种", f"### Main styles · {len(MAIN)}"), "", index_cells(MAIN, g), "",
+        '<a name="niche"></a>', "", T(f"### 小众画风 · {len(NICHE)} 种", f"### Niche styles · {len(NICHE)}"), "",
+        T("用的人不多，但很有辨识度。", "Fewer people use these, but you'd recognize them anywhere."), "",
+        index_cells(NICHE, g, 4, 2), "",
+        '<a name="relations"></a><a name="all"></a><a name="archive"></a>', "", T("## 专题清单", "## Lists by topic"), "",
+        T("| 清单 | 里面是什么 |", "| List | What's inside |"), "| --- | --- |",
+        T(f"| [让 AI 写代码出片](lists/ai.md) · {agent} | 让 Claude、Opus 等 AI 编程助手写代码来出画面的技能和作品 |",
+          f"| [AI writes the code](lists/ai.en.md) · {agent} | Skills and films where coding agents such as Claude or Opus write the code |"),
+        T(f"| [three.js 出片通道](lists/threejs.md) · {channel_n} | 把 three.js 场景变成视频：出片管线、AI 技能、镜头特效 |",
+          f"| [three.js films](lists/threejs.en.md) · {channel_n} | Turning three.js scenes into video: pipelines, AI skills, effects |"),
+        T(f"| [关系图谱](lists/relations.md) · {len(relations)} | 谁能替换谁，谁是谁的插件，谁从谁演化而来 |",
+          f"| [Relationships](lists/relations.en.md) · {len(relations)} | What can replace what, what extends what, what grew out of what |"),
+        T(f"| [在更新的全部项目](lists/all.md) · {len(LIVE)} | 一张表，按星数排序，核心加粗 |", f"| [All active projects](lists/all.en.md) · {len(LIVE)} | One table sorted by stars, core in bold |"),
+        T(f"| [归档](lists/archive.md) · {len(ARCHIVE)} | 超过一年没更新的经典和老项目，附还在更新的同类 |", f"| [Archive](lists/archive.en.md) · {len(ARCHIVE)} | Classics and older projects with no update in over a year, with active alternatives |"), "",
+        *newest_md(g),
+        *showcase_short(g),
+        '<a name="rules"></a>', "", T("## 收录标准", "## What gets listed"), "",
+        T("画面必须由代码绘制或渲染。用视频、图像生成模型出画面的不收，用 Blender 等 3D 软件出画面的也不收；带有可选生成功能的，会在说明里注明。",
+          "Frames must be drawn or rendered by code. Projects that make their pictures with video or image generation models aren't listed, and neither are ones that render through Blender or other 3D apps. Optional generation features are noted on the entry."), "",
+        T("| 分层 | 怎么算 |", "| Tier | How it works |"), "| --- | --- |",
+        T(f"| **核心** | 人工挑选，每种画风最多 {CORE_MAX} 个，并且近一年有更新 |", f"| **Core** | Hand-picked, up to {CORE_MAX} per style, and updated within the last year |"),
+        T("| **在更新** | 近一年有更新。主流画风 200 星以上，让 AI 写代码出片的 50 星以上，小众画风 20 星以上 |",
+          "| **Active** | Updated within the last year, with 200+ stars for main styles, 50+ where AI writes the code, and 20+ for niche styles |"),
+        T("| **归档** | 超过一年没更新，或者仓库已被作者归档。恢复更新会自动回来 |", "| **Archive** | No update in over a year, or archived by its author. Comes back by itself when updates resume |"), "",
+        T("星数和分层每周一自动刷新。看过但没收的，连同原因记在 [`data/excluded.json`](data/excluded.json)。",
+          "Stars and tiers refresh every Monday. Projects we looked at and left out are in [`data/excluded.json`](data/excluded.json), with reasons in Chinese."), "",
+        T("## 参与", "## Contributing"), "",
+        T(f"发现好项目，[提个 Issue]({REPO_URL}/issues/new/choose) 就行；想直接改数据，看 [CONTRIBUTING.md](CONTRIBUTING.md)。README、`styles/`、`lists/` 和网页都由 `python scripts/build.py` 生成，请不要手改。",
+          f"Found a good project? [Open an issue]({REPO_URL}/issues/new/choose). To edit the data yourself, see [CONTRIBUTING.en.md](CONTRIBUTING.en.md). The READMEs, `styles/`, `lists/` and the web page are generated by `python scripts/build.py`, so please don't edit them by hand."), "",
+        T(f"觉得有用，可以点个 [⭐ Star]({REPO_URL})，下次好找，也能让更多人看到。", f"If it helped, a [⭐ star]({REPO_URL}) makes it easier to find again, for you and for others."), "",
+        T("<details><summary><b>相关合集</b></summary>", "<details><summary><b>Related lists</b></summary>"), "",
     ]
-    for s in MAIN:
-        parts += style_section(s)
-    parts += [
-        '<a name="niche"></a>', "",
-        "## 小众画风区", "",
-        f"这些画风用的人不多，但很有辨识度。门槛放宽到近一年内有更新、星数 50 以上；共 {niche} 个项目。", "",
-    ]
-    for s in NICHE:
-        parts += style_section(s)
-    parts += [
-        '<a name="relations"></a>', "",
-        "## 关系图谱", "",
-        relations_section(),
-        '<a name="all"></a>', "",
-        "## 全部项目", "",
-        f"<details>\n<summary>展开全部 {len(projects)} 个项目（按星数排序）</summary>\n",
-        all_table(), "", "</details>", "",
-        "## 相关合集", "",
-        "**创意编程**", "",
-        "- [awesome-creative-coding](https://github.com/terkelg/awesome-creative-coding)：创意编程资源大全，覆盖教程、书籍和工具（英文）。",
-        "- [awesome-plotters](https://github.com/beardicus/awesome-plotters)：绘图仪相关的代码和资源。",
-        "- [morphogenesis-resources](https://github.com/jasonwebb/morphogenesis-resources)：用代码「长出」形态的资料大全：反应扩散、差异生长、黏菌、L 系统。",
-        "- [awesome-demoscene](https://github.com/psykon/awesome-demoscene)：Demoscene 的工具、代码和资料。",
-        "- [awesome-glsl](https://github.com/vanrez-nez/awesome-glsl)：学习 GLSL 着色器的资源合集。",
-        "- [Awesome-Unity-Shader](https://github.com/QianMo/Awesome-Unity-Shader)：浅墨整理的炫酷 Unity 着色器合集（中文）。", "",
-        "**Claude / Opus 作品合集**：这些合集收的是网友用 Claude 做出的视频和提示词，可以当灵感来源。其中少数作品调用了 Blender 或视频生成模型，合集里通常有标注，请自行甄别。", "",
-        "- [awesome-opus5-5-videos](https://github.com/yihui-dev/awesome-opus5-5-videos)：用 Claude Opus 5.5 做出的视频和背后的提示词。",
-        "- [opus-video-prompts](https://github.com/joeseesun/opus-video-prompts)：中文整理的 Opus 5.5 代码视频案例和可复制的提示词。",
-        "- [awesome-claude-5-5-videos](https://github.com/athemeroy/awesome-claude-5-5-videos)：标注了来源和模型的 Claude 5.5 视频工作流。",
-        "- [awesome-opus-5.5-video](https://github.com/zhuyansen/awesome-opus-5.5-video)：Opus 5.5 做的视频、动态图形、3D 场景和游戏。",
-        "- [awesome-claude-video](https://github.com/opusvideo/awesome-claude-video)：Claude Opus 5.5 视频和动画合集。", "",
-        "**AI 做视频的技能**", "",
-        "- [awesome-claude-video-skills](https://github.com/zhuyansen/awesome-claude-video-skills)：让编程助手做视频的技能合集，其中部分项目会调用生成模型，和本仓库的收录标准不同。",
-        "- [awesome-motion-design-agent-skills](https://github.com/frankxai/awesome-motion-design-agent-skills)：动效设计方向的 AI 技能合集。", "",
-        "## 参与贡献", "",
-        f"发现好项目？欢迎[提 Issue 推荐]({REPO_URL}/issues/new/choose)，或者直接修改 [`data/projects.json`](data/projects.json) 提 Pull Request，详见 [CONTRIBUTING.md](CONTRIBUTING.md)。",
-        "每周一会自动在 GitHub 上搜一遍新项目，把候选整理成一个 Issue，欢迎在里面帮忙判断哪些值得收录。",
-        "README 和网页版都由 `python scripts/build.py` 从数据文件自动生成，请不要直接改 README。", "",
-        "如果这份合集帮到了你，点个 ⭐ Star 能让更多人找到它。", "",
+    for zh, en, items in RELATED:
+        out += [f"**{T(zh, en)}**", ""] + [f"- [{r.split('/')[1]}](https://github.com/{r}){g.colon}{T(a, b)}" for r, a, b in items] + [""]
+    out += [
+        "</details>", "",
         "## Star History", "",
         f"[![Star History Chart](https://api.star-history.com/svg?repos={REPO}&type=Date)](https://star-history.com/#{REPO}&Date)", "",
-        "## 许可", "",
-        "本仓库的整理内容以 [CC0 1.0](LICENSE) 发布，可以自由使用。`docs/showcase/` 里的作品（视频、封面）版权归各自作者，不在 CC0 范围内。各项目的许可证以其仓库为准，商用前请自行核对。", "",
+        T("## 许可", "## License"), "",
+        T("整理内容以 [CC0 1.0](LICENSE) 发布，可以自由使用。`docs/showcase/` 里的作品版权归各自作者。各项目的许可证以其仓库为准。",
+          "The curation is released under [CC0 1.0](LICENSE) and is free to use. Works in `docs/showcase/` stay with their authors. Each project keeps its own license."), "",
     ]
-    return "\n".join(parts)
+    return "\n".join(out)
 
 
-# ---------------------------------------------------------------- README (English)
-
-def en_desc(p):
-    return p.get("desc_en") or p.get("gh_desc") or p["desc"]
-
-
-def en_style_table(key):
-    rows = ["| Project | Stars | Status | Language | Description |", "| --- | ---: | :---: | --- | --- |"]
-    for p in in_style(key):
-        emoji, _, state = status(p)
-        others = [SMAP[t]["en"] for t in p["tags"] if t != key]
-        extra = f"Good for: {p.get('use_en') or p['use']}"
-        if others:
-            extra += " · Also in: " + ", ".join(others)
-        desc = cell(en_desc(p)) + f"<br><sub>{cell(extra)}</sub>"
-        if p.get("note"):
-            desc += f"<br><sub>⚠️ {cell(p.get('note_en') or p['note'])}</sub>"
-        rows.append(f"| {link(p, True)} | {fmt_stars(p['stars'])} | {emoji} {state.capitalize()} | {cell(p.get('lang_en') or p['lang'])} | {desc} |")
-    return "\n".join(rows)
-
-
-def en_style_section(s):
-    return [
-        f'<a name="{s["key"]}"></a>', "",
-        f"### {s['en']}", "",
-        f'<img src="{swatch(s["key"], True)}" alt="{s["en"]} sample" width="240" align="right">', "",
-        f"> {s.get('look_en') or s['look']}", "",
-        f"**Picks:** {featured_line(s['key'], True)}", "",
-        f"{len(in_style(s['key']))} projects, sorted by stars.", "",
-        '<br clear="right">', "",
-        en_style_table(s["key"]), "",
-        "<sub>[↑ Back to the style index](#index)</sub>", "",
-    ]
-
-
-def en_relations_section():
-    graph = "assets/graph.en.png" if (ROOT / "assets" / "graph.en.png").exists() else "assets/graph.png"
-    parts = [
-        f"[![Relationship graph]({graph})]({page_url('graph-sec', True)})",
-        "",
-        f"<sub>Click the image for the [interactive graph]({page_url('graph-sec', True)}). Arrows point from a source to what grew out of it, and dotted lines mean similar, often paired, or same author. You can drag, zoom, switch to the Family tree card view, and click a project to see its full lineage.</sub>",
-        "",
-        f"{len(relations)} relationships. Looking to switch tools? See Alternative. Want more features? See Plugin / extension and Built on.",
-        "",
-    ]
-    for t in rel_data["types"]:
-        rows = [r for r in relations if r["type"] == t["key"]]
-        if not rows:
-            continue
-        name = t.get("name_en") or t["name"]
-        parts += [f"### {name}", "", f"<sub>{t.get('desc_en') or t['desc']}</sub>", "",
-                  "| Project | Relation | Project | Note |", "| --- | :---: | --- | --- |"]
-        for r in rows:
-            parts.append(f"| {link(BYREPO[r['from']], True)} | {name} | {link(BYREPO[r['to']], True)} | {cell(r.get('note_en') or r.get('note', ''))} |")
-        parts.append("")
-    return "\n".join(parts)
-
-
-def en_all_table():
-    rows = ["| Project | Stars | Styles | Status |", "| --- | ---: | --- | :---: |"]
-    for p in by_stars(projects):
-        tags = ", ".join(f"[{SMAP[t]['en']}](#{t})" for t in p["tags"])
-        rows.append(f"| {link(p, True)} | {fmt_stars(p['stars'])} | {tags} | {status(p)[0]} |")
-    return "\n".join(rows)
-
-
-def readme_en():
-    active, agent, niche = counts()
-    banner = "assets/banner.en.png" if (ROOT / "assets" / "banner.en.png").exists() else "assets/banner.png"
-    parts = [
-        '<div align="center">', "",
-        f'<img src="{banner}" alt="Awesome Code Animation" width="100%">', "",
-        "# Awesome Code Animation", "",
-        "**Open-source tools for making animations and music videos with code, indexed by visual style.** [Chinese version](README.md)", "",
-        " ".join([
-            "[![Awesome](https://awesome.re/badge.svg)](https://awesome.re)",
-            f"[![GitHub Stars](https://img.shields.io/github/stars/{REPO}?style=social)]({REPO_URL})",
-            badge("projects", len(projects), "2E49D4"),
-            badge("styles", f"{len(MAIN)}+{len(NICHE)}", "9265D9"),
-            badge("active", active, "1E8A4B"),
-            badge("updated", UPDATED, "5B6273"),
-        ]), "",
-        f"**[🌌 3D style gateway]({page_url(en=True)})**<sub> (spin the style carousel, open a gallery of picks for each style)</sub> · **[🌐 Web version]({page_url('table-sec', True)})**<sub> (filter by style, search, sort)</sub> · **[🕸️ Relationship graph]({page_url('graph-sec', True)})** · **[🎨 Style index](#index)**", "",
-        " · ".join([
-            "[Latest](#latest)", "[three.js films](#threejs)", "[Style index](#index)", "[Niche styles](#niche)", "[Relationships](#relations)",
-            "[Rules](#rules)", "[All projects](#all)",
-            f"[Suggest a project]({REPO_URL}/issues/new/choose)",
-        ]), "",
-        f"⭐ **Find it useful? [Star the repo]({REPO_URL})** so you can come back for new additions, and so more people can find it.", "",
-        "</div>", "",
-        *showcase_md(en=True),
-        "## What this is", "",
-        "When you want to make a music video, an explainer or an intro with code, the first question is usually which tool makes the look you have in mind. "
-        "This list sorts open-source animation and video projects on GitHub by **visual style**: 3Blue1Brown-style math, flat motion graphics, psychedelic shaders, "
-        "pixel art, ASCII, music visualizers, anime dance videos and more. Pick a style first, then pick a tool. One project often does several styles, so it can appear under several.", "",
-        f"Beyond the {len(MAIN)} main styles, the [niche section](#niche) covers ink-wash landscapes, Chinese stroke-order animation, oscilloscope art, plotters, artificial life and others. "
-        f"{agent} entries are skills and films where AI coding agents like Claude or Opus write the code, and they're filed by style like everything else. "
-        "The [relationship graph](#relations) links related projects, so you can see what grew out of what and what can replace what.", "",
-        *latest_md(en=True),
-        *channels_md(en=True),
-        '<a name="rules"></a>', "",
-        "## What gets listed", "",
-        "- **Frames must be drawn or rendered by code.** Projects that make their pictures with video or image generation models aren't listed, and neither are ones that render through Blender or other 3D apps. A few projects have an optional generation feature or Blender option, which is noted on the entry.",
-        "- **Main styles:** 1,000+ GitHub stars, or 200+ stars with a push in the last year.",
-        "- **Niche styles:** 20+ stars with a push in the last year, so small and interesting projects get seen too.",
-        "- **Skills and films where AI coding agents like Claude or Opus write the code:** filed by style as usual, with 50+ stars and a push in the last year.",
-        "- **Archived (read-only) repositories aren't listed.** Projects we looked at and left out are recorded in [`data/excluded.json`](data/excluded.json), with reasons in Chinese.",
-        "- Status follows the latest push: 🟢 Active (within 6 months) · 🟡 Slowing (within 2 years) · ⚪ Dormant (older; most still work, they just don't get new features).",
-        f"- Stars and status refresh every Monday through GitHub Actions, and new candidates are collected into a weekly issue. Data as of {UPDATED}.", "",
-        '<a name="picks"></a>', "",
-        "## Start from your goal", "",
-        picks_table(en=True), "",
-        '<a name="index"></a>', "",
-        "## Style index", "",
-        "Click a picture to jump to that style's table. Every thumbnail is drawn with code, and the code is in [`site/template.html`](site/template.html).", "",
-        index_grid(MAIN, en=True), "",
-        "### Niche styles", "",
-        index_grid(NICHE, en=True), "",
-        "## Main styles", "",
-    ]
-    for s in MAIN:
-        parts += en_style_section(s)
-    parts += [
-        '<a name="niche"></a>', "",
-        "## Niche styles", "",
-        f"Fewer people use these, but you'd recognize them anywhere. The bar is lower here, at 20+ stars with a push in the last year. {niche} projects in all.", "",
-    ]
-    for s in NICHE:
-        parts += en_style_section(s)
-    parts += [
-        '<a name="relations"></a>', "",
-        "## Relationships", "",
-        en_relations_section(),
-        '<a name="all"></a>', "",
-        "## All projects", "",
-        f"<details>\n<summary>Show all {len(projects)} projects, sorted by stars</summary>\n",
-        en_all_table(), "", "</details>", "",
-        "## Related lists", "",
-        "**Creative coding**", "",
-        "- [awesome-creative-coding](https://github.com/terkelg/awesome-creative-coding): tutorials, books and tools for creative coding.",
-        "- [awesome-plotters](https://github.com/beardicus/awesome-plotters): code and resources for pen plotters.",
-        "- [morphogenesis-resources](https://github.com/jasonwebb/morphogenesis-resources): growing forms with code, including reaction-diffusion, differential growth, slime molds and L-systems.",
-        "- [awesome-demoscene](https://github.com/psykon/awesome-demoscene): demoscene tools, code and reading.",
-        "- [awesome-glsl](https://github.com/vanrez-nez/awesome-glsl): resources for learning GLSL shaders.",
-        "- [Awesome-Unity-Shader](https://github.com/QianMo/Awesome-Unity-Shader): a collection of striking Unity shaders, written up in Chinese.", "",
-        "**Claude / Opus galleries**: videos and prompts people made with Claude, good for inspiration. A few works use Blender or video generation models, which these lists usually mark, so check before relying on them.", "",
-        "- [awesome-opus5-5-videos](https://github.com/yihui-dev/awesome-opus5-5-videos): videos made with Claude Opus 5.5 and the prompts behind them.",
-        "- [opus-video-prompts](https://github.com/joeseesun/opus-video-prompts): Opus 5.5 code-video examples and copyable prompts, in Chinese.",
-        "- [awesome-claude-5-5-videos](https://github.com/athemeroy/awesome-claude-5-5-videos): Claude 5.5 video workflows with source and model noted.",
-        "- [awesome-opus-5.5-video](https://github.com/zhuyansen/awesome-opus-5.5-video): videos, motion graphics, 3D scenes and games made with Opus 5.5.",
-        "- [awesome-claude-video](https://github.com/opusvideo/awesome-claude-video): Claude Opus 5.5 videos and animation.", "",
-        "**AI video skills**", "",
-        "- [awesome-claude-video-skills](https://github.com/zhuyansen/awesome-claude-video-skills): skills that let coding agents make videos. Some call generation models, so its rules differ from this list.",
-        "- [awesome-motion-design-agent-skills](https://github.com/frankxai/awesome-motion-design-agent-skills): AI skills for motion design.", "",
-        "## Contributing", "",
-        f"Found a good project? [Suggest it in an issue]({REPO_URL}/issues/new/choose), or edit [`data/projects.json`](data/projects.json) and open a pull request. See [CONTRIBUTING.en.md](CONTRIBUTING.en.md).",
-        "Every Monday a search collects new candidates into an issue, and help judging them is welcome.",
-        "The READMEs and the web page are generated by `python scripts/build.py`, so please don't edit them by hand.", "",
-        "If this list helped you, a ⭐ star helps other people find it.", "",
-        "## Star History", "",
-        f"[![Star History Chart](https://api.star-history.com/svg?repos={REPO}&type=Date)](https://star-history.com/#{REPO}&Date)", "",
-        "## License", "",
-        "The curation is released under [CC0 1.0](LICENSE) and is free to use. Works in `docs/showcase/` (videos and posters) stay with their authors and are not covered by CC0. Each project keeps its own license, so check it before commercial use.", "",
-    ]
-    return "\n".join(parts)
+def markdown_outputs():
+    """全部 Markdown 产物：{路径: 内容}。"""
+    out = {}
+    for g in (ZH, EN_):
+        out[ROOT / g.readme] = readme_md(g)
+        for s in styles:
+            out[ROOT / "styles" / f"{s['key']}{g.ext}"] = style_page(s, g)
+        for name, fn in (("all", all_page), ("archive", archive_page), ("ai", ai_page), ("threejs", channels_page), ("relations", relations_page)):
+            out[ROOT / "lists" / f"{name}{g.ext}"] = fn(g)
+    return out
 
 
 # ---------------------------------------------------------------- web page
@@ -693,6 +617,7 @@ def page(standalone=True):
         # 还没翻译的新项目，英文版先用 GitHub 简介
         if not x.get("desc_en") and p.get("gh_desc") and not CJK.search(p["gh_desc"]):
             x["desc_en"] = p["gh_desc"]
+        x["tier"] = "archive" if p["repo"] in OLD else "core" if p["repo"] in CORE else "live"
         return x
 
     body = (tpl.replace("__PROJECTS__", dump([slim(p) for p in projects]))
@@ -705,6 +630,7 @@ def page(standalone=True):
                .replace("__LATEST__", dump(LATEST))
                .replace("__CHANNELS__", dump(CHANNELS))
                .replace("__DATE__", UPDATED)
+               .replace("__PAGES_URL__", PAGES_URL)
                .replace("__REPO_URL__", REPO_URL))
     # 3D 入口的脚本单独放在 site/gateway.js，生成时原样嵌进页面（最后替换，避免它被上面的占位符误伤）
     body = body.replace("/*__GATEWAY__*/", (ROOT / "site" / "gateway.js").read_text(encoding="utf-8"))
@@ -721,16 +647,20 @@ def main():
     if "--artifact" in sys.argv:
         print(page(standalone=False))
         return
-    outputs = {ROOT / "README.md": readme(), ROOT / "README.en.md": readme_en(), ROOT / "docs" / "index.html": page()}
-    # 英文版只放英文：README.en.md 里出现中文或全角标点就算失败。
-    leftovers = [l for l in readme_en().splitlines() if CJK.search(l) or re.search(r"[\uff00-\uffef\u3000-\u303f]", l)]
+    pages = markdown_outputs()
+    outputs = {**pages, ROOT / "docs" / "index.html": page()}
+    # styles/ 和 lists/ 整个由脚本生成：画风改名或删掉以后，旧的那一页也要跟着删。
+    orphans = [f for d in PAGE_DIRS for f in sorted((ROOT / d).glob("*.md")) if f not in outputs]
+    # 英文版只放英文：*.en.md 里出现中文或全角标点就算失败。
+    leftovers = [f"{path.name}: {line[:100]}" for path, text in pages.items() if path.name.endswith(".en.md")
+                 for line in text.splitlines() if CJK.search(line) or re.search(r"[\uff00-\uffef\u3000-\u303f]", line)]
     if leftovers:
-        print("README.en.md 还有中文：", *[l[:100] for l in leftovers[:8]], sep="\n  ", file=sys.stderr)
+        print("英文版还有中文：", *leftovers[:8], sep="\n  ", file=sys.stderr)
         if "--check" in sys.argv:
             sys.exit(1)
     if "--check" in sys.argv:
         stale = [str(p.relative_to(ROOT)) for p, text in outputs.items()
-                 if not p.exists() or p.read_text(encoding="utf-8") != text]
+                 if not p.exists() or p.read_text(encoding="utf-8") != text] + [str(p.relative_to(ROOT)) for p in orphans]
         if stale:
             sys.exit("这些文件需要重新生成，请运行 python scripts/build.py：" + "、".join(stale))
         print("生成结果是最新的。")
@@ -738,7 +668,9 @@ def main():
     for path, text in outputs.items():
         path.parent.mkdir(parents=True, exist_ok=True)
         path.write_text(text, encoding="utf-8")
-    print(f"已生成 README.md、README.en.md 和 docs/index.html：{len(projects)} 个项目，"
+    for f in orphans:
+        f.unlink()
+    print(f"已生成 README、{len(styles)} 页画风和专题清单（中英两版）、docs/index.html：核心 {len(CORE)}，在更新 {len(LIVE)}，归档 {len(ARCHIVE)}；"
           f"{len(MAIN)} 种主流画风 + {len(NICHE)} 种小众画风，{len(relations)} 条项目关系。")
 
 

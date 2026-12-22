@@ -1,6 +1,12 @@
 <title>代码画风图鉴</title>
 <meta name="claude:viewport-fit-sides" content="cover">
 <meta name="description" content="按画风索引的代码动画、代码做 MV 开源项目合集。">
+<meta property="og:type" content="website">
+<meta property="og:title" content="代码画风图鉴 · Awesome Code Animation">
+<meta property="og:description" content="想要什么画风，就找得到用什么代码做。Open-source projects for animation and music videos made with code, by visual style.">
+<meta property="og:url" content="__PAGES_URL__">
+<meta property="og:image" content="__PAGES_URL__og.jpg">
+<meta name="twitter:card" content="summary_large_image">
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
 <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=IBM+Plex+Mono:wght@400;500&family=Noto+Serif+SC:wght@700;900&display=swap">
@@ -252,11 +258,12 @@ button, input, select { font: inherit; color: inherit; }
 .tb-brand:hover { text-decoration: none; color: var(--accent); }
 .tb-links { display: flex; gap: 2px; overflow-x: auto; scrollbar-width: none; flex: 1 1 auto; min-width: 0; }
 .tb-links::-webkit-scrollbar { display: none; }
-.tb-links a { padding: 5px 9px; border-radius: 6px; font-size: 13.5px; color: var(--muted); white-space: nowrap; }
+.tb-links a { padding: 5px 8px; border-radius: 6px; font-size: 13.5px; color: var(--muted); white-space: nowrap; }
 .tb-links a:hover { background: var(--chip); color: var(--ink); text-decoration: none; }
 .tb-links a.tb-new { color: var(--accent); font-weight: 600; }
 .tb-links a.on { color: var(--ink); background: var(--chip); font-weight: 600; }
 .tb-search { flex: 0 1 230px; min-width: 120px; }
+@media (max-width: 1100px) and (min-width: 761px) { .tb-search { flex-basis: 150px; } .tb-star span { display: none; } }
 .tb-search input { width: 100%; padding: 6px 10px; border: 1px solid var(--line); border-radius: 8px; background: var(--surface); font-size: 13.5px; }
 .rows-more { display: flex; justify-content: center; margin-top: 12px; }
 .rows-more button { border: 1px solid var(--line); background: var(--surface); border-radius: 8px; padding: 8px 18px; cursor: pointer; font-size: 14px; }
@@ -267,7 +274,7 @@ button, input, select { font: inherit; color: inherit; }
   .tb-links { order: 3; flex-basis: 100%; margin: 0 -6px; }
   .topbar .lang-seg, .tb-star { display: none; }
   .tb-search { flex: 1 1 auto; }
-  .wrap > section { scroll-margin-top: 100px; }
+  .wrap > section { scroll-margin-top: 132px; }
 }
 
 .picks { display: grid; grid-template-columns: repeat(auto-fit, minmax(240px, 1fr)); gap: 1px; background: var(--line); border: 1px solid var(--line); border-radius: 10px; overflow: hidden; }
@@ -295,13 +302,18 @@ h2 { font-family: var(--font-display); font-weight: 700; font-size: 24px; margin
 .style .nm { font-weight: 700; font-size: 15px; }
 .style .ct { font-family: var(--font-mono); font-size: 12px; color: var(--muted); font-variant-numeric: tabular-nums; white-space: nowrap; }
 .style .look { font-size: 12.5px; color: var(--muted); line-height: 1.45; }
-.style .who { font-family: var(--font-mono); font-size: 11.5px; color: var(--ink); opacity: .78; line-height: 1.5; }
+.style .who { font-size: 12.5px; color: var(--ink); line-height: 1.5; }
+.style .who .lbl { color: var(--muted); }
 
 .toolbar { display: flex; flex-wrap: wrap; gap: 10px 14px; align-items: center; margin-bottom: 14px; }
 .search { flex: 1 1 260px; min-width: 0; display: flex; }
 .search input { width: 100%; padding: 9px 12px; border: 1px solid var(--line); border-radius: 8px; background: var(--surface); }
+.toolbar #lang { max-width: 200px; }
 .toolbar select { padding: 8px 10px; border: 1px solid var(--line); border-radius: 8px; background: var(--surface); }
-.toolbar label.chk { display: inline-flex; align-items: center; gap: 6px; font-size: 14px; color: var(--muted); cursor: pointer; }
+.toolbar #tier { flex-basis: auto; }
+.toolbar #tier button { white-space: nowrap; }
+.core-tag { display: inline-block; margin-left: 6px; padding: 0 6px; border: 1px solid var(--accent); border-radius: 5px; color: var(--accent); font-size: 11px; font-weight: 700; line-height: 16px; vertical-align: 2px; }
+#tier-note { margin: -4px 0 12px; }
 .count { font-family: var(--font-mono); font-size: 13px; color: var(--muted); font-variant-numeric: tabular-nums; }
 .active-filter { display: inline-flex; align-items: center; gap: 6px; background: var(--accent); color: var(--accent-ink); border: 0; border-radius: 999px; padding: 4px 12px; font-size: 13px; cursor: pointer; }
 
@@ -555,7 +567,7 @@ footer p { margin: 0; }
 <nav class="topbar" id="topbar" aria-label="页面目录" data-en-aria="Page contents">
   <div class="tb-in">
     <a class="tb-brand" href="#gateway" data-en="Awesome Code Animation">代码画风图鉴</a>
-    <div class="tb-links"><a href="#latest" class="tb-new" data-en="✦ Latest">✦ 最新</a><a href="#showcase" id="nav-showcase" hidden data-en="Showcase">作品展示</a><a href="#picks-sec" data-en="By goal">按目的</a><a href="#styles-sec" data-en="Styles">画风索引</a><a href="#niche-sec" data-en="Niche">小众画风</a><a href="#table-sec" data-en="All projects">项目总表</a><a href="#graph-sec" data-en="Graph">关系图谱</a><a href="#rel-sec" data-en="Relationships">关系表</a></div>
+    <div class="tb-links"><a href="#latest" class="tb-new" data-en="✦ New">✦ 最新</a><a href="#picks-sec" data-en="By goal">按目的</a><a href="#styles-sec" data-en="Styles">画风</a><a href="#niche-sec" data-en="Niche">小众</a><a href="#showcase" id="nav-showcase" hidden data-en="Film">作品</a><a href="#table-sec" data-en="Table">总表</a><a href="#graph-sec" data-en="Graph">图谱</a><a href="#rel-sec" data-en="Relations">关系</a></div>
     <div class="tb-search"><input id="tb-q" type="search" placeholder="搜项目，按 / 聚焦" aria-label="搜索项目" data-en-ph="Search projects ( / )" data-en-aria="Search projects" autocomplete="off"></div>
     <div class="seg lang-seg" role="group" aria-label="语言" data-en-aria="Language"><a href="?lang=zh" data-lang="zh" data-en="Chinese">中文</a><a href="?lang=en" data-lang="en" lang="en">English</a></div>
     <a class="tb-star" href="__REPO_URL__" target="_blank" rel="noopener"><b aria-hidden="true">★</b><span data-en="Star on GitHub">去 GitHub 点 Star</span></a>
@@ -564,18 +576,13 @@ footer p { margin: 0; }
 
 <div class="wrap" id="content">
 
-  <section aria-labelledby="sc-h" id="showcase" hidden>
-    <div class="sec-head"><h2 id="sc-h" data-en="Showcase">作品展示</h2><span class="hint" data-en="Made with the tools in this list">用图鉴里的工具做出来的作品</span></div>
-    <div class="sc-list" id="sc-list"></div>
-  </section>
-
   <section aria-labelledby="picks-h" id="picks-sec">
     <div class="sec-head"><h2 id="picks-h" data-en="Start from your goal">按目的先挑</h2><span class="hint" data-en="Click a name to find it in the table">点名字直接在表里定位</span></div>
     <div class="picks" id="picks"></div>
   </section>
 
   <section aria-labelledby="styles-h" id="styles-sec">
-    <div class="sec-head"><h2 id="styles-h" data-en="Style index">画风索引</h2><span class="hint" data-en="Click a style to filter the table, click again to clear">点一个画风筛选下表，再点一次取消</span></div>
+    <div class="sec-head"><h2 id="styles-h" data-en="Style index">画风索引</h2><span class="hint" data-en="Click a style to see its projects in the table">点一种画风，在总表里看它的全部项目</span></div>
     <div class="styles" id="styles"></div>
   </section>
 
@@ -585,25 +592,38 @@ footer p { margin: 0; }
     <div class="styles" id="niche"></div>
   </section>
 
+  <section aria-labelledby="sc-h" id="showcase" hidden>
+    <div class="sec-head"><h2 id="sc-h" data-en="Showcase">作品展示</h2><span class="hint" data-en="Made with the tools in this list">用图鉴里的工具做出来的作品</span></div>
+    <div class="sc-list" id="sc-list"></div>
+  </section>
+
   <section aria-labelledby="table-h" id="table-sec">
     <div class="sec-head"><h2 id="table-h" data-en="All projects">项目总表</h2></div>
     <div class="toolbar">
+      <div class="seg" id="tier" role="group" aria-label="分层" data-en-aria="Tier"></div>
       <div class="search"><input id="q" type="search" placeholder="搜项目名、语言、用途，例如 Python、MV、字幕" aria-label="搜索项目" data-en-ph="Search name, language or use, e.g. Python, MV, captions" data-en-aria="Search projects"></div>
       <select id="zone" aria-label="分区" data-en-aria="Zone">
         <option value="all" data-en="All zones">全部分区</option>
         <option value="main" data-en="Main styles">主流画风</option>
         <option value="niche" data-en="Niche styles">小众画风区</option>
       </select>
+      <select id="kind" aria-label="类型" data-en-aria="Kind">
+        <option value="all" data-en="Tools and AI skills">工具和 AI 技能</option>
+        <option value="tool" data-en="Tools and libraries">只看工具和库</option>
+        <option value="ai" data-en="AI writes the code">只看 AI 写代码出片</option>
+      </select>
+      <select id="lang" aria-label="写法" data-en-aria="Written in"></select>
       <select id="sort" aria-label="排序" data-en-aria="Sort">
+        <option value="core" data-en="Core first">核心优先</option>
         <option value="stars" data-en="By stars">按星数</option>
         <option value="pushed" data-en="By latest push">按最近提交</option>
         <option value="added" data-en="Newest added">按收录时间</option>
         <option value="name" data-en="By name">按名称</option>
       </select>
-      <label class="chk"><input id="hide" type="checkbox"> <span data-en="Active only">只看活跃项目</span></label>
       <button class="active-filter" id="clear" hidden></button>
       <span class="count" id="count"></span>
     </div>
+    <p class="zone-note" id="tier-note"></p>
     <div class="table-wrap">
       <table>
         <thead><tr><th data-en="Project">项目</th><th data-en="Styles">画风</th><th data-en="Description">说明</th><th data-en="Language">写法</th><th class="num" data-en="Stars">星数</th><th data-en="Latest push">最近提交</th><th data-en="License">许可证</th></tr></thead>
@@ -611,6 +631,7 @@ footer p { margin: 0; }
       </table>
       <div class="empty" id="empty" hidden data-en="Nothing matches. Try another keyword or clear the style filter.">没有符合条件的项目，换个关键词或取消画风筛选试试。</div>
     </div>
+    <div class="rows-more" id="arch-more" hidden><button type="button" id="arch-more-btn"></button></div>
     <div class="rows-more" id="rows-more" hidden><button type="button" id="rows-more-btn"></button></div>
   </section>
 
@@ -656,8 +677,8 @@ footer p { margin: 0; }
 
   <footer>
     <p class="foot-star"><a href="__REPO_URL__" target="_blank" rel="noopener">★ <span data-en="Find this list useful? Star it on GitHub so you can find it again and more people can discover it.">觉得这份合集有用，就去 GitHub 点个 Star：收藏起来方便回来看新收录的项目，也能让更多人找到它。</span></a></p>
-    <p data-en="What gets listed: frames drawn or rendered by code, without video or image generation models, and not through 3D apps like Blender. Main styles need 1,000+ stars, or 200+ stars with a push in the last year. Niche styles need 20+ stars with a push in the last year. Projects where AI coding agents like Claude or Opus write the code for a video need 50+, and are filed by style like everything else. Archived repositories are not listed.">收录标准：画面由代码绘制或渲染，不用视频或图像生成模型，也不靠 Blender 等 3D 软件出画面。主流画风要求星数 1000 以上，或近一年仍在更新且星数 200 以上；小众画风区放宽到近一年内有更新、星数 20 以上；让 Claude / Opus 等 AI 编程助手写代码出片的项目放宽到 50 以上，照样按画风归类。已归档的仓库不收。</p>
-    <p data-en="Stars, latest push and license come from GitHub, last updated __DATE__. Status follows the latest push: within 6 months is Active, within 2 years is Slowing, older is Dormant.">星数、最近提交时间和许可证来自 GitHub，更新于 __DATE__。状态按最近一次推送计算：半年内为「活跃」，两年内为「放缓」，超过两年为「停更」。</p>
+    <p data-en="What gets listed: frames drawn or rendered by code, without video or image generation models, and not through 3D apps like Blender. Every listed project was updated within the last year. Main styles need 200+ stars, projects where AI coding agents like Claude or Opus write the code need 50+, and niche styles need 20+.">收录标准：画面由代码绘制或渲染，不用视频或图像生成模型，也不靠 Blender 等 3D 软件出画面，并且近一年有更新。主流画风要 200 星以上，让 Claude、Opus 等 AI 编程助手写代码出片的要 50 星以上，小众画风要 20 星以上。</p>
+    <p data-en="Stars, latest push and license come from GitHub, last updated __DATE__. Projects with no update in over a year move to the archive automatically, and come back when updates resume.">星数、最近提交时间和许可证来自 GitHub，更新于 __DATE__。超过一年没更新的会自动移进归档，恢复更新后自动回来。</p>
     <p data-en="&quot;See repo&quot; means GitHub couldn't detect the license. Check the license text in the repository before commercial use.">许可证写「见仓库」的，是 GitHub 没能自动识别的情况。打算商用前，请到仓库里核对许可证原文。</p>
   </footer>
 </div>
@@ -677,7 +698,8 @@ footer p { margin: 0; }
     a.addEventListener('click', e => {
       e.preventDefault();
       try { localStorage.setItem('aca-lang', a.dataset.lang); } catch (err) {}
-      location.href = location.pathname + '?lang=' + a.dataset.lang + location.hash;
+      const q = new URLSearchParams(location.search); q.set('lang', a.dataset.lang);
+      location.href = location.pathname + '?' + q + location.hash;
     });
   });
 })();
@@ -722,19 +744,41 @@ RELS.forEach(r => {
   (RELS_OF[r.to] = RELS_OF[r.to] || []).push({ other: r.from, type: r.type, reverse: true });
 });
 
-const state = { style: null, q: '', sort: 'stars', active: false, zone: 'all', relType: null, relAll: false };
-
 const esc = s => String(s).replace(/[&<>"']/g, c => ({'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;',"'":'&#39;'}[c]));
+const state = { style: null, q: '', sort: 'core', tier: 'live', zone: 'all', kind: 'all', lang: 'all', relType: null, relAll: false };
+// 「写法」原文很细（例如「React / TS」「C++ / CUDA」），筛选时归成几大类；一个项目可以同时属于几类。
+const LANGS = [
+  ['js', 'JavaScript / TypeScript', /javascript|typescript|\b(js|ts|react|vue|svelte|html|css|gsap|p5\.js|three\.js|node)\b/i],
+  ['py', 'Python', /python|jupyter/i],
+  ['glsl', L('着色器（GLSL、WGSL 等）', 'Shaders (GLSL, WGSL…)'), /glsl|wgsl|hlsl|shader|webgpu|webgl/i],
+  ['cpp', 'C / C++', /(^|[^a-z])c(\+\+)?(?![a-z#+])/i],
+  ['rust', 'Rust', /rust/i],
+  ['engine', L('游戏引擎（Unity、Godot 等）', 'Game engines (Unity, Godot…)'), /unity|godot|unreal/i],
+];
+const langsOf = p => { const t = p.lang_zh || p.lang, hit = LANGS.filter(l => l[2].test(t)).map(l => l[0]); return hit.length ? hit : ['other']; };
+DATA.forEach(p => { p._langs = langsOf(p); });
+{
+  const n = {}; DATA.forEach(p => p.tier !== 'archive' && p._langs.forEach(k => { n[k] = (n[k] || 0) + 1; }));
+  document.getElementById('lang').innerHTML = [['all', L('全部写法', 'Any language')], ...LANGS.map(l => [l[0], `${l[1]} · ${n[l[0]] || 0}`]), ['other', `${L('其他', 'Other')} · ${n.other || 0}`]]
+    .map(([v, t]) => `<option value="${v}">${esc(t)}</option>`).join('');
+}
+
 const fmtStars = n => n >= 1000 ? (n/1000).toFixed(n >= 100000 ? 0 : 1).replace(/\.0$/, '') + 'k' : String(n);
 const lic = p => p.license_display || (p.license && p.license !== 'NOASSERTION' ? p.license : L('见仓库', 'See repo'));
+// 分层在 scripts/build.py 里算好：core 核心，live 其他在更新的，archive 超过一年没更新
+const LIVE = DATA.filter(p => p.tier !== 'archive');
+const TIERS = [
+  ['core', L('核心', 'Core'), p => p.tier === 'core', L('人工挑出来的，近一年都有更新，每种画风最多 6 个。', 'Hand-picked, up to 6 per style, all updated within the last year.')],
+  ['live', L('全部在更新的', 'All active'), p => p.tier !== 'archive', L('近一年有更新的都在这里，核心项目排在前面。', 'Everything updated within the last year, core projects first.')],
+  ['archive', L('归档', 'Archive'), p => p.tier === 'archive', L('超过一年没更新，多数仍能用，适合查和学。恢复更新会自动回来。', 'No update in over a year. Most still work and are good for study. They return by themselves when updates resume.')],
+];
+const TIER = Object.fromEntries(TIERS.map(x => [x[0], x]));
 const inNiche = p => p.tags.some(t => NICHE_KEYS.has(t));
 const inMain = p => p.tags.some(t => !NICHE_KEYS.has(t));
 function status(p) {
-  if (p.archived) return ['off', L('已归档', 'Archived')];
+  if (p.tier === 'archive') return ['off', L('归档', 'Archived')];
   const d = (SNAPSHOT - Date.parse(p.pushed_at)) / 864e5;
-  if (d <= 183) return ['ok', L('活跃', 'Active')];
-  if (d <= 730) return ['slow', L('放缓', 'Slowing')];
-  return ['off', L('停更', 'Dormant')];
+  return d <= 183 ? ['ok', L('活跃', 'Active')] : ['slow', L('一年内更新', 'Within a year')];
 }
 const REL_FWD = EN
   ? { fork: 'forked from', built_on: 'built on', plugin: 'extends', official: 'official add-on for', uses: 'renders with', data: 'data from', alt: 'alternative to', pair: 'pairs with', author: 'same author as' }
@@ -750,9 +794,9 @@ function relHtml(r) {
 }
 
 document.getElementById('stats').innerHTML =
-  `<div><b>${DATA.length}</b><span>${L('个项目', 'projects')}</span></div>` +
+  `<div><b>${DATA.filter(p => p.tier === 'core').length}</b><span>${L('个核心项目', 'core projects')}</span></div>` +
   `<div><b>${MAIN.length}+${NICHE.length}</b><span>${L('种画风（主流 + 小众）', 'styles (main + niche)')}</span></div>` +
-  `<div><b>${DATA.filter(p => status(p)[0] === 'ok').length}</b><span>${L('个半年内仍在更新', 'updated in the last 6 months')}</span></div>` +
+  `<div><b>${LIVE.length}</b><span>${L('个近一年有更新', 'updated within a year')}</span></div>` +
   `<div><b>${RELS.length}</b><span>${L('条项目关系', 'relationships')}</span></div>`;
 
 if (SHOWCASE.length) {
@@ -819,8 +863,7 @@ function scBreakdown(it) {
     const time = b.t == null ? L('全片', 'Throughout') : (it.video ? `<button type="button" data-seek="${b.t}" aria-label="${L('跳到', 'Jump to')} ${mmss(b.t)}">${mmss(b.t)}</button>` : mmss(b.t));
     return `<tr>${first ? `<td class="sc-s" rowspan="${span}">${name}</td>` : ''}<td class="sc-n">${b.tools.map(r => scTool(r, it)).join(' · ')}</td><td class="sc-t">${time}</td><td class="sc-w">${esc(b.what)}</td></tr>`;
   }).join('');
-  const open = matchMedia('(max-width: 760px)').matches ? '' : ' open';
-  return `<details class="sc-break"${open}><summary>${esc(it.breakdown_title || L('用到的工具', 'Tools used'))}${it.video ? `<span class="hint">${L('点时间跳到片中位置', 'Click a time to jump there')}</span>` : ''}</summary>
+  return `<details class="sc-break"><summary>${esc(it.breakdown_title || L('用到的工具', 'Tools used'))}${it.video ? `<span class="hint">${L('点时间跳到片中位置', 'Click a time to jump there')}</span>` : ''}</summary>
     <table class="sc-table"><thead><tr><th>${L('画风', 'Style')}</th><th>${L('工具', 'Tools')}</th><th>${L('片中位置', 'At')}</th><th>${L('这段怎么做的', "How it's used")}</th></tr></thead><tbody>${body}</tbody></table></details>`;
 }
 
@@ -856,14 +899,14 @@ document.getElementById('picks').innerHTML = PICKS.map(pk =>
 
 function styleCards(group) {
   return group.map(s => {
-    const ps = DATA.filter(p => p.tags.includes(s.key)).sort((a,b) => b.stars - a.stars);
-    const top = ps.slice(0, 8).map(p => esc(p.name)).join(' · ') + (ps.length > 8 ? L(` 等 ${ps.length} 个`, ` and ${ps.length - 8} more`) : '');
+    const ps = LIVE.filter(p => p.tags.includes(s.key));
+    const top = FEATURED[s.key].slice(0, 3).map(r => esc(BYREPO[r].name)).join(' · ');
     return `<button class="style" data-style="${s.key}" aria-pressed="false">
       <canvas width="480" height="192" data-swatch="${s.key}" aria-hidden="true"></canvas>
       <span class="body">
         <span class="top"><span class="nm">${esc(s.name)}</span><span class="ct">${ps.length}${L(' 个', '')}</span></span>
         <span class="look">${esc(s.look)}</span>
-        <span class="who">${top}</span>
+        <span class="who"><span class="lbl">${L('先看', 'Try')}</span> ${top}</span>
       </span>
     </button>`;
   }).join('');
@@ -872,7 +915,7 @@ const stylesEl = document.getElementById('styles');
 const nicheEl = document.getElementById('niche');
 stylesEl.innerHTML = styleCards(MAIN);
 nicheEl.innerHTML = styleCards(NICHE);
-document.getElementById('niche-count').textContent = L(`${NICHE.length} 种画风 · ${DATA.filter(inNiche).length} 个项目`, `${NICHE.length} styles · ${DATA.filter(inNiche).length} projects`);
+document.getElementById('niche-count').textContent = L(`${NICHE.length} 种画风 · ${LIVE.filter(inNiche).length} 个在更新的项目`, `${NICHE.length} styles · ${LIVE.filter(inNiche).length} active projects`);
 
 const rowsEl = document.getElementById('rows');
 const HAY = new Map();
@@ -887,7 +930,7 @@ function matches(p, q) {
   return hay.includes(q);
 }
 // 总表分批渲染：先出 ROW_PAGE 行，滚到表尾附近再接着补，避免一次塞进上万个节点
-const ROW_PAGE = 60;
+const ROW_PAGE = 60, ROW_AUTO = 120;  // 自动补到 120 行为止，再往下要点按钮，这样表格后面的图谱也滚得到
 let rowList = [], rowShown = 0;
 const moreEl = document.getElementById('rows-more');
 const moreBtn = document.getElementById('rows-more-btn');
@@ -901,28 +944,39 @@ function moreRows(all) {
 }
 moreBtn.addEventListener('click', () => moreRows(false));
 if ('IntersectionObserver' in window) {
-  new IntersectionObserver(es => { if (es.some(e => e.isIntersecting) && rowShown < rowList.length) moreRows(false); }, { rootMargin: '700px 0px' }).observe(moreEl);
+  new IntersectionObserver(es => { if (es.some(e => e.isIntersecting) && rowShown < rowList.length && rowShown < ROW_AUTO) moreRows(false); }, { rootMargin: '700px 0px' }).observe(moreEl);
 }
 function render() {
   const q = state.q.trim().toLowerCase();
-  let list = DATA.filter(p => {
+  const hit = p => {
     if (state.style && !p.tags.includes(state.style)) return false;
     if (state.zone === 'main' && !inMain(p)) return false;
     if (state.zone === 'niche' && !inNiche(p)) return false;
-    if (state.active && status(p)[0] !== 'ok') return false;
+    if (state.kind !== 'all' && !!p.agent !== (state.kind === 'ai')) return false;
+    if (state.lang !== 'all' && !p._langs.includes(state.lang)) return false;
     return matches(p, q);
-  });
-  if (state.sort === 'stars') list.sort((a,b) => b.stars - a.stars);
+  };
+  const pool = DATA.filter(hit);
+  const list = pool.filter(TIER[state.tier][2]);
+  if (state.sort === 'core') list.sort((a,b) => (b.tier === 'core') - (a.tier === 'core') || b.stars - a.stars);
+  else if (state.sort === 'stars') list.sort((a,b) => b.stars - a.stars);
   else if (state.sort === 'pushed') list.sort((a,b) => b.pushed_at.localeCompare(a.pushed_at) || b.stars - a.stars);
   else if (state.sort === 'added') list.sort((a,b) => (b.added || '').localeCompare(a.added || '') || b.stars - a.stars);
   else list.sort((a,b) => a.name.localeCompare(b.name, L('zh', 'en')));
 
   rowList = list; rowShown = 0; rowsEl.innerHTML = ''; moreRows(false);
   document.getElementById('empty').hidden = list.length > 0;
-  document.getElementById('count').textContent = `${L('显示', 'Showing')} ${list.length} / ${DATA.length}`;
+  document.getElementById('count').textContent = L(`${list.length} 个`, `${list.length} projects`);
+  document.getElementById('tier').innerHTML = TIERS.map(([k, name, fn]) => `<button type="button" data-tier="${k}" aria-pressed="${state.tier === k}">${name} ${pool.filter(fn).length}</button>`).join('');
+  document.getElementById('tier-note').textContent = TIER[state.tier][3];
+  // 筛选或搜索时，归档里也有符合的就提示一句，免得以为没收录
+  const inArch = state.tier === 'archive' ? 0 : pool.filter(TIER.archive[2]).length;
+  document.getElementById('arch-more').hidden = !(inArch && (q || state.style));
+  document.getElementById('arch-more-btn').textContent = L(`归档里还有 ${inArch} 个符合的`, `${inArch} more in the archive`);
   const clear = document.getElementById('clear');
-  clear.hidden = !state.style;
-  if (state.style) clear.textContent = `${L('画风：', 'Style: ')}${SMAP[state.style].name}  ✕`;
+  const narrowed = state.style || state.zone !== 'all' || state.kind !== 'all' || state.lang !== 'all' || q;
+  clear.hidden = !narrowed;
+  if (narrowed) clear.textContent = (state.style ? `${L('画风：', 'Style: ')}${SMAP[state.style].name}` : L('清除筛选', 'Clear filters')) + '  ✕';
   document.querySelectorAll('.style').forEach(b => b.setAttribute('aria-pressed', String(b.dataset.style === state.style)));
   renderRels();
 }
@@ -933,7 +987,7 @@ function rowHtml(p) {
     const all = RELS_OF[p.repo] || [];
     const rs = all.slice(0, 5).map(relHtml).join('') + (all.length > 5 ? `<span class="lbl">${L(`等 ${all.length} 条关系`, `${all.length} relationships in all`)}</span>` : '');
     return `<tr id="p-${esc(p.repo.replace('/', '__'))}">
-      <td class="c-name"><a href="${url}" target="_blank" rel="noopener">${esc(p.name)}</a>${NEWEST.has(p.repo) ? `<span class="new-tag" title="${esc(L(`${p.added} 新收录`, `Added ${p.added}`))}">${L('新', 'New')}</span>` : ''}<span class="repo">${esc(p.repo)}</span></td>
+      <td class="c-name"><a href="${url}" target="_blank" rel="noopener">${esc(p.name)}</a>${NEWEST.has(p.repo) ? `<span class="new-tag" title="${esc(L(`${p.added} 新收录`, `Added ${p.added}`))}">${L('新', 'New')}</span>` : ''}${p.tier === 'core' ? `<span class="core-tag">${L('核心', 'Core')}</span>` : ''}<span class="repo">${esc(p.repo)}</span></td>
       <td class="c-tags"><div class="tags">${tags}</div></td>
       <td class="c-desc"><p class="desc">${esc(p.desc)}</p><p class="use">${L('适合：', 'Good for: ')}${esc(p.use)}</p>${p.note ? `<p class="note">${L('注意：', 'Note: ')}${esc(p.note)}</p>` : ''}${rs ? `<p class="rels">${rs}</p>` : ''}</td>
       <td class="c-lang">${esc(p.lang)}</td>
@@ -972,13 +1026,20 @@ document.getElementById('rel-more-btn').addEventListener('click', () => { state.
 
 const smooth = () => matchMedia('(prefers-reduced-motion: reduce)').matches ? 'auto' : 'smooth';
 const toTable = () => document.getElementById('table-sec').scrollIntoView({behavior: smooth(), block: 'start'});
+// 从别处跳进总表时，先把筛选都清掉，免得被之前选过的条件挡住
+function resetFilters() {
+  Object.assign(state, { style: null, zone: 'all', kind: 'all', lang: 'all', tier: 'live' });
+  ['zone', 'kind', 'lang'].forEach(id => { document.getElementById(id).value = 'all'; });
+}
 function setStyle(key, scroll) {
+  if (scroll && state.style !== key) resetFilters();
   state.style = state.style === key ? null : key;
   render();
   if (scroll && state.style) toTable();
 }
 function findRepo(repo) {
-  state.style = null; state.zone = 'all'; document.getElementById('zone').value = 'all';
+  resetFilters();
+  if (BYREPO[repo] && BYREPO[repo].tier === 'archive') state.tier = 'archive';
   state.q = repo; document.getElementById('q').value = repo; document.getElementById('tb-q').value = repo; render(); toTable();
 }
 document.addEventListener('click', e => {
@@ -986,9 +1047,9 @@ document.addEventListener('click', e => {
   const t = e.target.closest('.tag'); if (t) { setStyle(t.dataset.style, false); return; }
   const f = e.target.closest('[data-find]'); if (f) { findRepo(f.dataset.find); return; }
   const z = e.target.closest('[data-zone-link]');
-  if (z) { e.preventDefault(); state.style = null; state.zone = z.dataset.zoneLink; document.getElementById('zone').value = state.zone; render(); toTable(); }
+  if (z) { e.preventDefault(); resetFilters(); state.zone = z.dataset.zoneLink; document.getElementById('zone').value = state.zone; render(); toTable(); }
 });
-document.getElementById('clear').addEventListener('click', () => { state.style = null; render(); });
+document.getElementById('clear').addEventListener('click', () => { resetFilters(); state.q = ''; document.getElementById('q').value = ''; document.getElementById('tb-q').value = ''; render(); });
 const qEl = document.getElementById('q'), tbq = document.getElementById('tb-q');
 let qTimer = 0;
 function setQuery(v, from) {
@@ -1021,7 +1082,11 @@ if ('IntersectionObserver' in window) {
 }
 document.getElementById('sort').addEventListener('change', e => { state.sort = e.target.value; render(); });
 document.getElementById('zone').addEventListener('change', e => { state.zone = e.target.value; render(); });
-document.getElementById('hide').addEventListener('change', e => { state.active = e.target.checked; render(); });
+['kind', 'lang'].forEach(id => document.getElementById(id).addEventListener('change', e => { state[id] = e.target.value; render(); }));
+document.getElementById('tier').addEventListener('click', e => { const b = e.target.closest('[data-tier]'); if (b) { state.tier = b.dataset.tier; render(); } });
+document.getElementById('arch-more-btn').addEventListener('click', () => { state.tier = 'archive'; render(); toTable(); });
+// 分享链接：?style=math 直接筛好这种画风，?tier=archive 直接看归档，各画风的分页会链到这里
+{ const k = new URLSearchParams(location.search).get('style'); if (SMAP[k]) state.style = k; const r = new URLSearchParams(location.search).get('tier'); if (TIER[r]) state.tier = r; }
 render();
 
 /* ---------- style swatches: each one a tiny procedural sample of the look ---------- */
@@ -1044,6 +1109,25 @@ function wobble(c, pts, r, amp) {
   }
 }
 const SW = {
+  // three.js 出片通道的样图：和 3D 转盘里那扇门一样，线框二十面体加一条通道。只给 README 用（render_swatches.py 导出）
+  threejs(c) {
+    fill(c, '#0B1020');
+    const g = c.createRadialGradient(120, 48, 4, 120, 48, 90); g.addColorStop(0, 'rgba(90,150,255,.42)'); g.addColorStop(1, 'rgba(90,150,255,0)');
+    c.fillStyle = g; c.fillRect(0, 0, W, H);
+    c.lineWidth = 1;
+    for (let i = 0; i < 6; i++) { const k = Math.pow(.72, i), w = 232 * k, h = 90 * k; c.strokeStyle = `rgba(140,185,255,${.75 - i * .1})`; c.strokeRect(120 - w / 2, 48 - h / 2, w, h); }
+    [[-1, -1], [1, -1], [1, 1], [-1, 1]].forEach(([a, b]) => { c.strokeStyle = 'rgba(140,185,255,.3)'; c.beginPath(); c.moveTo(120 + a * 116, 48 + b * 45); c.lineTo(120 + a * 22, 48 + b * 9); c.stroke(); });
+    const t = (1 + Math.sqrt(5)) / 2, v = [];
+    [-1, 1].forEach(a => [-t, t].forEach(b => v.push([0, a, b], [a, b, 0], [b, 0, a])));
+    const R = 15, rot = ([x, y, z]) => { const a = .5, b = .42; const x1 = x * Math.cos(a) + z * Math.sin(a), z1 = z * Math.cos(a) - x * Math.sin(a); return [x1, y * Math.cos(b) - z1 * Math.sin(b), z1 * Math.cos(b) + y * Math.sin(b)]; };
+    const q = v.map(rot);
+    c.fillStyle = '#0B1020'; c.beginPath(); c.arc(120, 48, R * 1.75, 0, 7); c.fill(); c.fillStyle = 'rgba(70,130,255,.28)'; c.fill();
+    for (let i = 0; i < 12; i++) for (let j = i + 1; j < 12; j++) {
+      if (Math.abs(Math.hypot(v[i][0] - v[j][0], v[i][1] - v[j][1], v[i][2] - v[j][2]) - 2) > .01) continue;
+      const near = (q[i][2] + q[j][2]) / 2; c.strokeStyle = `rgba(190,220,255,${near > 0 ? .95 : .32})`; c.lineWidth = near > 0 ? 1.5 : .9;
+      c.beginPath(); c.moveTo(120 + q[i][0] * R, 48 + q[i][1] * R); c.lineTo(120 + q[j][0] * R, 48 + q[j][1] * R); c.stroke();
+    }
+  },
   math(c) {
     fill(c, '#1C1E24');
     c.strokeStyle = '#2A2E37'; c.lineWidth = 1;
@@ -1569,10 +1653,10 @@ if (document.fonts && document.fonts.ready) document.fonts.ready.then(() => draw
 // 3D 入口（页面末尾的 module 脚本）从这里拿数据和工具函数
 window.ACA = { REPO_URL: '__REPO_URL__', DATA, STYLES, MAIN, NICHE, SMAP, BYREPO, FEATURED, LATEST, CHANNELS, EN, L,
   // 特别通道里的按钮：在总表里搜这个关键词
-  showQuery(q) { state.style = null; state.zone = 'all'; document.getElementById('zone').value = 'all'; state.sort = 'stars'; document.getElementById('sort').value = 'stars'; setQuery(q); render(); toTable(); }, esc, fmtStars, status, swatchCanvas, TEXT_SWATCHES,
+  showQuery(q) { resetFilters(); state.sort = 'stars'; document.getElementById('sort').value = 'stars'; setQuery(q); render(); toTable(); }, esc, fmtStars, status, swatchCanvas, TEXT_SWATCHES,
   // 「最新更新」窗口里的按钮：总表按收录时间（或最近提交）排，清掉画风筛选
-  showLatest(by) { state.style = null; state.zone = 'all'; state.sort = by; document.getElementById('zone').value = 'all'; document.getElementById('sort').value = by; render(); toTable(); },
-  showStyle(key) { state.style = key; state.zone = 'all'; document.getElementById('zone').value = 'all'; render(); toTable(); } };
+  showLatest(by) { resetFilters(); state.sort = by; document.getElementById('sort').value = by; render(); toTable(); },
+  showStyle(key) { resetFilters(); state.style = key; render(); toTable(); } };
 
 /* ---------- relationship graph ----------
    D3 只在图谱快滚进视野时才加载，首屏不再等它。initGraphNow() 也可以直接调用（导出图片的脚本会用）。 */

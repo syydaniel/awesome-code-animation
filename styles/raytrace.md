@@ -1,0 +1,32 @@
+[← 回到图鉴首页](../README.md#index) · [English](raytrace.en.md)
+
+# 写实光追 · Path Tracing
+
+<img src="../assets/styles/raytrace.png" alt="写实光追" width="420">
+
+> 物理正确的光线反弹，柔和阴影、焦散和景深
+
+4 个在更新的项目 · [在网页版里筛选这种画风](https://syydaniel.github.io/awesome-code-animation/?lang=zh&style=raytrace#table-sec) · 相近的画风：[3D 渲染](3d.md)、[着色器 · 迷幻光影](shader.md)
+
+## 核心：先用这几个
+
+| 项目 | 能做什么 | 写法和许可证 | 星数 | 更新 |
+| --- | --- | --- | ---: | --- |
+| **[three-gpu-pathtracer](https://github.com/gkjohnson/three-gpu-pathtracer)** | three.js 的 GPU 路径追踪渲染器，让网页 3D 场景有真实的光照、反射和景深。<br><sub>适合：写实渲染 · 也在：[3D 渲染](../styles/3d.md)</sub> | JavaScript<br><sub>MIT</sub> | 2.2k | 2026‑12 |
+| **[Mitsuba 3](https://github.com/mitsuba-renderer/mitsuba3)** | 研究级物理渲染器，用 Python 脚本搭场景、渲染逐帧动画。<br><sub>适合：写实渲染 · 也在：[3D 渲染](../styles/3d.md)</sub> | C++ / Python<br><sub>见仓库</sub> | 3.1k | 2026‑12 |
+| **[mutracer](https://github.com/pissang/mutracer)** | ECharts 作者之一写的 WebGPU 物理渲染路径追踪器。<br><sub>适合：写实渲染 · 也在：[3D 渲染](../styles/3d.md)</sub> | TypeScript / WebGPU<br><sub>MIT</sub> | 272 | 2026‑12 |
+| **[retrace.gl](https://github.com/stasilo/retrace.gl)** | 用代码定义有向距离场 CSG 形体，光线追踪渲染后可以导出。<br><sub>适合：光追 3D · 也在：[着色器 · 迷幻光影](../styles/shader.md)、[3D 渲染](../styles/3d.md)</sub> | JavaScript<br><sub>GPL-3.0</sub> | 197 | 2026‑10 |
+
+<sub>许可证写「见仓库」的，是 GitHub 没能自动识别，商用前请到仓库里核对原文。</sub>
+
+## 想换工具：这些可以互相替换
+
+- [mutracer](https://github.com/pissang/mutracer) ↔ [three-gpu-pathtracer](https://github.com/gkjohnson/three-gpu-pathtracer)：都在网页里做路径追踪
+
+## 归档
+
+另有 3 个超过一年没更新的，放在[归档](../lists/archive.md)里：[Yocto/GL](https://github.com/xelatihy/yocto-gl)、[GLSL-PathTracer](https://github.com/knightcrawler25/GLSL-PathTracer)、[ToyPathTracer](https://github.com/aras-p/ToyPathTracer)。
+
+---
+
+← [几何重构 · 低多边形](geo.md) · [画风索引](../README.md#index) · [星空 · 宇宙](space.md) →

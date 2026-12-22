@@ -1,0 +1,28 @@
+[← 回到图鉴首页](../README.md#index) · [English](scope.en.md)
+
+# 示波器 · 矢量光线 · Oscilloscope & Vector
+
+<img src="../assets/styles/scope.png" alt="示波器 · 矢量光线" width="420">
+
+> 示波器上发光的矢量线，图形和声音互相转换
+
+3 个在更新的项目 · [在网页版里筛选这种画风](https://syydaniel.github.io/awesome-code-animation/?lang=zh&style=scope#table-sec) · 相近的画风：[音乐可视化](audio.md)、[ASCII · 终端](ascii.md)
+
+## 核心：先用这几个
+
+| 项目 | 能做什么 | 写法和许可证 | 星数 | 更新 |
+| --- | --- | --- | ---: | --- |
+| **[osci-render](https://github.com/jameshball/osci-render)** | 在示波器上画图形的合成器插件：图形变成声音，声音在示波器上又还原成发光的矢量线。<br><sub>适合：示波器音乐 · MV · 也在：[音乐可视化](../styles/audio.md)</sub> | C++ / Lua<br><sub>GPL-3.0</sub> | 750 | 2026‑12 |
+| **[scope-tui](https://github.com/alemidev/scope-tui)** | 终端里的示波器、矢量示波器和频谱仪，用字符画出波形。<br><sub>适合：终端示波器 · 也在：[ASCII · 终端](../styles/ascii.md)、[音乐可视化](../styles/audio.md)</sub> | Rust（命令行）<br><sub>MIT</sub> | 779 | 2026‑12 |
+| **[Oscillody](https://github.com/Akosmo/Oscillody)** | 示波器风格的音频可视化软件：最多导入 4 条分轨，实时画出波形，调好样式后直接导出视频。<br><sub>适合：示波器波形 · 音乐可视化 · 也在：[音乐可视化](../styles/audio.md)</sub> | GDScript（Godot）<br><sub>GPL-3.0</sub> | 57 | 2026‑12 |
+
+<sub>许可证写「见仓库」的，是 GitHub 没能自动识别，商用前请到仓库里核对原文。</sub>
+
+## 想换工具：这些可以互相替换
+
+- [osci-render](https://github.com/jameshball/osci-render) ↔ [scope-tui](https://github.com/alemidev/scope-tui)：都和示波器画面有关；osci-render 负责画，scope-tui 负责看
+- [Oscillody](https://github.com/Akosmo/Oscillody) ↔ [osci-render](https://github.com/jameshball/osci-render)：同样做示波器风格的音频画面
+
+---
+
+← [汉字 · 手写笔画](hanzi.md) · [画风索引](../README.md#index) · [绘图仪 · 单线画](plotter.md) →

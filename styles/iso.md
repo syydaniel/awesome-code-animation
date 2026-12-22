@@ -1,0 +1,41 @@
+[← 回到图鉴首页](../README.md#index) · [English](iso.en.md)
+
+# 等距 · 体素 · Isometric & Voxel
+
+<img src="../assets/styles/iso.png" alt="等距 · 体素" width="420">
+
+> 等距视角的积木、体素地形和小人
+
+7 个在更新的项目 · [在网页版里筛选这种画风](https://syydaniel.github.io/awesome-code-animation/?lang=zh&style=iso#table-sec) · 相近的画风：[扁平 MG 动效](mg.md)、[3D 渲染](3d.md)、[程序化生成 · 波函数坍缩](procgen.md)
+
+## 核心：先用这几个
+
+| 项目 | 能做什么 | 写法和许可证 | 星数 | 更新 |
+| --- | --- | --- | ---: | --- |
+| **[hairline](https://github.com/lucasmarkes/hairline)** | 会跟随鼠标转动的等距线条人物和物件，React 和原生网页都能用。<br><sub>适合：网页动效 · 也在：[扁平 MG 动效](../styles/mg.md)</sub> | TypeScript<br><sub>MIT</sub> | 5.2k | 2026‑11 |
+| **[heerich](https://github.com/meodai/heerich)** | 把 3D 体素场景渲染成 SVG 的小引擎，支持布尔运算和斜轴、透视相机，不用 WebGL。<br><sub>适合：体素插画 · 也在：[3D 渲染](../styles/3d.md)</sub> | JavaScript<br><sub>MIT</sub> | 642 | 2026‑11 |
+| **[Bonsai](https://github.com/scallyw4g/bonsai)** | 程序化生成的体素引擎，地形和建筑都由代码长出来。<br><sub>适合：程序化体素 · 也在：[程序化生成 · 波函数坍缩](../styles/procgen.md)、[3D 渲染](../styles/3d.md)</sub> | C<br><sub>WTFPL</sub> | 1.5k | 2026‑12 |
+| **[isometric](https://github.com/elchininet/isometric)** | 用 SVG 画等距投影的轻量库，矩形、圆、路径和文字都能放到等距平面上，还能加 SVG 动画。<br><sub>适合：等距插图 · SVG 动画</sub> | TypeScript<br><sub>Apache-2.0</sub> | 258 | 2026‑12 |
+
+## 其他在更新的工具 · 1
+
+| 项目 | 能做什么 | 写法和许可证 | 星数 | 更新 |
+| --- | --- | --- | ---: | --- |
+| **[MarkovJunior](https://github.com/mxgmn/MarkovJunior)** | 同作者的程序化生成语言，用重写规则逐步长出迷宫、城市、体素建筑，附 153 个示例动画。<br><sub>适合：程序化生成 · 也在：[程序化生成 · 波函数坍缩](../styles/procgen.md)、[像素 · 复古](../styles/pixel.md)</sub> | C#<br><sub>MIT</sub> | 8.7k | 2026‑03 |
+
+## 让 AI 写代码的技能和作品 · 2
+
+| 项目 | 能做什么 | 写法和许可证 | 星数 | 更新 |
+| --- | --- | --- | ---: | --- |
+| **[SeeCode](https://github.com/Aryanutkarsh/SeeCode)** | 用一小段 JSON 生成可以探索的动画示意图，给 Claude 等编程助手讲解代码结构用。<br><sub>适合：代码讲解图 · 也在：[代码演示风](../styles/code.md)</sub> | JavaScript<br><sub>MIT</sub> | 1.3k | 2026‑11 |
+| **[iso-figure](https://github.com/MrBongoC/ai-iso-skill)** | Claude 技能：说出一个物件，得到一个 HTML 文件，里面是细线等距图，按下零件会动、会出数字或声音。<br><sub>适合：等距插图 · 交互动画 · 也在：[扁平 MG 动效](../styles/mg.md)</sub> | SVG / 技能<br><sub>MIT</sub> | 409 | 2026‑10 |
+
+<sub>许可证写「见仓库」的，是 GitHub 没能自动识别，商用前请到仓库里核对原文。</sub>
+
+## 归档
+
+另有 4 个超过一年没更新的，放在[归档](../lists/archive.md)里：[Zdog](https://github.com/metafizzy/zdog)、[VoxelSpace](https://github.com/s-macke/VoxelSpace)、[Isomer](https://github.com/jdan/isomer)、[obelisk.js](https://github.com/nosir/obelisk.js)。
+
+---
+
+← [分形 · 混沌 · 数学艺术](fractal.md) · [画风索引](../README.md#index) · [科幻 HUD · 赛博界面](scifi.md) →

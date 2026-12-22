@@ -1,0 +1,35 @@
+[← Back to the list](../README.en.md#index) · [Chinese version](dither.md)
+
+# Dither & 1-bit
+
+<img src="../assets/styles/dither.png" alt="Dither & 1-bit" width="420">
+
+> Black-and-white dither dots, with an old Mac and Return of the Obra Dinn feel
+
+6 active projects · [Filter this style on the web version](https://syydaniel.github.io/awesome-code-animation/?lang=en&style=dither#table-sec) · Close to: [Pixel & Retro](pixel.en.md), [Shaders & Psychedelic](shader.en.md), [3D](3d.en.md)
+
+## Core: start with these
+
+| Project | What it does | Written in, license | Stars | Updated |
+| --- | --- | --- | ---: | --- |
+| **[Dithering Shader](https://github.com/niccolofanton/dithering-shader)** | Real-time Bayer dithering post-processing effect for React Three Fiber, turning 3D scenes into a retro dithered look.<br><sub>Good for: 3D post-processing · Also in: [3D](../styles/3d.en.md), [Shaders & Psychedelic](../styles/shader.en.md)</sub> | React / TS<br><sub>MIT</sub> | 302 | 2026‑09 |
+| **[hitherdither](https://github.com/hbldh/hitherdither)** | Python dithering algorithm library with support for arbitrary palettes. For limited-color pixel looks and retro print textures.<br><sub>Good for: Dithering assets · Also in: [Pixel & Retro](../styles/pixel.en.md)</sub> | Python<br><sub>MIT</sub> | 261 | 2026‑12 |
+| **[ditherwave](https://github.com/sahilsaini5/ditherwave)** | WebGL2 dithering component under 8KB: Bayer, halftone, ASCII, and error diffusion.<br><sub>Good for: Web effects · Also in: [Shaders & Psychedelic](../styles/shader.en.md)</sub> | React / WebGL2<br><sub>MIT</sub> | 92 | 2026‑04 |
+| **[Dither Guy](https://github.com/manoelpiovesan/dither-guy)** | An open-source alternative to Dither Boy: applies Bayer, Floyd-Steinberg and other dithering to images and video for a low-colour retro display look.<br><sub>Good for: Dithering · Retro look · Also in: [Pixel & Retro](../styles/pixel.en.md)</sub> | Python<br><sub>GPL-3.0</sub> | 283 | 2026‑11 |
+
+## Skills and films where AI writes the code · 2
+
+| Project | What it does | Written in, license | Stars | Updated |
+| --- | --- | --- | ---: | --- |
+| **[Diorama](https://github.com/sloemo01/diorama)** | A playbook for AI coding agents to build three.js dioramas: tiny people with joint animation, a 64-colour ordered-dither pixel look by default, or stroked toon.<br><sub>Good for: Miniature scene clips · Also in: [3D](../styles/3d.en.md), [Pixel & Retro](../styles/pixel.en.md)</sub><br><sub>⚠️ By default mixes commercially licensed 3D assets with hand-built geometry; sources are recorded in the repo.</sub> | JavaScript (three.js)<br><sub>MIT</sub> | 833 | 2026‑11 |
+| **[gbro Collage Info Animation](https://github.com/pyang5166/gbro-collage-info)** | Skill for halftone paper-collage infographic animations, generated segment by segment from a talking-head script. No image models.<br><sub>Good for: Infographic animation · Also in: [Riso & Paper Collage](../styles/riso.en.md)</sub> | HTML / CSS / GSAP<br><sub>MIT</sub> | 59 | 2026‑08 |
+
+<sub>"See repo" means GitHub couldn't detect the license, so check the repository before commercial use.</sub>
+
+## Archive
+
+1 more with no update in over a year, kept in the [archive](../lists/archive.en.md): [Dither3D](https://github.com/runevision/Dither3D).
+
+---
+
+← [Plotter & Line Art](plotter.en.md) · [Style index](../README.en.md#index) · [Riso & Paper Collage](riso.en.md) →

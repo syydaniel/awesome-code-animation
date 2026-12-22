@@ -33,7 +33,7 @@ function gateway() {
   const THREE_URL = 'https://cdn.jsdelivr.net/npm/three@0.178.0/build/three.module.min.js';
   const ORDER = [...MAIN, ...NICHE];
   const COUNT = {};
-  DATA.forEach(p => p.tags.forEach(t => { COUNT[t] = (COUNT[t] || 0) + 1; }));
+  DATA.forEach(p => p.tier !== 'archive' && p.tags.forEach(t => { COUNT[t] = (COUNT[t] || 0) + 1; }));  // 归档的不算
   const picksOf = key => (FEATURED[key] || []).map(r => BYREPO[r]).filter(Boolean);
   // 「最新更新」窗口借用展厅的位置，用一个不会和画风撞名的 key
   const LKEY = '__latest', NEW_C = '#7CF0B0';
@@ -161,7 +161,7 @@ function gateway() {
         <div class="gw-nav"><button type="button" data-go="${prev.key}" aria-label="${esc(L('上一个画风：', 'Previous style: ') + prev.name)}">‹</button><button type="button" data-go="${next.key}" aria-label="${esc(L('下一个画风：', 'Next style: ') + next.name)}">›</button><button type="button" data-close aria-label="${L('关闭展厅', 'Close gallery')}">✕</button></div></div>
       <h2 tabindex="-1"><i style="background:${s.color};color:${s.color}"></i>${esc(s.name)}</h2>
       <p class="gw-look">${esc(s.look)}</p>
-      <p class="gw-k">${L(`精品 ${ps.length} 个 · 这种画风共收录 ${n} 个`, `${ps.length} picks · ${n} listed in this style`)}</p>
+      <p class="gw-k">${L(`核心 ${ps.length} 个 · 这种画风在更新的共 ${n} 个`, `${ps.length} core · ${n} active in this style`)}</p>
       <ol class="gw-picks">${items}</ol>
       <button type="button" class="gw-all" data-all="${key}">${L(`在总表里看全部 ${n} 个 →`, `See all ${n} in the table →`)}</button>
       ${starCta()}`;

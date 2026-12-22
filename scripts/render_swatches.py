@@ -31,7 +31,8 @@ BANNER_JS = r"""
   c.fillStyle = '#93A5FF'; c.font = '500 22px "IBM Plex Mono", monospace'; c.fillText(EN ? 'Indexed by visual style' : 'Awesome Code Animation', 56, 142);
   c.fillStyle = '#9AA1B0'; c.font = '400 18px "PingFang SC", "Noto Sans SC", "Microsoft YaHei", sans-serif';
   const nNiche = STYLES.filter(s => s.zone === 'niche').length;
-  c.fillText(EN ? `${DATA.length} open-source projects for animation and music videos made with code · ${STYLES.length - nNiche} main styles + ${nNiche} niche styles` : `用代码做动画和 MV 的 ${DATA.length} 个开源项目 · ${STYLES.length - nNiche} 种主流画风 + ${nNiche} 种小众画风 · ${RELS.length} 条项目关系`, 56, 176);
+  // 横幅是图片，不会跟着每周的数据更新，所以这里不写项目数
+  c.fillText(EN ? `Pick the look you want, find the code that makes it · ${STYLES.length - nNiche} main styles + ${nNiche} niche styles` : `想要什么画风，就找得到用什么代码做 · ${STYLES.length - nNiche} 种主流画风 + ${nNiche} 种小众画风`, 56, 176);
   STYLES.forEach((s, i) => {
     const src = document.querySelector(`canvas[data-swatch="${s.key}"]`);
     const x = x0 + (i % cols) * (cw + gap), y = y0 + Math.floor(i / cols) * (ch + gap);
@@ -67,6 +68,9 @@ def render(browser, lang):
             continue
         url = page.eval_on_selector(f'canvas[data-swatch="{key}"]', "el => el.toDataURL('image/png')")
         save(url, OUT / "styles" / f"{key}{suffix}.png")
+    if lang == "zh":  # 特别通道的样图，网页上只在 3D 转盘里出现，README 的格子要用
+        for ch in page.evaluate("CHANNELS.map(c => c.key)"):
+            save(page.evaluate("k => swatchCanvas(k, 480, 192).toDataURL('image/png')", ch), OUT / "styles" / f"{ch}.png")
     save(page.evaluate(BANNER_JS), OUT / f"banner{suffix}.png")
     page.evaluate("window.initGraphNow && initGraphNow()")  # 图谱默认滚到附近才加载，导出时直接启动
     page.wait_for_function("window.__graph !== undefined", timeout=20000)
