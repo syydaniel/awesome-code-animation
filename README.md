@@ -8,7 +8,7 @@
 
 一共 38 种画风。每种里我最推荐的几个叫「核心」，排在最前面，一年没更新的会挪到归档。
 
-[![Awesome](https://awesome.re/badge.svg)](https://awesome.re) [![GitHub Stars](https://img.shields.io/github/stars/syydaniel/awesome-code-animation?style=social)](https://github.com/syydaniel/awesome-code-animation) ![核心](https://img.shields.io/badge/%E6%A0%B8%E5%BF%83-174-BD3620) ![近一年有更新](https://img.shields.io/badge/%E8%BF%91%E4%B8%80%E5%B9%B4%E6%9C%89%E6%9B%B4%E6%96%B0-496-1E8A4B) ![归档](https://img.shields.io/badge/%E5%BD%92%E6%A1%A3-72-8A8F98) ![数据更新](https://img.shields.io/badge/%E6%95%B0%E6%8D%AE%E6%9B%B4%E6%96%B0-2026--12--21-5B6273)
+[![Awesome](https://awesome.re/badge.svg)](https://awesome.re) [![GitHub Stars](https://img.shields.io/github/stars/syydaniel/awesome-code-animation?style=social)](https://github.com/syydaniel/awesome-code-animation) ![核心](https://img.shields.io/badge/%E6%A0%B8%E5%BF%83-174-BD3620) ![近一年有更新](https://img.shields.io/badge/%E8%BF%91%E4%B8%80%E5%B9%B4%E6%9C%89%E6%9B%B4%E6%96%B0-496-1E8A4B) ![归档](https://img.shields.io/badge/%E5%BD%92%E6%A1%A3-72-8A8F98) ![数据更新](https://img.shields.io/badge/%E6%95%B0%E6%8D%AE%E6%9B%B4%E6%96%B0-2026--12--28-5B6273)
 
 **[打开网页版](https://syydaniel.github.io/awesome-code-animation/?lang=zh)** · [English](README.en.md) · [推荐项目](https://github.com/syydaniel/awesome-code-animation/issues/new/choose)
 
@@ -79,7 +79,7 @@
 
 ## 最新收录
 
-**2026-12-22**：[Papercraft (xikhar)](https://github.com/xikhar/papercraft) · [cinecode](https://github.com/sarpstar/cinecode) · [Burn My Windows](https://github.com/Schneegans/Burn-My-Windows) · [ply2d](https://github.com/danielwh2/ply2d) · [vork](https://github.com/voyager-so/vork) · [ModernGL](https://github.com/moderngl/moderngl) · [GLSL Studies](https://github.com/gokayfem/glsl-studies) · [THREE.js PathTracing Renderer](https://github.com/erichlof/THREE.js-PathTracing-Renderer)，等 83 个。[更早的和最近有更新的](https://syydaniel.github.io/awesome-code-animation/?lang=zh#latest)
+**2026-12-22**：[Papercraft (xikhar)](https://github.com/xikhar/papercraft) · [cinecode](https://github.com/sarpstar/cinecode) · [ply2d](https://github.com/danielwh2/ply2d) · [Burn My Windows](https://github.com/Schneegans/Burn-My-Windows) · [vork](https://github.com/voyager-so/vork) · [GLSL Studies](https://github.com/gokayfem/glsl-studies) · [ModernGL](https://github.com/moderngl/moderngl) · [THREE.js PathTracing Renderer](https://github.com/erichlof/THREE.js-PathTracing-Renderer)，等 83 个。[更早的和最近有更新的](https://syydaniel.github.io/awesome-code-animation/?lang=zh#latest)
 
 <a name="showcase"></a>
 

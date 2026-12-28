@@ -21,7 +21,7 @@
 
 | Project | What it does | Written in, license | Stars | Updated |
 | --- | --- | --- | ---: | --- |
-| **[Sandbox Science](https://github.com/DicSo92/SandboxScience)** | An emergence lab in the browser: a Game of Life with editable rules, and particle life in 2D and 3D. Open it and watch particles clump and chase each other.<br><sub>Good for: Artificial life · Also in: [Particles & Physics](../styles/particle.en.md)</sub><br><sub>⚠️ AGPL-3.0.</sub> | TypeScript (Vue / WebGPU)<br><sub>AGPL-3.0</sub> | 212 | 2026‑06 |
+| **[Sandbox Science](https://github.com/DicSo92/SandboxScience)** | An emergence lab in the browser: a Game of Life with editable rules, and particle life in 2D and 3D. Open it and watch particles clump and chase each other.<br><sub>Good for: Artificial life · Also in: [Particles & Physics](../styles/particle.en.md)</sub><br><sub>⚠️ AGPL-3.0.</sub> | TypeScript (Vue / WebGPU)<br><sub>See repo</sub> | 213 | 2026‑06 |
 | **[trmt](https://github.com/cenonym/trmt)** | A souped-up Langton's ant for the terminal: up to 256 heads crawl at once and weave denser and denser color patterns. Rules can be randomized.<br><sub>Good for: Terminal animation · Also in: [ASCII & Terminal](../styles/ascii.en.md)</sub> | Rust<br><sub>GPL-3.0</sub> | 85 | 2026‑07 |
 
 <sub>"See repo" means GitHub couldn't detect the license, so check the repository before commercial use.</sub>

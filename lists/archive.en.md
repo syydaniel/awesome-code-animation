@@ -18,15 +18,15 @@ This is worked out at every weekly refresh, and a project that starts moving aga
 
 | Project | What it does | Stars | Last update | Active alternatives |
 | --- | --- | ---: | --- | --- |
-| [Lottie](https://github.com/airbnb/lottie-web) | Plays After Effects animations exported as Bodymovin JSON in the browser. The common format for flat illustration and icon animation. | 33.2k | 2025‑09 | [dotLottie Web](https://github.com/LottieFiles/dotlottie-web), [PAG](https://github.com/Tencent/libpag), [Rive Runtime](https://github.com/rive-app/rive-wasm) |
-| [Theatre.js](https://github.com/theatre-js/theatre) | Visual timeline for web animation: define properties in code, drag keyframes in the UI. Often paired with three.js for 3D camera animation. | 13.4k | 2024‑08 | [See core](../styles/mg.en.md) |
+| [Lottie](https://github.com/airbnb/lottie-web) | Plays After Effects animations exported as Bodymovin JSON in the browser. The common format for flat illustration and icon animation. | 33.5k | 2025‑09 | [dotLottie Web](https://github.com/LottieFiles/dotlottie-web), [PAG](https://github.com/Tencent/libpag), [Rive Runtime](https://github.com/rive-app/rive-wasm) |
+| [Theatre.js](https://github.com/theatre-js/theatre) | Visual timeline for web animation: define properties in code, drag keyframes in the UI. Often paired with three.js for 3D camera animation. | 13.5k | 2024‑08 | [See core](../styles/mg.en.md) |
 | [Zdog](https://github.com/metafizzy/zdog) | Pseudo-3D flat engine that draws rounded, cute flat-shaded 3D shapes. | 10.8k | 2023‑07 | [See core](../styles/mg.en.md) |
 
 ## Code & Terminal Demo
 
 | Project | What it does | Stars | Last update | Active alternatives |
 | --- | --- | ---: | --- | --- |
-| [Algorithm Visualizer](https://github.com/algorithm-visualizer/algorithm-visualizer) | Animates how algorithms run, including sorting, graphs, and dynamic programming. | 49.8k | 2024‑06 | [See core](../styles/code.en.md) |
+| [Algorithm Visualizer](https://github.com/algorithm-visualizer/algorithm-visualizer) | Animates how algorithms run, including sorting, graphs, and dynamic programming. | 49.9k | 2024‑06 | [See core](../styles/code.en.md) |
 | [Terminalizer](https://github.com/faressoft/terminalizer) | Records terminal sessions and renders them as animated GIFs with a window frame. | 16.2k | 2024‑08 | [asciinema](https://github.com/asciinema/asciinema) |
 
 ## Kinetic Type & Lyrics
@@ -66,8 +66,8 @@ This is worked out at every weekly refresh, and a project that starts moving aga
 | [glslify](https://github.com/glslify/glslify) | Import modules into GLSL shaders the way npm does, so functions like noise and blend modes can be reused directly. | 2.3k | 2022‑06 | [See core](../styles/shader.en.md) |
 | [Bonzomatic](https://github.com/Gargaj/Bonzomatic) | Live shader coding tool used in the demoscene Shader Showdown contest. Write code live and see the picture live. | 1.5k | 2025‑02 | [See core](../styles/shader.en.md) |
 | [ShaderMan](https://github.com/smkplus/ShaderMan) | Converts Shadertoy shaders into HLSL / CG that Unity can use. | 1.5k | 2021‑02 | [Shader Toy for VS Code](https://github.com/stevensona/shader-toy) |
-| [NoiseShader](https://github.com/keijiro/NoiseShader) | Keijiro's Unity noise shader library, with simplex noise, Perlin noise and more. | 1.4k | 2025‑12 | [See core](../styles/shader.en.md) |
 | [CustomShaderMaterial](https://github.com/FarazzShaikh/THREE-CustomShaderMaterial) | Layer your own shaders on top of three.js standard materials while keeping lighting and shadows. | 1.4k | 2025‑10 | [See core](../styles/shader.en.md) |
+| [NoiseShader](https://github.com/keijiro/NoiseShader) | Keijiro's Unity noise shader library, with simplex noise, Perlin noise and more. | 1.4k | 2025‑12 | [See core](../styles/shader.en.md) |
 | [URP_Toon](https://github.com/ChiliMilk/URP_Toon) | Toon shader for Unity URP with outlines, stepped shading, and rim light. | 1.4k | 2024‑02 | [URP Toon Shader Example](https://github.com/ColinLeung-NiloCat/UnityURPToonLitShaderExample) |
 | [glsl-blend](https://github.com/jamieowen/glsl-blend) | GLSL implementations of the full set of Photoshop layer blend modes. | 1.1k | 2022‑06 | [See core](../styles/shader.en.md) |
 | [Raymarching Workshop](https://github.com/electricsquare/raymarching-workshop) | Beginner raymarching workshop: build up 3D shapes step by step with signed distance fields. | 1k | 2021‑08 | [Bauble](https://github.com/ianthehenry/bauble) |
@@ -89,7 +89,7 @@ This is worked out at every weekly refresh, and a project that starts moving aga
 
 | Project | What it does | Stars | Last update | Active alternatives |
 | --- | --- | ---: | --- | --- |
-| [Kalidokit](https://github.com/yeemachine/kalidokit) | Captures face and body motion from a webcam to drive VRM / Live2D characters. | 5.7k | 2025‑08 | [See core](../styles/anime.en.md) |
+| [Kalidokit](https://github.com/yeemachine/kalidokit) | Captures face and body motion from a webcam to drive VRM / Live2D characters. | 5.8k | 2025‑08 | [See core](../styles/anime.en.md) |
 | [pixi-live2d-display](https://github.com/guansss/pixi-live2d-display) | Displays and drives Live2D models in PixiJS, for 2D anime character animation. | 1.5k | 2024‑08 | [See core](../styles/anime.en.md) |
 
 ## Particles & Physics
@@ -146,7 +146,7 @@ This is worked out at every weekly refresh, and a project that starts moving aga
 | [Lenia](https://github.com/Chakazul/Lenia) | Continuous cellular automata that grow moving, splitting "mathematical life forms", looking like organisms under a microscope. | 3.9k | 2024‑07 | [ALIEN](https://github.com/chrxh/alien) |
 | [Particle Life](https://github.com/hunar4321/particle-life) | Set attraction and repulsion between a few kinds of particles and cell-like group motion emerges. Very short code. | 3.4k | 2024‑08 | [See core](../styles/alife.en.md) |
 | [Particle Life App](https://github.com/tom-mohr/particle-life-app) | Particle life simulator with a graphical interface. Tweak the rules and record the emergent behavior. | 1k | 2025‑12 | [See core](../styles/alife.en.md) |
-| [Space Colonization Experiments](https://github.com/jasonwebb/2d-space-colonization-experiments) | Growth animation experiments that use the space colonization algorithm to grow tree branches, leaf veins, and coral. | 232 | 2025‑11 | [See core](../styles/alife.en.md) |
+| [Space Colonization Experiments](https://github.com/jasonwebb/2d-space-colonization-experiments) | Growth animation experiments that use the space colonization algorithm to grow tree branches, leaf veins, and coral. | 233 | 2025‑11 | [See core](../styles/alife.en.md) |
 
 ## Procedural Generation
 
@@ -205,7 +205,7 @@ This is worked out at every weekly refresh, and a project that starts moving aga
 
 | Project | What it does | Stars | Last update | Active alternatives |
 | --- | --- | ---: | --- | --- |
-| [primitive](https://github.com/fogleman/primitive) | Approximates a photo step by step with triangles, ellipses, and other shapes. The process can be exported as an animation. | 13.6k | 2024‑07 | [Triangula](https://github.com/rh12503/triangula) |
+| [primitive](https://github.com/fogleman/primitive) | Approximates a photo step by step with triangles, ellipses, and other shapes. The process can be exported as an animation. | 13.7k | 2024‑07 | [Triangula](https://github.com/rh12503/triangula) |
 | [Geometrize](https://github.com/Tw1ddle/geometrize) | Desktop app that turns images into basic geometric shapes. Can export SVG and a step-by-step animation. | 2.2k | 2022‑08 | [See core](../styles/geo.en.md) |
 | [Polyvia](https://github.com/Ovilia/Polyvia) | Low-poly style image and video processing. | 1.2k | 2019‑01 | [See core](../styles/geo.en.md) |
 

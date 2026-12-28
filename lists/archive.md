@@ -18,15 +18,15 @@
 
 | 项目 | 能做什么 | 星数 | 最后更新 | 还在更新的同类 |
 | --- | --- | ---: | --- | --- |
-| [Lottie](https://github.com/airbnb/lottie-web) | 在网页里播放 After Effects 导出的动画（Bodymovin JSON），扁平插画和图标动画的通用格式。 | 33.2k | 2025‑09 | [dotLottie Web](https://github.com/LottieFiles/dotlottie-web)、[PAG](https://github.com/Tencent/libpag)、[Rive 运行时](https://github.com/rive-app/rive-wasm) |
-| [Theatre.js](https://github.com/theatre-js/theatre) | 网页动画的可视化时间轴：代码里定义属性，界面里拖关键帧，常配 three.js 做 3D 镜头动画。 | 13.4k | 2024‑08 | [看核心](../styles/mg.md) |
+| [Lottie](https://github.com/airbnb/lottie-web) | 在网页里播放 After Effects 导出的动画（Bodymovin JSON），扁平插画和图标动画的通用格式。 | 33.5k | 2025‑09 | [dotLottie Web](https://github.com/LottieFiles/dotlottie-web)、[PAG](https://github.com/Tencent/libpag)、[Rive 运行时](https://github.com/rive-app/rive-wasm) |
+| [Theatre.js](https://github.com/theatre-js/theatre) | 网页动画的可视化时间轴：代码里定义属性，界面里拖关键帧，常配 three.js 做 3D 镜头动画。 | 13.5k | 2024‑08 | [看核心](../styles/mg.md) |
 | [Zdog](https://github.com/metafizzy/zdog) | 伪 3D 扁平引擎，画出圆润可爱的扁平立体图形。 | 10.8k | 2023‑07 | [看核心](../styles/mg.md) |
 
 ## 代码演示风
 
 | 项目 | 能做什么 | 星数 | 最后更新 | 还在更新的同类 |
 | --- | --- | ---: | --- | --- |
-| [Algorithm Visualizer](https://github.com/algorithm-visualizer/algorithm-visualizer) | 把排序、图、动态规划等算法的执行过程画成动画。 | 49.8k | 2024‑06 | [看核心](../styles/code.md) |
+| [Algorithm Visualizer](https://github.com/algorithm-visualizer/algorithm-visualizer) | 把排序、图、动态规划等算法的执行过程画成动画。 | 49.9k | 2024‑06 | [看核心](../styles/code.md) |
 | [Terminalizer](https://github.com/faressoft/terminalizer) | 录制终端操作，渲染成带窗口样式的 GIF 动图。 | 16.2k | 2024‑08 | [asciinema](https://github.com/asciinema/asciinema) |
 
 ## 动态文字 · 歌词
@@ -66,8 +66,8 @@
 | [glslify](https://github.com/glslify/glslify) | 像 npm 一样给 GLSL 着色器引入模块，噪声、混合模式等函数可以直接复用。 | 2.3k | 2022‑06 | [看核心](../styles/shader.md) |
 | [Bonzomatic](https://github.com/Gargaj/Bonzomatic) | Demoscene「Shader Showdown」比赛用的实时着色器写码工具，现场写代码现场出画面。 | 1.5k | 2025‑02 | [看核心](../styles/shader.md) |
 | [ShaderMan](https://github.com/smkplus/ShaderMan) | 把 Shadertoy 上的着色器转换成 Unity 能用的 HLSL / CG。 | 1.5k | 2021‑02 | [Shader Toy for VS Code](https://github.com/stevensona/shader-toy) |
-| [NoiseShader](https://github.com/keijiro/NoiseShader) | keijiro 的 Unity 噪声着色器库，单纯形噪声、柏林噪声一应俱全。 | 1.4k | 2025‑12 | [看核心](../styles/shader.md) |
 | [CustomShaderMaterial](https://github.com/FarazzShaikh/THREE-CustomShaderMaterial) | 在 three.js 标准材质上叠加自己的着色器，保留光照和阴影。 | 1.4k | 2025‑10 | [看核心](../styles/shader.md) |
+| [NoiseShader](https://github.com/keijiro/NoiseShader) | keijiro 的 Unity 噪声着色器库，单纯形噪声、柏林噪声一应俱全。 | 1.4k | 2025‑12 | [看核心](../styles/shader.md) |
 | [URP_Toon](https://github.com/ChiliMilk/URP_Toon) | Unity URP 的卡通着色器，支持描边、色阶阴影、边缘光。 | 1.4k | 2024‑02 | [URP 卡通着色器示例](https://github.com/ColinLeung-NiloCat/UnityURPToonLitShaderExample) |
 | [glsl-blend](https://github.com/jamieowen/glsl-blend) | Photoshop 全套图层混合模式的 GLSL 实现。 | 1.1k | 2022‑06 | [看核心](../styles/shader.md) |
 | [Raymarching Workshop](https://github.com/electricsquare/raymarching-workshop) | 光线步进入门工作坊：用有向距离场一步步画出 3D 形体。 | 1k | 2021‑08 | [Bauble](https://github.com/ianthehenry/bauble) |
@@ -89,7 +89,7 @@
 
 | 项目 | 能做什么 | 星数 | 最后更新 | 还在更新的同类 |
 | --- | --- | ---: | --- | --- |
-| [Kalidokit](https://github.com/yeemachine/kalidokit) | 用摄像头捕捉面部和身体动作，驱动 VRM / Live2D 角色。 | 5.7k | 2025‑08 | [看核心](../styles/anime.md) |
+| [Kalidokit](https://github.com/yeemachine/kalidokit) | 用摄像头捕捉面部和身体动作，驱动 VRM / Live2D 角色。 | 5.8k | 2025‑08 | [看核心](../styles/anime.md) |
 | [pixi-live2d-display](https://github.com/guansss/pixi-live2d-display) | 在 PixiJS 里显示和驱动 Live2D 模型，做 2D 二次元角色动画。 | 1.5k | 2024‑08 | [看核心](../styles/anime.md) |
 
 ## 粒子 · 流体 · 物理
@@ -146,7 +146,7 @@
 | [Lenia](https://github.com/Chakazul/Lenia) | 连续元胞自动机，长出会移动、会分裂的「数学生命体」，画面像显微镜下的生物。 | 3.9k | 2024‑07 | [ALIEN](https://github.com/chrxh/alien) |
 | [Particle Life](https://github.com/hunar4321/particle-life) | 几种粒子之间设定吸引和排斥，就能涌现出像细胞一样的群体运动，代码很短。 | 3.4k | 2024‑08 | [看核心](../styles/alife.md) |
 | [Particle Life App](https://github.com/tom-mohr/particle-life-app) | 带图形界面的粒子生命模拟器，可以调规则、录下涌现过程。 | 1k | 2025‑12 | [看核心](../styles/alife.md) |
-| [空间殖民实验](https://github.com/jasonwebb/2d-space-colonization-experiments) | 用空间殖民算法长出树枝、叶脉、珊瑚的生长动画实验。 | 232 | 2025‑11 | [看核心](../styles/alife.md) |
+| [空间殖民实验](https://github.com/jasonwebb/2d-space-colonization-experiments) | 用空间殖民算法长出树枝、叶脉、珊瑚的生长动画实验。 | 233 | 2025‑11 | [看核心](../styles/alife.md) |
 
 ## 程序化生成 · 波函数坍缩
 
@@ -205,7 +205,7 @@
 
 | 项目 | 能做什么 | 星数 | 最后更新 | 还在更新的同类 |
 | --- | --- | ---: | --- | --- |
-| [primitive](https://github.com/fogleman/primitive) | 用三角形、椭圆等几何图形一步步逼近一张照片，过程可以导出成动画。 | 13.6k | 2024‑07 | [Triangula](https://github.com/rh12503/triangula) |
+| [primitive](https://github.com/fogleman/primitive) | 用三角形、椭圆等几何图形一步步逼近一张照片，过程可以导出成动画。 | 13.7k | 2024‑07 | [Triangula](https://github.com/rh12503/triangula) |
 | [Geometrize](https://github.com/Tw1ddle/geometrize) | 把图片几何化成基本图形的桌面软件，可以导出 SVG 和过程动画。 | 2.2k | 2022‑08 | [看核心](../styles/geo.md) |
 | [Polyvia](https://github.com/Ovilia/Polyvia) | 低多边形风格的图片和视频处理。 | 1.2k | 2019‑01 | [看核心](../styles/geo.md) |
 

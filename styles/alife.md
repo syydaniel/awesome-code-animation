@@ -21,7 +21,7 @@
 
 | 项目 | 能做什么 | 写法和许可证 | 星数 | 更新 |
 | --- | --- | --- | ---: | --- |
-| **[Sandbox Science](https://github.com/DicSo92/SandboxScience)** | 网页里的涌现实验室：生命游戏可以改规则，粒子生命有平面和立体两种，打开就能看它们聚成团、互相追逐。<br><sub>适合：人工生命 · 也在：[粒子 · 流体 · 物理](../styles/particle.md)</sub><br><sub>⚠️ AGPL-3.0。</sub> | TypeScript（Vue / WebGPU）<br><sub>AGPL-3.0</sub> | 212 | 2026‑06 |
+| **[Sandbox Science](https://github.com/DicSo92/SandboxScience)** | 网页里的涌现实验室：生命游戏可以改规则，粒子生命有平面和立体两种，打开就能看它们聚成团、互相追逐。<br><sub>适合：人工生命 · 也在：[粒子 · 流体 · 物理](../styles/particle.md)</sub><br><sub>⚠️ AGPL-3.0。</sub> | TypeScript（Vue / WebGPU）<br><sub>见仓库</sub> | 213 | 2026‑06 |
 | **[trmt](https://github.com/cenonym/trmt)** | 终端里的兰顿蚂蚁加强版：最多 256 只小虫同时爬，按规则画出越来越密的彩色花纹，规则可以随机生成。<br><sub>适合：终端动画 · 也在：[ASCII · 终端](../styles/ascii.md)</sub> | Rust<br><sub>GPL-3.0</sub> | 85 | 2026‑07 |
 
 <sub>许可证写「见仓库」的，是 GitHub 没能自动识别，商用前请到仓库里核对原文。</sub>

@@ -8,7 +8,7 @@ Open-source projects for making animations and music videos with code, sorted by
 
 There are 38 styles. My picks in each one are marked as core and come first. Anything without an update for a year moves to the archive.
 
-[![Awesome](https://awesome.re/badge.svg)](https://awesome.re) [![GitHub Stars](https://img.shields.io/github/stars/syydaniel/awesome-code-animation?style=social)](https://github.com/syydaniel/awesome-code-animation) ![core](https://img.shields.io/badge/core-174-BD3620) ![active](https://img.shields.io/badge/active-496-1E8A4B) ![archive](https://img.shields.io/badge/archive-72-8A8F98) ![updated](https://img.shields.io/badge/updated-2026--12--21-5B6273)
+[![Awesome](https://awesome.re/badge.svg)](https://awesome.re) [![GitHub Stars](https://img.shields.io/github/stars/syydaniel/awesome-code-animation?style=social)](https://github.com/syydaniel/awesome-code-animation) ![core](https://img.shields.io/badge/core-174-BD3620) ![active](https://img.shields.io/badge/active-496-1E8A4B) ![archive](https://img.shields.io/badge/archive-72-8A8F98) ![updated](https://img.shields.io/badge/updated-2026--12--28-5B6273)
 
 **[Open the web version](https://syydaniel.github.io/awesome-code-animation/?lang=en)** · [Chinese version](README.md) · [Suggest a project](https://github.com/syydaniel/awesome-code-animation/issues/new/choose)
 
@@ -79,7 +79,7 @@ Less common styles, so the bar is lower: 20 stars here, 200 for the main styles.
 
 ## Latest additions
 
-**2026-12-22**: [Papercraft (xikhar)](https://github.com/xikhar/papercraft) · [cinecode](https://github.com/sarpstar/cinecode) · [Burn My Windows](https://github.com/Schneegans/Burn-My-Windows) · [ply2d](https://github.com/danielwh2/ply2d) · [vork](https://github.com/voyager-so/vork) · [ModernGL](https://github.com/moderngl/moderngl) · [GLSL Studies](https://github.com/gokayfem/glsl-studies) · [THREE.js PathTracing Renderer](https://github.com/erichlof/THREE.js-PathTracing-Renderer), 83 in all. [Earlier additions and recent updates](https://syydaniel.github.io/awesome-code-animation/?lang=en#latest)
+**2026-12-22**: [Papercraft (xikhar)](https://github.com/xikhar/papercraft) · [cinecode](https://github.com/sarpstar/cinecode) · [ply2d](https://github.com/danielwh2/ply2d) · [Burn My Windows](https://github.com/Schneegans/Burn-My-Windows) · [vork](https://github.com/voyager-so/vork) · [GLSL Studies](https://github.com/gokayfem/glsl-studies) · [ModernGL](https://github.com/moderngl/moderngl) · [THREE.js PathTracing Renderer](https://github.com/erichlof/THREE.js-PathTracing-Renderer), 83 in all. [Earlier additions and recent updates](https://syydaniel.github.io/awesome-code-animation/?lang=en#latest)
 
 <a name="showcase"></a>
 
